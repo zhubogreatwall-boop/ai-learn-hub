@@ -359,6 +359,78 @@ export const hotItems: HotItem[] = [
     reason: "今日 AI 速报精选，站内热榜收录。",
     original: "",
   },
+  {
+    id: "h30",
+    title: "机器人也有「三折叠」：家庭具身机器人明年量产",
+    category: "产品",
+    source: "量子位",
+    time: "11-30 08:37",
+    heat: 62,
+    summary:
+      "高交会上出现可折叠收纳的家庭具身机器人新形态，厂商称明年量产进入家庭场景。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://www.qbitai.com/2026/11/513654.html",
+  },
+  {
+    id: "h31",
+    title: "Manifold AI 登顶 RoboDojo 主榜：物理 AI 无需 Agent",
+    category: "论文",
+    source: "量子位",
+    time: "11-30 08:37",
+    heat: 75,
+    summary:
+      "流形空间 WorldScape Policy 2.5-Preview 以 36.05 分拿下 RoboDojo-Sim 主榜第一，超越英伟达、OpenAI、Physical Intelligence；Bench2Dex 双手灵巧操作纯视觉赛道亦第一。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://www.qbitai.com/2026/11/513753.html",
+  },
+  {
+    id: "h32",
+    title: "360 × 北大 TriPlay-RL 点破安全训练「刷分」：成功率 98.2% 暴降至 0.2%",
+    category: "安全",
+    source: "量子位 / ACL'26",
+    time: "11-30 08:37",
+    heat: 72,
+    summary:
+      "同一红队模型攻击 Nemotron-Nano-8B 成功率达 98.2%，换成 Llama-3.1-8B-Instruct 只剩 0.2%，显示现有安全评测严重失真；方案将攻击者、防御者、评估者纳入同一强化学习闭环，入选 ACL'26。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://www.qbitai.com/2026/11/513642.html",
+  },
+  {
+    id: "h33",
+    title: "AI 3D 界的「X 光」：单图直出巴洛克雕塑，3D 打印即用",
+    category: "论文",
+    source: "量子位",
+    time: "11-30 08:37",
+    heat: 58,
+    summary:
+      "新方法可从单张图片重建高精度 3D 资产，细节还原至可直接 3D 打印的水平。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://www.qbitai.com/",
+  },
+  {
+    id: "h34",
+    title: "「AI 股神」Leopold Aschenbrenner 167 页内部信：A 社之外皆为输家",
+    category: "观点",
+    source: "量子位（转录内部信）",
+    time: "11-30 08:37",
+    heat: 64,
+    summary:
+      "前 OpenAI 研究员断言英伟达、苹果、微软、SpaceX/特斯拉长期都将风光不再，唯独 Anthropic 将在 2027 年底突破 1 万亿美元年化收入、登顶全球市值第一。属强观点性内容。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://www.qbitai.com/2026/11/513695.html",
+  },
+  {
+    id: "h35",
+    title: "o1 之父 Noam Brown 劝优秀学生辍学加入 AI 实验室",
+    category: "观点",
+    source: "量子位",
+    time: "11-30 08:37",
+    heat: 61,
+    summary:
+      "Noam Brown 在 OpenAI × 红杉 × Citadel 的扑克机器人编程大赛现场表示，好学生最好的选择是直接辍学加入 AI 实验室，「等毕业再来搞 AI 就晚了」。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://www.qbitai.com/2026/11/513767.html",
+  },
 ];
 
 export const hotRanking: HotItem[] = [...hotItems].sort((a, b) => b.heat - a.heat);
