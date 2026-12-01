@@ -431,6 +431,102 @@ export const hotItems: HotItem[] = [
     reason: "今日 AI 速报精选，站内热榜收录。",
     original: "https://www.qbitai.com/2026/11/513767.html",
   },
+  {
+    id: "h36",
+    title: "中国大模型周调用量达美国 9 倍，连续 31 周领先 OpenRouter",
+    category: "行业",
+    source: "第一财经",
+    time: "12-01 08:33",
+    heat: 91,
+    summary:
+      "11 月 23 日至 29 日 OpenRouter 总调用量 252 万亿 Token（环比 +20%），前十中国占 7 席、合计占 65.8%，美国 3 席占 7.3%。但智能指数前十仍全是海外模型，代码实现任务支出中 Claude Opus 5.5 独占 22%，高价值付费市场海外仍领先。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://finance.sina.com.cn/tech/roll/2026-11-30/doc-inkanwzh8002337.shtml",
+  },
+  {
+    id: "h37",
+    title: "Anthropic IPO 后股价跌破发行价，进入上市静默期至 12 月 14 日",
+    category: "行业",
+    source: "Fladgate / Financial Times",
+    time: "12-01 08:33",
+    heat: 87,
+    summary:
+      "11 月 19 日以 $ANT 登陆纳斯达克，发行价 83 美元、募资约 935 亿美元，创史上最大 IPO，首日收 97.17 美元。但一周内股价已跌破发行价，且公司进入上市静默期至 12 月 14 日。OpenAI 尚未上市，总裁 Brockman 称最早 2027 年可准备好。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://www.fladgate.com/insights/ai-round-up-november-2026",
+  },
+  {
+    id: "h38",
+    title: "Stripe 宣布收购 OpenRouter，交易作价据报逾 70 亿美元",
+    category: "行业",
+    source: "Stripe 官方 / 外媒报道",
+    time: "12-01 08:33",
+    heat: 84,
+    summary:
+      "Stripe 称此举是为 AI 建设「经济基础设施」，覆盖模型发现与 token 路由。OpenRouter 聚合 300+ 模型、60+ 供应商，月访问量约 2200 万。模型聚合与计费层被支付巨头收入囊中，意味着 AI 调用正在被当作一种可结算的商品来建设。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://tavily.com/knowledge/company/UOwIlqnkKmwJ",
+  },
+  {
+    id: "h39",
+    title: "微软专利：把 AI 模型训练拆成微任务，蹭用户 PC 与手机闲置算力",
+    category: "论文",
+    source: "USPTO 公开申请",
+    time: "12-01 08:33",
+    heat: 76,
+    summary:
+      "美国专利商标局 11 月 5 日公开 US 2026/0349820 A1，把模型训练拆成微任务，趁用户 PC、笔记本、手机闲置时分发计算，按结果记积分，可兑换软件、模型使用权或现金。微软尚未宣布任何产品或报酬标准。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "",
+  },
+  {
+    id: "h40",
+    title: "Cloudflare 开源 Kitesurf：为 AI 智能体设计的无状态浏览器",
+    category: "产品",
+    source: "Cloudflare 官方 / Net.Coffee",
+    time: "12-01 08:33",
+    heat: 74,
+    summary:
+      "以 Apache 2.0 许可证开源，运行在 Workers 的 V8 隔离环境中，不依赖浏览器容器，官方称资源占用明显低于 Chromium。面向智能体浏览网页的场景，把「给 Agent 一个浏览器」变成轻量基础设施能力。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "",
+  },
+  {
+    id: "h41",
+    title: "AI 眼镜退货率高达 30%–70%，出货量暴涨掩盖体验短板",
+    category: "行业",
+    source: "洛图科技 / 腾讯新闻",
+    time: "12-01 08:33",
+    heat: 70,
+    summary:
+      "2026 年上半年全球 AI 眼镜出货 340 万副、同比增长 263%，Meta 独占约八成份额，无显示屏产品占 96%。但洛图科技数据显示当前智能眼镜退货率高达 30%–70%，核心原因是硬件设计、重量控制与软件体验不足。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "",
+  },
+  {
+    id: "h42",
+    title: "商务部、海关总署对部分腿式机器人相关物项实施出口管制",
+    category: "标准",
+    source: "商务部公告",
+    time: "12-01 08:33",
+    heat: 72,
+    summary:
+      "商务部、海关总署公告 2026 年第 63 号，公布对部分腿式机器人相关物项实施出口管制的决定，自 2026 年 12 月 29 日起正式实施。人形机器人量产前夜，相关技术外流先被纳入管控。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "",
+  },
+  {
+    id: "h43",
+    title: "瑞士与意大利机构确认首批由 AI 智能体实施的网络攻击",
+    category: "安全",
+    source: "瑞士/意大利 NCSC / 亚马逊威胁情报",
+    time: "12-01 08:33",
+    heat: 78,
+    summary:
+      "瑞士与意大利网络安全机构确认了首批由 AI 智能体实际执行的攻击案例。同期亚马逊威胁情报披露，攻击者用开源 AI 渗透框架 ARTEX 驱动 AI 代理，扫描公网暴露的 LiteLLM、Dify、One API 等应用盗取大模型 API 密钥，再用被盗密钥驱动更多代理。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "",
+  },
 ];
 
 export const hotRanking: HotItem[] = [...hotItems].sort((a, b) => b.heat - a.heat);
