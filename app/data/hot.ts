@@ -635,6 +635,78 @@ export const hotItems: HotItem[] = [
     reason: "今日 AI 速报精选，站内热榜收录。",
     original: "https://news.qq.com/rain/a/20261128A0834I00",
   },
+  {
+    id: "h53",
+    title: "AWS 首发自研万亿参数开源模型 Ergo",
+    category: "模型",
+    source: "凤凰网科技、AWS re:Invent",
+    time: "12-03 09:43",
+    heat: 91,
+    summary:
+      "re:Invent 发布 Ergo，配合 Trainium3 + SRAM 专用解码芯片实现 2200 tokens/s，标准价 $1/$3 每百万 token、缓存输入 $0.03；权重已在 Hugging Face 开放，支持 SGLang/vLLM 本地运行。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://tech.ifeng.com/c/8yWX4QEuQLn",
+  },
+  {
+    id: "h54",
+    title: "美国芯片管制外溢，国产算力迎来替代窗口",
+    category: "行业",
+    source: "德国之声/路透、上海证券报",
+    time: "12-03 09:43",
+    heat: 86,
+    summary:
+      "11 月新规将新马泰印尼巴西纳入先进半导体出口许可，英伟达已暂停向四国供服务器；国内厂商出于供应链安全加速切换昇腾、沐曦等国产方案，广东“十五五”算力规划亦鼓励国产芯片优先。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://www.dw.com/zh/%E7%BE%8E%E5%9B%BD%E9%99%90%E5%88%B6%E6%B5%B7%E5%A4%96%E7%AE%97%E5%8A%9B/a-80064912",
+  },
+  {
+    id: "h55",
+    title: "端侧 AI 芯片进入爆发期，出货量同比预计增长 78%",
+    category: "行业",
+    source: "松果财经/搜狐",
+    time: "12-03 09:43",
+    heat: 80,
+    summary:
+      "行业测算全球端侧 AI 芯片出货同比 +78%，中国边缘与端侧 AI 芯片市场破 210 亿元、年增 45%，远超云端 12%；端侧推理受内存带宽制约，后摩智能等以 10W 功耗跑通百亿参数多模态模型，Agent 形态正倒逼芯片架构重写。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://timeline.sohu.com/news/GClhg7t4GS",
+  },
+  {
+    id: "h56",
+    title: "徐直军：全球 AI 算力供需平衡约在 2029 年",
+    category: "观点",
+    source: "上海证券报",
+    time: "12-03 09:43",
+    heat: 72,
+    summary:
+      "华为徐直军称全球产业界均未为 AI 浪涌式发展做好准备，光模块、存储高价源于严重供不应求，预计 2029 年全球供需平衡，中国更晚；华为昇腾将以国内供应为主、优先满足中国客户。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://m.sohu.com/a/1108420370_468832",
+  },
+  {
+    id: "h57",
+    title: "MiniMax 呼吁行业升级软件保护技术",
+    category: "安全",
+    source: "MiniMax 技术博客、中国经营报",
+    time: "12-03 09:43",
+    heat: 74,
+    summary:
+      "其内部模型对商业级虚拟化保护样本的逻辑还原率超 90%，表明仅靠闭源与静态混淆保护客户端核心逻辑的传统假设正面临挑战；MiniMax 称正考虑在公开版本中限制或移除端到端软件克隆能力。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://www.163.com/tech/article/LCTNTMCT00098IEO.html",
+  },
+  {
+    id: "h58",
+    title: "GPT-6.2 Cyber 登 Bedrock：AI 攻防能力引发安全界震动",
+    category: "安全",
+    source: "OpenAI 官方、36氪",
+    time: "12-03 09:43",
+    heat: 89,
+    summary:
+      "OpenAI 在 AWS re:Invent 宣布 GPT-6 Cyber 即日起经 Bedrock 向合格客户开放、GPT-6.2 Cyber 同步上线，并纳入受控安全计划 Daybreak（红队/蓝队双线）；AISI 测试中模型多次完美击穿高难度靶场，业界担忧攻防失衡。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://eu.36kr.com/en/p/4094426618839554",
+  },
 ];
 
 export const hotRanking: HotItem[] = [...hotItems].sort((a, b) => b.heat - a.heat);
