@@ -1,0 +1,10 @@
+const fs = require('fs');
+const s = fs.readFileSync('D:/ProgramData/boboblog/ai-learn-hub/app/data/diary.ts', 'utf8');
+const i = s.indexOf('"斗篷 T-81"');
+const j = s.indexOf('"斗篷 T-80"');
+const e = s.slice(i, j);
+const o = JSON.parse(fs.readFileSync('D:/ProgramData/boboblog/ai-learn-hub/scripts/_t81.json', 'utf8'));
+console.log('entry bytes', Buffer.byteLength(e));
+console.log('sections', (e.match(/heading:/g) || []).length, 'blockLines', (e.match(/^ {10}"/gm) || []).length);
+console.log('json blocks', o.sections.reduce((a, x) => a + x.blocks.length, 0));
+console.log('literal backslash-n artifacts', (e.match(/\\n/g) || []).length);

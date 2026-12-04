@@ -1,0 +1,14 @@
+﻿TOTAL 54
+ROLES {"user":5,"assistant":27,"tool":22}
+SESS {"20260810_171619_9b2506ba":54}
+USER COUNT 5
+---USER 23089 21:33:00 len 73 session 20260810_171619_9b2506ba
+鎼缓涓€涓瀛愮嫭绔嬬珯锛岄渶瑕佸灏戝惎鍔ㄨ祫閲?https://xhslink.cn/o/4fDH7a3rsBY 澶嶅埗涓€涓嬭繖琛屽瓧锛岀劧鍚庢墦寮€銆愬皬绾功銆戠湅绗旇銆?---USER 23107 01:38:32 len 50 session 20260810_171619_9b2506ba
+https://www.youtube.com/watch?v=rNZI1n6s58s&t=109s
+---USER 23129 01:42:34 len 21 session 20260810_171619_9b2506ba
+涔熷氨鏄浣犲彲浠ヤ笅杞統outu鐨勮棰戯紝鏄悧锛?---USER 23135 01:43:34 len 15 session 20260810_171619_9b2506ba
+閭ｅ埌涓嶇敤锛屽叾瀹炰富瑕佸氨鏄竴绉嶈浆鍐?---USER 23137 01:52:48 len 46 session 20260810_171619_9b2506ba
+https://1321864bnkh57.vicp.fun/ 鎵撲笉寮€浜嗭紝浣犺鎴戞€庝箞澶勭悊鏉ョ潃
+ASSISTANT msgs 27 chars 4707
+TOOL msgs 22 chars 13004
+FIRST 21:33:00 LAST 01:53:52

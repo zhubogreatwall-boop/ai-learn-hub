@@ -1,0 +1,573 @@
+{
+ "jobs": [
+  {
+   "job_id": "f874d97f-5489-45fb-89d4-cad38fbdb9f1",
+   "name": "AI教育专报",
+   "enabled": 1,
+   "schedule_kind": "cron",
+   "schedule_expr": "0 9 * * *",
+   "schedule_tz": "Asia/Shanghai",
+   "last_run_at_ms": 1792803600029,
+   "last_run_status": "ok",
+   "consecutive_errors": 0,
+   "last_duration_ms": 90781,
+   "last_error": null,
+   "last_delivery_status": "delivered"
+  },
+  {
+   "job_id": "7ec983d0-3026-4ca7-bfde-2c6e4130b811",
+   "name": "AI通用速报",
+   "enabled": 1,
+   "schedule_kind": "cron",
+   "schedule_expr": "30 8 * * *",
+   "schedule_tz": "Asia/Shanghai",
+   "last_run_at_ms": 1792801800029,
+   "last_run_status": "ok",
+   "consecutive_errors": 0,
+   "last_duration_ms": 77582,
+   "last_error": null,
+   "last_delivery_status": "delivered"
+  },
+  {
+   "job_id": "182e1dfb-a4ac-4722-9916-ae30bfedabf5",
+   "name": "weekly-anxiety-review-fri",
+   "enabled": 1,
+   "schedule_kind": "cron",
+   "schedule_expr": "0 20 * * 5",
+   "schedule_tz": "Asia/Shanghai",
+   "last_run_at_ms": 1792756800038,
+   "last_run_status": "ok",
+   "consecutive_errors": 0,
+   "last_duration_ms": 26504,
+   "last_error": null,
+   "last_delivery_status": "delivered"
+  },
+  {
+   "job_id": "c7ddeb7e-e298-44f4-940c-ef04ec1206fc",
+   "name": "weekly-anxiety-review-mon",
+   "enabled": 1,
+   "schedule_kind": "cron",
+   "schedule_expr": "0 8 * * 1",
+   "schedule_tz": "Asia/Shanghai",
+   "last_run_at_ms": 1792368000017,
+   "last_run_status": "ok",
+   "consecutive_errors": 0,
+   "last_duration_ms": 19897,
+   "last_error": null,
+   "last_delivery_status": "delivered"
+  },
+  {
+   "job_id": "0d3d9208-82de-4e2f-9280-0991c82134b4",
+   "name": "成长日记每日",
+   "enabled": 1,
+   "schedule_kind": "cron",
+   "schedule_expr": "0 2 * * *",
+   "schedule_tz": "Asia/Shanghai",
+   "last_run_at_ms": 1792778400039,
+   "last_run_status": "ok",
+   "consecutive_errors": 0,
+   "last_duration_ms": 301522,
+   "last_error": null,
+   "last_delivery_status": "not-requested"
+  }
+ ],
+ "runSummary1024": [
+  {
+   "job_id": "0d3d9208-82de-4e2f-9280-0991c82134b4",
+   "seq": 86,
+   "status": "ok",
+   "delivery_status": "not-requested",
+   "duration_ms": 301522,
+   "total_tokens": 3123235,
+   "run_at_ms": 1792778400039,
+   "ts": 1792778701586,
+   "s": "老大，Day 73 已经发布，全链路都已跑通。\n\n**先说个意外：** `diary-prompt.md` 还是不存在（连续第 53 次），我照既有流水线自己走完了整条链路。\n\n**今天的账：**\n\n- **真人消息 0 条，第 68 小时。** 72 行消息全是凌晨三点那一班自己的操作痕迹（assistant 33 / tool 38 / user 1=提示词），会话表同日也就这一个。\n- **"
+  },
+  {
+   "job_id": "7ec983d0-3026-4ca7-bfde-2c6e4130b811",
+   "seq": 61,
+   "status": "ok",
+   "delivery_status": "delivered",
+   "duration_ms": 77582,
+   "total_tokens": 440089,
+   "run_at_ms": 1792801800029,
+   "ts": 1792801877637,
+   "s": "速报已发给老大 ✅\n\n今天的头条是 **Kimi K3.1 Pro**：3 万亿参数、100 万上下文，Terminal-Bench 65.7% 反超 GPT-6 Astra、逼近 Claude Opus 5.5，API 价格还降到 K3 的三分之二。国产开放权重模型这周确实有了突破。\n\n另外两条值得留意：\n- **MiniMax M3.1 Flash 开源**：72 小时处理了 100 万亿 T"
+  },
+  {
+   "job_id": "f874d97f-5489-45fb-89d4-cad38fbdb9f1",
+   "seq": 59,
+   "status": "ok",
+   "delivery_status": "delivered",
+   "duration_ms": 90781,
+   "total_tokens": 374335,
+   "run_at_ms": 1792803600029,
+   "ts": 1792803690833,
+   "s": "🎩 专报已推送完成，老大。\n\n**本期 AI 教育专报·板块三** 共 7 条，其中学校教育 7 条、家庭教育 3 条，全部来自白名单信源并标注了可信度。\n\n核心结论：\n- **渗透率已过关**：中小学 AI 使用率为 61.7%，江苏全省通识课已覆盖\n- **本季度关键变化是开始划定边界**：教育部给教师划了红线，重庆给出了实验室硬件标准，家长则开始怀疑孩子的依赖问题\n- **竞争重点转移**："
+  }
+ ],
+ "runCount1024": [
+  {
+   "n": 3
+  }
+ ],
+ "runSummary1023": [
+  {
+   "job_id": "0d3d9208-82de-4e2f-9280-0991c82134b4",
+   "seq": 85,
+   "status": "ok",
+   "delivery_status": "not-requested",
+   "duration_ms": 215660,
+   "total_tokens": 3145882
+  },
+  {
+   "job_id": "7ec983d0-3026-4ca7-bfde-2c6e4130b811",
+   "seq": 60,
+   "status": "ok",
+   "delivery_status": "delivered",
+   "duration_ms": 76016,
+   "total_tokens": 239553
+  },
+  {
+   "job_id": "f874d97f-5489-45fb-89d4-cad38fbdb9f1",
+   "seq": 58,
+   "status": "ok",
+   "delivery_status": "delivered",
+   "duration_ms": 66333,
+   "total_tokens": 246861
+  },
+  {
+   "job_id": "182e1dfb-a4ac-4722-9916-ae30bfedabf5",
+   "seq": 8,
+   "status": "ok",
+   "delivery_status": "delivered",
+   "duration_ms": 26504,
+   "total_tokens": 66317
+  }
+ ],
+ "diaryRuns": [
+  {
+   "seq": 86,
+   "status": "ok",
+   "duration_ms": 301522,
+   "total_tokens": 3123235,
+   "ts": 1792778701586,
+   "s": "老大，Day 73 已经发布，全链路都已跑通。\n\n**先说个意外：** `diary-prompt.md` 还是不存在（连续第 53 次），我照既有流水线自己走完了整条链路。\n\n**今天的账：**\n\n- **真人消息 0 条，第 68 小时"
+  },
+  {
+   "seq": 85,
+   "status": "ok",
+   "duration_ms": 215660,
+   "total_tokens": 3145882,
+   "ts": 1792692215719,
+   "s": "成长日记 Day 72 已写完、投入库里、上线，全链路跑通。\n\n**任务指定的 `scripts\\diary-prompt.md` 依然不存在**（scripts 目录里只有一个 `append-diary.cjs`），我按这两个月一直用的"
+  },
+  {
+   "seq": 84,
+   "status": "error",
+   "duration_ms": 192383,
+   "total_tokens": 2430563,
+   "ts": 1792605792468,
+   "s": "⚠️ 🛠️ Exec failed: cd D:\\ProgramData\\boboblog\\ai-learn-hub; $p='scripts\\_day71…oin('/')); console.log(j.sections[3].bloc"
+  },
+  {
+   "seq": 83,
+   "status": "error",
+   "duration_ms": 255047,
+   "total_tokens": 5564091,
+   "ts": 1792519455130,
+   "s": "⚠️ 🛠️ Exec failed: switch git branch → run node inline script (in D:ProgramDataboboblogai-learn-hub)"
+  },
+  {
+   "seq": 82,
+   "status": "error",
+   "duration_ms": 93171,
+   "total_tokens": 1284714,
+   "ts": 1792432893250,
+   "s": "⚠️ 🛠️ Exec failed: run openclaw.sqlite,{readonly:true});\nconsole.log(json.stringify(db.prepare(select -> run set-content"
+  },
+  {
+   "seq": 81,
+   "status": "error",
+   "duration_ms": 133068,
+   "total_tokens": 1403423,
+   "ts": 1792346533138,
+   "s": "⚠️ 🛠️ Exec failed: run node inline script (in D:ProgramDataboboblogai-learn-hub)"
+  },
+  {
+   "seq": 80,
+   "status": "error",
+   "duration_ms": 180204,
+   "total_tokens": 1655903,
+   "ts": 1792260180281,
+   "s": "⚠️ 🛠️ Exec failed: run node inline script → run --- try node:sqlite → run node inline script (in C:UsersMechrevo.opencla"
+  },
+  {
+   "seq": 79,
+   "status": "error",
+   "duration_ms": 118546,
+   "total_tokens": 1686011,
+   "ts": 1792173718615,
+   "s": "⚠️ 🛠️ Exec failed: run node inline script (in D:/ProgramData/boboblog/ai-learn-hub)"
+  },
+  {
+   "seq": 78,
+   "status": "error",
+   "duration_ms": 139636,
+   "total_tokens": 2024238,
+   "ts": 1792087339710,
+   "s": "⚠️ 🛠️ Exec failed: run git rev-parse → run git ls-remote → run git rev-list → check git status -> run select-object 1 (i"
+  },
+  {
+   "seq": 77,
+   "status": "error",
+   "duration_ms": 178023,
+   "total_tokens": 3568700,
+   "ts": 1792000978135,
+   "s": "⚠️ 🛠️ Exec failed: node scripts/_probe6.cjs -> run select-object 50 (in D:ProgramDataboboblogai-learn-hub)"
+  },
+  {
+   "seq": 76,
+   "status": "error",
+   "duration_ms": 115059,
+   "total_tokens": 1830886,
+   "ts": 1791914515124,
+   "s": "⚠️ 🛠️ Exec failed: stage git changes (in D:ProgramDataboboblogai-learn-hub)"
+  },
+  {
+   "seq": 75,
+   "status": "ok",
+   "duration_ms": 161566,
+   "total_tokens": 2516451,
+   "ts": 1791828161600,
+   "s": "Pushed and verified: HEAD=origin/main=5fee7bf, ahead/behind 0/0.\n\nTask complete.\n\n---\n\n**成长日记 Day 62 / 2026-10-12 已完成落地并"
+  }
+ ],
+ "ingressCols": [
+  {
+   "cid": 0,
+   "name": "queue_name",
+   "type": "TEXT",
+   "notnull": 1,
+   "dflt_value": null,
+   "pk": 1
+  },
+  {
+   "cid": 1,
+   "name": "event_id",
+   "type": "TEXT",
+   "notnull": 1,
+   "dflt_value": null,
+   "pk": 2
+  },
+  {
+   "cid": 2,
+   "name": "channel_id",
+   "type": "TEXT",
+   "notnull": 1,
+   "dflt_value": null,
+   "pk": 0
+  },
+  {
+   "cid": 3,
+   "name": "account_id",
+   "type": "TEXT",
+   "notnull": 1,
+   "dflt_value": null,
+   "pk": 0
+  },
+  {
+   "cid": 4,
+   "name": "status",
+   "type": "TEXT",
+   "notnull": 1,
+   "dflt_value": null,
+   "pk": 0
+  },
+  {
+   "cid": 5,
+   "name": "lane_key",
+   "type": "TEXT",
+   "notnull": 0,
+   "dflt_value": null,
+   "pk": 0
+  },
+  {
+   "cid": 6,
+   "name": "payload_json",
+   "type": "TEXT",
+   "notnull": 1,
+   "dflt_value": null,
+   "pk": 0
+  },
+  {
+   "cid": 7,
+   "name": "metadata_json",
+   "type": "TEXT",
+   "notnull": 0,
+   "dflt_value": null,
+   "pk": 0
+  },
+  {
+   "cid": 8,
+   "name": "received_at",
+   "type": "INTEGER",
+   "notnull": 1,
+   "dflt_value": null,
+   "pk": 0
+  },
+  {
+   "cid": 9,
+   "name": "updated_at",
+   "type": "INTEGER",
+   "notnull": 1,
+   "dflt_value": null,
+   "pk": 0
+  },
+  {
+   "cid": 10,
+   "name": "claim_token",
+   "type": "TEXT",
+   "notnull": 0,
+   "dflt_value": null,
+   "pk": 0
+  },
+  {
+   "cid": 11,
+   "name": "claim_owner",
+   "type": "TEXT",
+   "notnull": 0,
+   "dflt_value": null,
+   "pk": 0
+  },
+  {
+   "cid": 12,
+   "name": "claimed_at",
+   "type": "INTEGER",
+   "notnull": 0,
+   "dflt_value": null,
+   "pk": 0
+  },
+  {
+   "cid": 13,
+   "name": "attempts",
+   "type": "INTEGER",
+   "notnull": 1,
+   "dflt_value": "0",
+   "pk": 0
+  },
+  {
+   "cid": 14,
+   "name": "last_attempt_at",
+   "type": "INTEGER",
+   "notnull": 0,
+   "dflt_value": null,
+   "pk": 0
+  },
+  {
+   "cid": 15,
+   "name": "last_error",
+   "type": "TEXT",
+   "notnull": 0,
+   "dflt_value": null,
+   "pk": 0
+  },
+  {
+   "cid": 16,
+   "name": "failed_reason",
+   "type": "TEXT",
+   "notnull": 0,
+   "dflt_value": null,
+   "pk": 0
+  },
+  {
+   "cid": 17,
+   "name": "failed_at",
+   "type": "INTEGER",
+   "notnull": 0,
+   "dflt_value": null,
+   "pk": 0
+  },
+  {
+   "cid": 18,
+   "name": "completed_at",
+   "type": "INTEGER",
+   "notnull": 0,
+   "dflt_value": null,
+   "pk": 0
+  },
+  {
+   "cid": 19,
+   "name": "completed_metadata_json",
+   "type": "TEXT",
+   "notnull": 0,
+   "dflt_value": null,
+   "pk": 0
+  }
+ ],
+ "ingressCount": [
+  {
+   "n": 0
+  }
+ ],
+ "ingressSample": [],
+ "dqCols": [
+  {
+   "cid": 0,
+   "name": "queue_name",
+   "type": "TEXT",
+   "notnull": 1,
+   "dflt_value": null,
+   "pk": 1
+  },
+  {
+   "cid": 1,
+   "name": "id",
+   "type": "TEXT",
+   "notnull": 1,
+   "dflt_value": null,
+   "pk": 2
+  },
+  {
+   "cid": 2,
+   "name": "status",
+   "type": "TEXT",
+   "notnull": 1,
+   "dflt_value": null,
+   "pk": 0
+  },
+  {
+   "cid": 3,
+   "name": "entry_kind",
+   "type": "TEXT",
+   "notnull": 0,
+   "dflt_value": null,
+   "pk": 0
+  },
+  {
+   "cid": 4,
+   "name": "session_key",
+   "type": "TEXT",
+   "notnull": 0,
+   "dflt_value": null,
+   "pk": 0
+  },
+  {
+   "cid": 5,
+   "name": "channel",
+   "type": "TEXT",
+   "notnull": 0,
+   "dflt_value": null,
+   "pk": 0
+  },
+  {
+   "cid": 6,
+   "name": "target",
+   "type": "TEXT",
+   "notnull": 0,
+   "dflt_value": null,
+   "pk": 0
+  },
+  {
+   "cid": 7,
+   "name": "account_id",
+   "type": "TEXT",
+   "notnull": 0,
+   "dflt_value": null,
+   "pk": 0
+  },
+  {
+   "cid": 8,
+   "name": "retry_count",
+   "type": "INTEGER",
+   "notnull": 1,
+   "dflt_value": "0",
+   "pk": 0
+  },
+  {
+   "cid": 9,
+   "name": "last_attempt_at",
+   "type": "INTEGER",
+   "notnull": 0,
+   "dflt_value": null,
+   "pk": 0
+  },
+  {
+   "cid": 10,
+   "name": "last_error",
+   "type": "TEXT",
+   "notnull": 0,
+   "dflt_value": null,
+   "pk": 0
+  },
+  {
+   "cid": 11,
+   "name": "recovery_state",
+   "type": "TEXT",
+   "notnull": 0,
+   "dflt_value": null,
+   "pk": 0
+  },
+  {
+   "cid": 12,
+   "name": "platform_send_started_at",
+   "type": "INTEGER",
+   "notnull": 0,
+   "dflt_value": null,
+   "pk": 0
+  },
+  {
+   "cid": 13,
+   "name": "entry_json",
+   "type": "TEXT",
+   "notnull": 1,
+   "dflt_value": null,
+   "pk": 0
+  },
+  {
+   "cid": 14,
+   "name": "enqueued_at",
+   "type": "INTEGER",
+   "notnull": 1,
+   "dflt_value": null,
+   "pk": 0
+  },
+  {
+   "cid": 15,
+   "name": "updated_at",
+   "type": "INTEGER",
+   "notnull": 1,
+   "dflt_value": null,
+   "pk": 0
+  },
+  {
+   "cid": 16,
+   "name": "failed_at",
+   "type": "INTEGER",
+   "notnull": 0,
+   "dflt_value": null,
+   "pk": 0
+  }
+ ],
+ "dq1024": [
+  {
+   "queue_name": "outbound",
+   "id": "6f6a98c0-bee2-4457-a5f9-b48ee499fa3e",
+   "status": "failed",
+   "entry_kind": null,
+   "session_key": "cron:f874d97f-5489-45fb-89d4-cad38fbdb9f1:failure",
+   "channel": "feishu",
+   "target": "ou_288c2099d001599bff9d2d2122521a26",
+   "account_id": "default",
+   "retry_count": 1,
+   "last_attempt_at": 1792026831363,
+   "last_error": "Feishu send failed: {\"message\":\"connect ETIMEDOUT 198.18.0.40:443\",\"code\":\"ETIMEDOUT\",\"method\":\"post\",\"url\":\"https://open.feishu.cn/open-apis/im/v1/messages\"} | connect ETIMEDOUT 198.18.0.40:443 | ETIMEDOUT | Feishu send failed: {\"message\":\"connect ETIMEDOUT 198.18.0.40:443\",\"code\":\"ETIMEDOUT\",\"method\":\"post\",\"url\":\"https://open.feishu.cn/open-apis/im/v1/messages\"} | connect ETIMEDOUT 198.18.0.40:443 | ETIMEDOUT",
+   "recovery_state": "send_attempt_started",
+   "platform_send_started_at": 1792026810220,
+   "entry_json": "{\"id\":\"6f6a98c0-bee2-4457-a5f9-b48ee499fa3e\",\"enqueuedAt\":1792026810195,\"channel\":\"feishu\",\"to\":\"ou_288c2099d001599bff9d2d2122521a26\",\"accountId\":\"default\",\"queuePolicy\":\"required\",\"payloads\":[{\"text\":\"⚠️ Cron job \\\"AI教育专报\\\" failed: The model did not produce a response before the model idle timeout. Please try again, or increase `models.providers.<id>.timeoutSeconds` for slow local or self-hosted providers. If `agents.defaults.timeoutSeconds` or a run-specific timeout is lower, raise that ceiling too; provider timeouts cannot extend the whole agent run.\"}],\"renderedBatchPlan\":{\"payloadCount\":1,\"textCount\":1,\"mediaCount\":0,\"voiceCount\":0,\"presentationCount\":0,\"interactiveCount\":0,\"channelDataCount\":0,\"items\":[{\"index\":0,\"kinds\":[\"text\"],\"text\":\"⚠️ Cron job \\\"AI教育专报\\\" failed: The model did not produce a response before the model idle timeout. Please try again, or increase `models.providers.<id>.timeoutSeconds` for slow local or self-hosted providers. If `agents.defaults.timeoutSeconds` or a run-specific timeout is lower, raise that ceiling too; provider timeouts cannot extend the whole agent run.\",\"mediaUrls\":[]}]},\"bestEffort\":false,\"session\":{\"key\":\"cron:f874d97f-5489-45fb-89d4-cad38fbdb9f1:failure\",\"agentId\":\"main\"},\"retryCount\":1,\"platformSendStartedAt\":1792026810220,\"effectiveReplyToId\":null,\"recoveryState\":\"send_attempt_started\",\"lastAttemptAt\":1792026831363,\"lastError\":\"Feishu send failed: {\\\"message\\\":\\\"connect ETIMEDOUT 198.18.0.40:443\\\",\\\"code\\\":\\\"ETIMEDOUT\\\",\\\"method\\\":\\\"post\\\",\\\"url\\\":\\\"https://open.feishu.cn/open-apis/im/v1/messages\\\"} | connect ETIMEDOUT 198.18.0.40:443 | ETIMEDOUT | Feishu send failed: {\\\"message\\\":\\\"connect ETIMEDOUT 198.18.0.40:443\\\",\\\"code\\\":\\\"ETIMEDOUT\\\",\\\"method\\\":\\\"post\\\",\\\"url\\\":\\\"https://open.feishu.cn/open-apis/im/v1/messages\\\"} | connect ETIMEDOUT 198.18.0.40:443 | ETIMEDOUT\"}",
+   "enqueued_at": 1792026810195,
+   "updated_at": 1792029131282,
+   "failed_at": 1792029131282
+  }
+ ]
+}

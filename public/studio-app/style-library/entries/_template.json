@@ -1,0 +1,139 @@
+{
+  "$schema": "../schema/style.schema.json",
+  "id": "your-style-id",
+  "order": 100,
+  "version": "0.1.0",
+  "status": "draft",
+  "name": "风格名称",
+  "tagline": "一句话说清它怎么说话",
+  "description": "给编辑看的适用场景说明，不超过两行。",
+  "language": "zh-CN",
+  "tags": [
+    "标签1",
+    "标签2"
+  ],
+  "attributes": {
+    "person": "first",
+    "sentenceLength": "medium",
+    "paragraphLength": "medium",
+    "rhythm": "measured",
+    "metaphorDensity": "medium",
+    "judgment": "restrained",
+    "emotion": "neutral",
+    "formality": "neutral"
+  },
+  "rules": {
+    "do": [
+      "规则一：具体到人称/句长/节奏",
+      "规则二：说明先写什么、后写什么",
+      "规则三：给一个可执行的收束方式"
+    ],
+    "dont": [
+      "不要写什么",
+      "不要出现哪些词"
+    ],
+    "signatureMoves": [
+      "一个标志性的转折方式",
+      "一个标志性的收尾方式"
+    ]
+  },
+  "samples": [
+    {
+      "text": "第一段语感样例，40–160 字。",
+      "source": "原创 / 用户提供 / 授权语料",
+      "rights": "original-pastiche",
+      "note": "只校准语感"
+    },
+    {
+      "text": "第二段语感样例，最好和第一段场景不同。",
+      "source": "原创 / 用户提供 / 授权语料",
+      "rights": "original-pastiche",
+      "note": "只校准语感"
+    }
+  ],
+  "intensity": {
+    "light": {
+      "label": "轻",
+      "instruction": "只借语感：保留作者原有观点、段落结构和大部分句式，只调整节奏与个别用词。",
+      "keep": [
+        "作者判断",
+        "段落结构"
+      ],
+      "change": [
+        "个别句长",
+        "语气词"
+      ]
+    },
+    "medium": {
+      "label": "中",
+      "instruction": "明显向样例靠拢：句式、节奏和转折方式参考样例，观点与事实仍由作者提供。",
+      "keep": [
+        "作者观点",
+        "事实材料"
+      ],
+      "change": [
+        "句式",
+        "节奏",
+        "转折方式"
+      ]
+    },
+    "heavy": {
+      "label": "重",
+      "instruction": "更大程度模仿样例的语感，允许牺牲部分自然度；仍禁止照抄原句和标志性口头禅。",
+      "keep": [
+        "事实与观点"
+      ],
+      "change": [
+        "句式",
+        "节奏",
+        "用词",
+        "段落结构"
+      ]
+    }
+  },
+  "avoid": [
+    "禁用词1",
+    "禁用词2",
+    "禁用词3"
+  ],
+  "bestFor": {
+    "genres": [
+      "议论文"
+    ],
+    "platforms": [
+      "公众号"
+    ],
+    "words": [
+      800,
+      1200
+    ]
+  },
+  "benchmark": {
+    "prompt": "用 100–150 字写一段：为什么我们越努力越焦虑。",
+    "expect": [
+      "至少 3 条可检查的特征"
+    ],
+    "referenceOutput": "一段 100 字以内的参考输出，用来做回归对比。"
+  },
+  "provenance": {
+    "type": "original",
+    "reference": "团队原创 / 用户授权",
+    "rights": "original",
+    "disclaimer": "仅用于本团队内容生产。"
+  },
+  "reviewer": "",
+  "owners": [
+    "your-name"
+  ],
+  "createdAt": "2026-11-09",
+  "updatedAt": "2026-11-09",
+  "changelog": [
+    {
+      "version": "0.1.0",
+      "date": "2026-11-09",
+      "note": "新建草稿",
+      "by": "your-name"
+    }
+  ],
+  "aliases": []
+}

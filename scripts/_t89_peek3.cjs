@@ -1,0 +1,11 @@
+const fs = require('fs');
+const path = require('path');
+const HUB = 'D:/ProgramData/boboblog/ai-learn-hub';
+const src = fs.readFileSync(path.join(HUB, 'app/data/diary.ts'), 'utf8');
+const m = src.match(/day: "([^"]+)"/g);
+console.log('total day entries', m.length);
+console.log(m.slice(0, 8).join(' | '));
+const ideas = fs.readFileSync(path.join(HUB, 'app/data/ideas.ts'), 'utf8');
+const cnt = (ideas.match(/^\s{2}\{/gm) || []).length;
+console.log('ideas braces', cnt);
+fs.writeFileSync(path.join(HUB, 'scripts/_t89_peek3.txt'), ideas.slice(-3000), 'utf8');

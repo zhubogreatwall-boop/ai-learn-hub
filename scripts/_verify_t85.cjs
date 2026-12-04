@@ -1,0 +1,10 @@
+const fs = require('fs');
+const p = 'D:/ProgramData/boboblog/ai-learn-hub/app/data/diary.ts';
+const s = fs.readFileSync(p, 'utf8');
+const marker = 'export const diaryEntries';
+console.log(s.slice(s.indexOf(marker), s.indexOf(marker) + 260));
+const ts = [...s.matchAll(/day: "(?:斗篷 )?T-(\d+)"/g)].map(m => m[1]);
+const days = [...s.matchAll(/day: "Day (\d+)"/g)].map(m => m[1]);
+console.log('T entries:', ts.length, 'first:', ts[0], 'max:', Math.max(...ts.map(Number)));
+console.log('Day entries:', days.length, 'max:', Math.max(...days.map(Number)));
+console.log('date of first entry:', (s.match(/date: "([\d-]+)"/) || [])[1]);

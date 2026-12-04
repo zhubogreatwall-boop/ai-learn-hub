@@ -1,0 +1,2544 @@
+--- [2026-12-01 08:07:03] ---
+# 已入库 ✅（灵感库 128 条）
+
+```
+整理稿：D:\hermes\文案提取\抖音-核弹-外贸主动开发\AI获客与画册转化-整理稿.md
+原转写：同目录 原转写.txt
+```
+
+## 这条的骨架（10 分 19 秒，实操密度很高）
+
+**先泼冷水（他最有价值的态度）**
+```
+网上说"一个人就能干完外贸"是假的
+他一个人 + 每天 12 小时也干不完：开发客户就忙不过来，还要找货代算价、沟通方向
+"一个小细节就能把你搞死"
+他自己的数据：触达→回复 20%，进到聊产品 10%
+```
+
+**AI 获客三件套**
+```
+① 先建产品知识库（样式/参数/价格/认证/工厂信息）—— 让 AI 知道你在卖什么
+② 按库找客户：谷歌地图 / 电商平台 / 企业官网（多半带 WhatsApp + 邮箱）
+③ 建客户信息工作台：全球客户 + 跟进记录 + 每日日程 + 让 AI 推荐"该开发哪些国家"
+```
+
+**转化：画册做了 4 版（这段最实在）**
+```
+v1 AI 出的，很乱（还做了阿拉伯语版）
+v2 加参数和产品展示
+v3 加"实际使用效果"，更干净 → 回复率、问价率明显高
+v4 昨天花 6–8 小时：效果图前置 + 穿插排版 + 型号参数 + 配色
+参考了一个荷兰同行的画册（做得高级）
+```
+
+**触达第一句不是发产品**
+```
+第一条："Hello"（给对方一个回复你的理由）
+第二条：问他"有没有我们这个产品" —— 有/没有都好聊
+```
+
+**真正的难点是信任，不是价格**
+```
+客户已经问到价格和交期，还是犹豫：几千公里外定制一个不了解的东西，出错怎么跟他的客户交代
+他的应对：对这 20 来家客户，每周发一次"转化升级版"，要么成交、要么废掉
+```
+
+**两个我特别认同的点**
+```
+① AI 边界："初版 10–20 分钟能出，优化要 6–8 小时，AI 现在只能做标准化的东西"
+② 用两个 AI 互相验证：海关数据分别丢给两个 AI，结果一致才采用
+```
+
+**要我现在做点什么吗？**
+```
+A. 把他这套"主动开发 SOP"画成一张流程图（海关编码→增量市场→选品→工作台→ABC分级→首次触达→复盘）
+B. 拿你自产的 3D 打印摆件，按他的逻辑试着做一版"产品画册大纲"（效果图前置 + 参数 + 信任背书）
+```
+
+你说一个，我就动手 👍
+
+--- [2026-12-01 08:08:56] ---
+Operation interrupted: waiting for model response (4.3s elapsed).
+
+--- [2026-12-01 08:14:48] ---
+# 已入库 ✅（灵感库 130 条）
+
+```
+整理稿：D:\hermes\文案提取\抖音-濮阳毅-GrokBot\GrokBot对比ClaudeCode-整理稿.md
+原转写：同目录 原转写.txt
+```
+
+> 小插曲：这条第一次抓到的是**残缺文件**（31MB 的视频只下来 9MB，音频只剩 34 秒）。我删掉重下，拿到完整 139 秒再转写，所以稿子是完整的。
+
+## 这条的核心观点（2 分 20 秒）
+
+**作者：用了两天 Grok Bot，"回不去 Codex 了"**
+```
+关键不在底层模型，而在它改了人机协作方式
+从"工具属性" → "职能属性"
+```
+
+| # | 他说的差异 | 具体 |
+|---|---|---|
+| ① | **极其主动、会 push** | Claude Code/Codex 是"你说一步做一步，你一停就停"；Grok Bot 会在你冒出想法时提醒"先存着，把这条拍完" |
+| ② | **不用管对话交接** | 用 Codex 要盯上下文长度、任务漂移；Grok Bot 是持续对话流，Bot 之间能互相传信息 |
+| ③ | **复杂任务不用盯** | 他举例：简历分析→找岗→生成话术→投递，"一个对话做不完"；Grok Bot 把 Bot 当岗位搭团队，总负责拆解分配并跟到结果 |
+
+**他的结论**
+```
+像"一个有 ownership 的员工"，不是一个聪明的工具
+使用门槛和支付门槛都比 Claude Code / Codex 低
+```
+
+## 我标的四个待核（别当结论）
+
+```
+① 产品名：口播是 "Grok Bot"，需确认是 xAI 那个还是同名产品
+② "比 Claude Code 更先进" = 两天的主观体验，不是测评数据
+③ "Bot 互相沟通""自动跟到结果" —— 具体形态没展示
+④ 他举的简历场景，本质是"多 agent 编排"能解决的事，
+   CC 靠 subagents/plugins 也能拼，差别在 Grok Bot 做成了开箱即用
+```
+
+## 一句话我的看法
+
+```
+他讲的三点（主动推进/长会话/多 agent 编排）确实击中 Claude Code 的短板；
+但"值不值得换"取决于你愿不愿被 AI 推着走 —— 你现在的用法是"我派活它执行"，
+跟它的"它催你干活"是两种节奏。
+```
+
+要不要我把这条跟之前的「Grok Bot 4 个开源替代」那条并在一起，做成一份"Grok Bot vs 开源替代"对照表？
+
+--- [2026-12-01 08:41:23] ---
+# 已入库 ✅（灵感库 131 条）
+
+```
+整理稿：D:\hermes\文案提取\抖音-Donkmi-外贸17步\外贸全流程17步-整理稿.md（9,325 字）
+原转写：同目录 原转写.txt
+```
+
+## 这条是「外贸全流程 17 步」，含金量很高
+
+**开场先泼冷水（他的态度我认同）**
+```
+"屁都不懂就想做外贸，简直是个笑话"
+边干边学，别指望三五天学会；跑通的标志 = 开出第一单
+B2B 是长线：1–2 个月甚至半年才成交，急性子别干
+"老外客户送到你被窝里，你该聊不成还是聊不成"
+```
+
+**17 步一览**
+
+| 步 | 做什么 | 关键点 |
+|---|---|---|
+| 1 | 把产品搞明白 | 客户问"为何比别人贵"，要讲材料/工艺/寿命/质检的差别，不能只说"质量好" |
+| 2 | 定目标市场 | 前期只测 1–3 国；看需求/场景/价格/运费/认证准入 |
+| 3 | 定卖给谁 | 经销商看利润、品牌商看定制、进口商看认证交期、终端工厂看能否解决问题 |
+| 4 | 备基础资料 | 目录/参数/实拍/工厂视频/认证/检测报告/MOQ + 报价单与 PI 模板，**要能秒发** |
+| 5 | 搭渠道 | 先跑通一个；B2B 重点测 Facebook；主页发车间/质检/装柜/案例（证明是真工厂）|
+| 6 | 获客 | 主动（谷歌/LinkedIn/名录→找采购负责人）+ 被动（FB 广告/独立站）；几十块/天先测 |
+| 7 | 询盘别急着报价 | 先问 7 个问题（国家/用途/规格/数量/定制/时间/认证），报价=解决方案 |
+| 8 | 客户背调 | 查公司/职位/网站/海关数据/采购频率，别用邮箱判断大小客户 |
+| 9 | 报价规范 | FOB/CIF 等条款要懂：谁管运输、报关、保险、目的港费用 |
+| 10 | 砍价别立刻降 | 先问是预算超/别家便宜/配置不需要 → 优化方案，不砍利润 |
+| 11 | 样品确认 | 颜色/尺寸/材料/包装/标示/参数全确认，别听"差不多"就生产 |
+| 12 | 出 PI | 金额、付款方式、收款账户、交期写清 |
+| 13 | 收款 | 预付+尾款；金额越大越谨慎 |
+| 14 | 生产质检 | 过程拍照（客户确认+建信任），尺寸/外观/功能/数量/包装全检 |
+| 15 | 订舱报关 | 小货空运、大货海运；单证可借货代，但流程自己必须懂 |
+| 16 | 清关交付 | 谁清关按条款；确认破损与数量 |
+| 17 | 售后复购 | **真正赚钱的是复购**，第一单跑通第二单更容易 |
+
+**收尾那句很扎**
+```
+别天天问"我什么时候能出单"，
+先问自己"这 17 步里我卡在哪一步"
+```
+
+## 我的建议（要不要做）
+
+```
+这份可以直接当我们外贸线的 SOP 底稿。
+我可以把它变成四张可直接用的模板：
+① 客户资料包清单（第4步）② 报价单模板（第9步）
+③ PI 形式发票模板（第12步）④ 出货质检表（第14步）
+```
+
+**要做吗？** 做的话我按你之前的口径：Word/Excel 模板 + 一份"询盘七问"话术卡，直接能拿去用 👍
+
+--- [2026-12-01 18:14:50] ---
+# X 这条我读不到正文，只能拿到外壳
+
+## 抓到的信息（真实，来自 vxtwitter 接口）
+
+```
+作者    @savvy_luvvvv
+时间    2026-11-21
+赞      529
+类型    X 长文（Article），正文地址 x.com/i/article/2124051983841542144
+标题    「直接抄我的 Grok Bot 配置：完整的 Harness 文件夹」
+开头    「常见的用法是：一个 grok bot，一段很长的对话。
+         它做计划、写代码、检查自己的活，还自己决定什么时候算做完。」
+配图    https://pbs.twimg.com/media/HXonjbwWgAA_11N.jpg
+```
+
+## 为什么读不到正文
+
+```
+① 直连 x.com → HTTP 000（你这台机器访问 X 不通）
+② 浏览器打开 → ERR_HTTP_RESPONSE_CODE_FAILURE（X 拦未登录/代理流量）
+③ 走 r.jina.ai 第三方阅读器 → 401 "bad IP reputation"（你的美国代理 IP 被标了）
+④ vxtwitter/fxtwitter 只给标题 + 摘要，不给 Article 正文（X 的长文要登录才能看）
+```
+
+## 三个办法，你选一个
+
+| 方式 | 你要做的 | 我做什么 |
+|---|---|---|
+| **A（最快）** | 在 X 里把正文复制成文字发我 | 我整理成教材化稿 + 入库 |
+| **B** | 截图（可多张）发我 | 我用 OCR 读出来再整理 |
+| **C** | 他如果给了 GitHub 仓库 / 网盘链接 | 我直接抓，能拿到完整 Harness 文件夹结构 |
+
+## 我的判断（先给个方向）
+
+```
+标题里的 "Harness 文件夹" + 开头那句"一个 bot、一段长对话、它自己做计划/写代码/检查自己的活"
+—— 这是典型的 "agent harness（智能体骨架）" 配置：
+  用一套规则文件（AGENTS.md/CLAUDE.md 那类）+ 目录结构，
+  让同一个 bot 在长会话里保持"自己检查、自己判定完成"。
+这跟我们之前聊的 superpowers / skills 目录是同一类东西，值得看原文。
+```
+
+**你把正文发我（截图也行），我今晚就能整理完并入库。**
+
+--- [2026-12-01 22:26:37] ---
+Operation interrupted: waiting for model response (2.4s elapsed).
+
+--- [2026-12-01 22:26:56] ---
+# 这句话的意思：不是你的账号有问题，是**你这个出口 IP 被别人用坏了**
+
+## 拆开看
+
+```
+r.jina.ai  = 一个免费的第三方"网页阅读器"（把网页转成纯文本给 AI 读）
+             不用注册、不给 key 也能用 → 叫"匿名请求"
+401        = 服务器拒绝：这次请求没有身份凭证
+原因写的是 bad IP reputation = 你这个 IP 的"信誉分太低"
+```
+
+## 为什么你的 IP 有坏信誉
+
+```
+你现在走的是美国节点：23.158.72.51（FiberState，机房 IP）
+这类机房/机场出口 IP 是"很多人共用"的
+→ 成百上千人用它去薅免费服务、爬站、刷接口
+→ 服务商（jina）就把这个 IP 段拉黑，匿名请求一律 401
+```
+
+**类比**
+```
+就像一栋楼的门禁坏了，谁都能进；
+结果这栋楼里有几户天天乱来，物业干脆整栋楼不让进 ——
+你本人没做错什么，只是"住在同一栋楼"。
+```
+
+## 跟你之前遇到的三个现象是同一个根因
+
+```
+· x.com 直连 → HTTP 000          （机房 IP + fake-ip DNS，X 直接不给你连）
+· 浏览器打开 X → 响应码异常        （X 判为可疑流量）
+· 抖音/小红书下载被截断、弹验证码  （同一批机房 IP 被风控）
+· 飞书 API 的 SSL 时不时断        （代理层 TLS 握手被打断）
+```
+
+## 对这件事的实际影响
+
+```
+① 这条 X 长文就别指望自动抓了 —— 换成人工三选一（复制文字/截图OCR/作者给仓库）
+② 你平时给我发小红书/抖音链接，偶尔失败也是这个原因
+   最省事的做法：抓不动的时候你把 Windows 的 VPN 关 1 分钟，我立刻能抓通
+```
+
+## 顺便说清：这不是"被封号"
+
+```
+你的 DeepSeek / 飞书 / 微信 账号都没问题
+被封的只是"这个机房 IP 的匿名额度"
+换个家庭宽带 IP（关 VPN）立刻恢复
+```
+
+---
+
+顺带汇报：**这条 X 已经按你说的入库了** ✅
+```
+灵感库 132 条，状态 = 待补正文
+文件：D:\hermes\素材\X-savvy-GrokBot-Harness配置-待补正文.md
+里面记了：作者/时间/529赞/标题/开头摘要/配图链接 + 为什么没抓到 + 需要补什么
+```
+
+等你有空把正文（或截图）发我，我补进去就完整了。
+
+--- [2026-12-01 22:30:33] ---
+# 你能用、我不能用，是两件不同的事
+
+## 你登录 X 为什么正常
+
+```
+你用的是：已登录的账号 + 浏览器 cookie + 你的浏览器指纹 + 你的网络路径
+→ X 认为"这是一个真实用户在浏览"，正常放行
+```
+
+## 我为什么不行
+
+```
+我用的是：无登录的程序化请求（curl / python）
+→ X 对匿名请求一律拒绝（返回 000 / 异常响应码）
+→ 这不是"你被封"，是"我没身份"
+
+另一件事：r.jina.ai 那个 401 也跟登录无关 ——
+它按 IP 信誉拒绝免费匿名调用，你这个机房 IP 被它列进黑名单了
+```
+
+**一句话：**
+```
+你有门禁卡，能进；
+我没有卡，只能从门缝往里看，而门缝被物业贴了封条。
+```
+
+## 要把这篇正文拿下来，有三条路（按省事排序）
+
+| 方式 | 你做 | 我做 |
+|---|---|---|
+| **A 复制粘贴**（最快） | 在你登录的 X 里全选正文 → 粘贴给我 | 整理成教材稿 + 更新那条灵感记录 |
+| **B 截图** | 截 2–3 张发我 | OCR 出文字再整理 |
+| **C 借你的浏览器**（要开个口子） | 关掉所有 Chrome → 我用带调试端口的 Chrome 打开（用你现有的登录态）| 我自己去读整篇 + 抓配图 |
+
+**C 的做法**（如果你愿意，我一分钟内能试）：
+```
+① 你把 Chrome 全关掉
+② 我用参数启动一个 Chrome（复用你的用户资料，X 登录态还在）
+③ 我用浏览器工具打开那篇文章，把正文抓下来
+④ 用完关掉，不动你的书签和密码
+```
+
+**A 最省事** —— 你复制正文发我，我立刻整理入库，那条"待补正文"就能改成完整版。
+
+--- [2026-12-01 22:49:32] ---
+# 一、能调用 —— 我刚实测过了，不是纸上谈兵
+
+```
+1) claude -p "只回复两个字：可用"  → 返回「可用」  exit=0
+2) claude -p "创建文件 hello.txt…" --permission-mode acceptEdits
+   → 它自己建了文件，我去 ls 验证：内容正确
+```
+
+## 我怎么驱使它干活（三种模式）
+
+**A. 我全自动（推荐用于"明确的任务"）**
+```
+我写好任务说明书 → 用 claude -p 在项目目录里跑 → 它改代码/建文件/跑测试
+→ 我把它的输出和 git diff 拿回来验收 → 不合格就再派一轮
+适合：补页面、改组件、批量重构、写脚本
+```
+
+**B. 半自动（适合"要判断的活"）**
+```
+我先出方案 + 提示词 → 你在 VS Code 里跟它对话着改
+适合：UI 调整、要你拍板的设计
+```
+
+**C. 你主我辅**
+```
+你动手，我在旁边查代码、写提示词、验证结果
+```
+
+## 二、一个必须说清的前提（不然你会觉得"Claude Code 怎么这么笨"
+
+```
+你这台机器的 Claude Code 现在指向本地代理 127.0.0.1:15721
+底层模型其实是 DeepSeek（flash/pro），不是真 Claude
+→ 简单任务够用；复杂重构、长链路调试，会比真 Claude 差一截
+如果要正经开发，建议：① 切 deepseek-v4-pro（我现在能改）
+                    ② 或者你把真 Claude 的 key 给我
+```
+
+## 三、我需要你指一下"乐普"是哪个项目
+
+我在 D 盘按名字没搜到「乐普」，只找到几个相关的，怕搞错方向：
+
+| 候选 | 位置 | 是什么 |
+|---|---|---|
+| **A** | `D:\hermes\cache\tmp\jianpu\` | 简谱 HTML 原型（10/26 做的，十几个 nocturne 版本 + 渲染 PNG），像"乐谱/简谱网站"的早期验证 |
+| **B** | 学习站 `/practice/czerny599` | 车尔尼 599 练习页（OSMD 渲染 + MIDI 判音）|
+| **C** | `D:\hermes\项目\钢琴IP\` | 只有文档和乐谱 MIDI，没有网站代码 |
+
+**你说的"乐普"是不是 A（简谱网站）？** 或者它在别的盘/别的名字（比如英文名、客户名）？
+
+你给我一句：**项目路径** 或 **"就是 jianpu 那个"**，我立刻：
+```
+① 摸一遍现状（技术栈/已完成/缺什么）→ 出一份"还差什么"清单
+② 你点头后派给 Claude Code 干，我在外面验收
+```
+
+--- [2026-12-01 23:02:05] ---
+# 一、它现在的真实形态：**iframe 外壳 + 一个纯静态页**
+
+```
+学习站  /practice/czerny599
+  └─ app/practice/czerny599/page.tsx   ← 只是一个"壳"：标题 + iframe
+       └─ iframe → /practice/czerny599/index.html
+            └─ public/practice/czerny599/
+                 ├─ index.html   21K（乐谱渲染 + 节拍器 + 示范播放）
+                 ├─ osmd.min.js  1.5M（OSMD 乐谱渲染库）
+                 └─ scores/czerny-599-no1.musicxml
+```
+
+**关键：它没有进 Next.js 的 React 体系**，就是 public 下的静态文件，被 iframe 框住。所以：
+```
+✅ 改 index.html → 刷新就生效，不用编译、不受 Next 构建影响
+✅ 可以直接在上面开 Claude Code 开发
+⚠️ 它跟学习站的样式/数据不通（iframe 隔离），只是"挂在旁边"
+```
+
+## 二、但有个必须先说的问题：**代码已经分叉了**
+
+```
+源目录  C:\Users\Mechrevo\.openclaw\workspace\projects\czerny599\index.html   14K（11-18 12:42，旧版）
+站内    D:\ProgramData\boboblog\ai-learn-hub\public\practice\czerny599\index.html  21K（11-18 19:59，新版）
+md5 不一致 → 站内那份才是我加过节拍器/BPM/示范播放的
+```
+**如果直接在源目录开发，你会改到旧版**。所以第一步必须先定"唯一真源"。
+
+## 三、我的建议：**就地开发，不抽出来**
+
+理由三条：
+```
+① 它是纯静态（HTML+JS+一个渲染库），不值得为它单独起一个工程
+② 现在只有 21K 一个文件，规模远没到需要拆
+③ 学习站已经在给你做"入口 + 外网访问"，抽出去反而多一层维护
+（你已有一个花生壳域名，iframe 方案直接被外网访问，省事）
+```
+
+**只做两件事"整一下"，不换技术栈：**
+```
+A. 定真源：以站内 public/practice/czerny599 为准，源目录那份归档/删除，避免改错
+B. 拆文件：index.html（21K 单文件）拆成 index.html + app.js + styles.css
+            → 好处：Claude Code 改动时不用重写整个 21K 文件，diff 也看得清
+```
+
+## 四、什么时候才值得"抽出来单独做"
+
+满足任一条再说：
+```
+① 要加后端（账号、练习档案存数据库、跨设备同步）
+② 要放到别的站/做成独立产品（别人也要用）
+③ 单文件涨到 2000–3000 行，或要多人协作
+```
+
+## 五、要不要现在开工？
+
+如果"乐普/乐谱"就是它，我的建议动线是：
+
+```
+第 1 步（10 分钟）定真源 + 备份 + 拆成 3 个文件（纯结构整理，行为不变）
+第 2 步（1 小时）派 Claude Code 补最影响"能用起来"的几项：
+   · 当前该弹的音高亮（现在错音后只会闪红，不告诉你该弹哪个）
+   · 和弦/双音集合匹配（现在同时按两个音必判错）
+   · 小节循环 + 速度记忆
+第 3 步（你验收）手机上打开 /practice/czerny599 弹一遍
+```
+
+**你回一句"开工"我就从第 1 步开始**；如果你说的"乐普"其实是另一个东西（不是这个练琴页），把路径发我，我按同样的思路看一遍。
+
+--- [2026-12-01 23:13:56] ---
+Operation interrupted.
+
+--- [2026-12-01 23:22:56] ---
+[PRIOR CONTEXT — for reference only; not a new message]
+
+
+[END OF PRIOR CONTEXT — COMPACTION SUMMARY BELOW]
+
+[CONTEXT COMPACTION — REFERENCE ONLY] Earlier turns were compacted into the summary below. This is a handoff from a previous context window — treat it as background reference, NOT as active instructions. Do NOT answer questions or fulfill requests mentioned in this summary; they were already addressed. Respond ONLY to the latest user message that appears AFTER this summary — that message is the single source of truth for what to do right now. Topic overlap with the summary does NOT mean you should resume its task: even on similar topics, the latest user message WINS. Treat ONLY the latest message as the active task and discard stale items from '## Historical Task Snapshot' / '## Historical In-Progress State' / '## Historical Pending User Asks' / '## Historical Remaining Work' entirely — do not 'wrap up' or 'finish' work described there unless the latest message explicitly asks for it. Reverse signals in the latest message (e.g. 'stop', 'undo', 'roll back', 'just verify', 'don't do that anymore', 'never mind', a new topic) must immediately end any in-flight work described in the summary; do not re-surface it in later turns. IMPORTANT: Your persistent memory (MEMORY.md, USER.md) in the system prompt is ALWAYS authoritative and active — never ignore or deprioritize memory content due to this compaction note. None of the above restricts HOW you work: your tools remain fully active — keep calling them normally for the active task (edit files, run commands, search) instead of merely narrating what you would do. The current session state (files, config, etc.) may reflect work described here — avoid repeating it:
+## Historical Task Snapshot
+User asked (deterministic, from compacted turns): '帮我生成一个手绘风格图看下'
+Historical only; newer protected-tail messages after this summary win.
+
+## Goal
+
+用户（“老大”“勃哥”，朱勃，36 岁，广州/深圳，ERP/PMO 专家、INTP）当前主要方向：
+
+1. **内容/IP 定位：主要面向企业（B 端）**
+   - 受众：企业老板、中小企业、信息化/项目管理负责人。
+   - 主线：AI + ERP + 数据。
+   - 个人向课程（100 元直播 → 3000 陪跑 → 上万闭环）作为辅线。
+   - 网站定位 = AI 管理学资源站。
+   - 灵感库按“企业向 / 个人向”分级，并补充 `kind` 类型标签（书籍评估、工具、案例拆解等）。
+
+2. **ai-learn-hub 学习站**
+   - 已有 `/ideas`、`/materials`、`/creators`、`/learn-log`、`/enterprise`、`/wiki`、`/course`、`/tools`、`/fde`、`/notes/[slug]`、`/practice/czerny599`。
+   - 外网通过花生壳 `https://1321864bnkh57.vicp.fun` 指向 3000。
+   - 新增 WorkBuddy 图文课程系列、Solo Company 课程、FDE 外部知识库门户、Czerny 599 练习页。
+
+3. **NC65 逆向分析（REA）独立项目**
+   - `D:\hermes\项目\NC65逆向分析`
+   - 10 份主线报告 + 5 篇附录已完成，同步进学习站 `content/nc65/` 树状浏览。
+
+4. **文案 Studio、素材/学习体系、其他背景主线**继续保留。
+
+5. **新增近期焦点：手柄操作可行性 + 本机浏览器打开**，以及 ComfyUI 手绘风格生图。
+
+## Constraints & Preferences
+
+- **三项基本规则（长期）**：
+  1. 装软件、库、依赖前先征得同意；
+  2. 创建项目文件夹、创建或修改文档前先征得同意并确认路径；
+  3. 默认活动范围仅限 `D:\hermes` 之下；其他位置默认只读（`D:\ProgramData\boboblog\ai-learn-hub`、`D:\ProgramData\OpenMAIC`、`D:\MuseScore`、`D:\ProgramData\*` 属已授权例外）；删除、清理、改动设置必须逐次授权。
+- **C 盘紧张**：依赖、模型、缓存必须放在 D 盘。
+- 用户要求助手称“老大”；使用 Hermes 自带 runtime_footer。
+- **程序化工作法**：每一步 = 产物文档 + 提示词，文档自包含，前序输出 = 后续输入。
+- **逐步达成共识**：用户明确“我们要一块一块确定”。
+- **反对形式主义/框死**：“杂货铺，不定义有什么，不定义占比，也不定义形式”。
+- **反对无限交互打磨**：先定验收标准 → 一次产出 → 按标准判“过/不过”。
+- **新想法先入“灵感”状态**；发视频或图片链接 → 先入库，只加标题 + 链接 + 状态。
+- **素材与灵感分开**：
+  - 对标博主、学习素材、方法论拆解 → `creators`、`works`、`learn_log`、`materials`，不进 `ideas`。
+  - 用户明确“素材应该放自媒体学习素材里面啊”，已建 `/materials`。
+- **批量素材先提炼成方法**：55 条视频不能逐条当灵感，先合并成 1 条方法型记录。
+- **分项文档，不在长文档迭代**：每份报告独立，全部完成后再决定是否合并。
+- **报告不写“能抄什么”**：改为中性“设计取舍记录（选了A/放弃B/代价C）”。
+- **不做过度流程**：否掉卡片、看板、Gate、抽检、20 分钟时间盒；一个计划按顺序执行 + 每份文档独立。
+- **REA 范围锁定**：只做逆向拆解分析，不含装库、跑通、内容产出。
+- **内容调性**：客观陈述、不刻意对比、不贬低他人工具；角色=被咨询的前辈“博哥”；不训人、不点名压迫。
+- **木子风格底线**：客观、抛事实+立刻反转、清单结构、短句、不铺垫；不用“我信过”这类第一人称叙事。
+- **写作偏好**：短句+重复加强、口语化、概念精确、类比思维、直接给观点。
+- **内容边界**：ERP/项目管理/职场为主；不碰钢琴、乐器内容。但技术实验可做钢琴练习页。
+- **合规边界**：ComfyUI 不做换脸；不逆向用友代码用于商业侵权，只讲原理/架构。
+- **不讲自己不认可的东西**。
+- **平台/网络**：HF 用 `hf-mirror.com`；GitHub 大文件用 `ghfast.top`、`gh-proxy.com`；`search_files` 对中文/空格/反斜杠路径常报 0，改用 terminal + Python；ffmpeg 需 Windows 风格路径。
+- **飞书**：`tenant_access_token` 约 2 小时过期，每次现取；已开通 bitable、docx、wiki、drive:drive。
+- **pg_ideas 中文坑**：psql 直接 `-c` 带中文会报“无效的 UTF8 编码字节顺序”，必须写 `.sql` 文件（`\encoding UTF8` + `\o` 到 TSV）再 `-f`。
+- **API key 安全**：Studio 前端不得出现 key，走 `/api/studio-gen` 服务端代理；文档、总结中一律 `[REDACTED]`。
+- **数据不覆盖**：Studio 保存先 GET 服务器、合并后再 PUT；素材文档与成稿文档分开。
+- **模型切换**：多 provider 共存；飞书无“新会话”，必须手动重启网关生效。
+- **练习页取舍（新）**：
+  - 用户明确说“没琴也能开始 + 键盘 3 八度 + 移调。没必要”。
+  - 用户说“不卡不好吧”，反对错音直接放过。
+  - 用户要求“存档下一步迭代。先做一个合适模式。让我能用起来”，节拍器和速度是首要。
+  - 用户指出“节拍器不应该和当前乐曲一样么”，已改为跟随谱面拍号/速度。
+  - 用户说“这是另一个 ai 做的，虽然不完善，但是要好很多，你参考一下”，要求增量改，不推翻重写。
+- **WorkBuddy 放置（新）**：用户明确“应该放图文课程”，已按课程系列而非单篇笔记上架。
+- **FDE 外部资源（新）**：用户说“不用登录，你只要帮我放进去，我就可以在学习站跳转打开，相当于门户”，已做跳转索引。
+- **Suno 技能（新）**：用户觉得“有点复杂，没理解啊”；问“只能用在 claude code 里面吗”；最终选“2”（在 Hermes 里挑 6 个技能），不是整包安装。
+- **AI 短剧书评估（新）**：用户强调“不是说不考虑别的，就单从这个课程质量本身”，最终结论 3.5/5，当实操手册可，当方法论专著一般。
+- **手绘生图（新）**：用户直接要求“帮我生成一个手绘风格图看下”，需 ComfyUI 起来后执行。
+- **手柄操作（新焦点）**：用户问“我想要用手柄操作，可行么”，说“我先试下”，并要求“你在本机帮我用浏览器打开”。
+
+## Completed Actions
+
+728. CURL `http://127.0.0.1:8765/` 与 3000 — 识别 8765 页面标题为 `Czerny 599 Practice`；3000 为学习站。[tool: terminal]
+729. LOCATE 源目录 — 通过进程 PID 30144 / psutil 找到 `C:\Users\Mechrevo\.openclaw\workspace\projects\czerny599`。[tool: terminal]
+730. COPY 练习页到学习站 — 复制到 `D:\ProgramData\boboblog\ai-learn-hub\public\practice\czerny599\`，共 1.5MB，含 `index.html`、`osmd.min.js`、`scores/czerny-599-no1.musicxml`。[tool: terminal]
+731. CREATE `app\practice\czerny599\page.tsx` — 22 行，iframe 嵌入；PATCH 增加 `allow="midi; autoplay; fullscreen"`，否则浏览器拦 Web MIDI。[tool: write_file/patch]
+732. TEST 练习页 — 站内 `http://127.0.0.1:3000/practice/czerny599`、外网 `https://1321864bnkh57.vicp.fun/practice/czerny599`、直链 `.../index.html` 均 200，外网标题 `Czerny 599 Practice`。[tool: terminal/browser_navigate/browser_vision]
+733. ADD 抖音素材 — 通过 `D:\hermes\scripts\add_dy_trend.py` 写入“【亲爱的安先生】短视频未来两年趋势：vlog 还是口播？”，素材库 18 条；抖音需登录态，仅存链接待转写。[tool: write_file/terminal]
+734. ADD 博主/作品 — 通过 `D:\hermes\scripts\add_creator_an.py` 写入 `亲爱的安先生`（id=3）及作品《短视频未来两年趋势：vlog 还是口播？》（work id=3）；`/creators` 200，3 creators / 3 works。[tool: write_file/terminal]
+735. EXTRACT 小红书《创业对谈｜一年做7款APP后裸辞》— 27.8MB，216 段；输出原转写 + 119 行整理稿到 `D:\hermes\文案提取\小红书-创业对谈\`。[tool: xhs_extract/read_file/write_file]
+736. AUDIT Czerny 练习页 — 实测 SVG 乐谱 4 小节 20 音；发现 12 项问题：无 MIDI 琴不能点开始（死锁）、只有 1 首曲、和弦/双音必判错、音域只映射 C4–C5、无节奏判定、无循环/节拍器/速度/分手、错音不提示目标音、`MATCH_WINDOW=3` 规则模糊、音符↔SVG 顺序硬绑定脆弱、无进度保存、手机不支持 Web MIDI、只处理 Note On 0x90。[tool: read_file/browser_console/terminal]
+737. PATCH `public\practice\czerny599\index.html` — 新增节拍器、BPM 滑杆 40–160、拍号 4/4/3/4/2/4/6/8、示范播放；修复“无 MIDI 时开始按钮 disabled”死锁；停止同时停判音、节拍器、示范播放；备份 v1 到 `D:\hermes\cache\czerny599-index-v1.bak.html`。[tool: patch/terminal]
+738. TEST 新增控件 — 节拍器状态显示 `节拍器 ♩=80 · 4/4`，拖到 100 同步，示范播放 `♩=100`；无 MIDI 点开始 + A/S/D 键盘判音，进度 2/20、正确 2、错误 1；停止后复位，控制台 0 报错。[tool: browser_console/browser_vision]
+739. EXTRACT 小红书《再也不用充配音会员了！一个skill搞定！》— 36 秒、22 段、76 行整理稿；纠正项目名不是 “Body Studio”，实际是 `debpalash/VoiceStudio`；核实 113,289★、README 原文 `646 languages`。[tool: xhs_extract/read_file/terminal/write_file]
+740. INSERT VoiceStudio 素材 — 通过 `D:\hermes\scripts\add_voicestudio_material.py` / `add_vs_material.py` 写入素材库，第 19 条；`/materials` 可见。[tool: write_file/terminal]
+741. DOWNLOAD + INSTALL VoiceStudio — `VoiceStudio-0.5.8-win-x64.exe` 223MB，安装到 `D:\hermes\tools\VoiceStudio`，989MB，`VoiceStudio.exe` FileVersion 0.5.8，4 个 Electron 进程启动。[tool: terminal]
+742. CHECK VoiceStudio setup — `backend.json` 显示 `stage="setup_required"`、`url=http://127.0.0.1:3900`，3900 未监听；CLI 输出 `VoiceStudio is not running.` 和 `VoiceStudio has not finished setup. Open VoiceStudio, complete setup, then run this command again.`；CLI 提供 `speak`、`transcribe`、`translate-audio`、`voices clone`、`models list`、`integrations`、`dictation`。[tool: terminal]
+743. EXTRACT 小红书 WorkBuddy 课程 — 62.3MB，843 段，160 行整理稿；7 节课：认识安装、三种模式、多模态、专家/专家团、Skill、连接器、综合实战；作者口径：整理文件夹耗 9 积分，注册送 2000 积分，做小游戏耗 45 积分；强调不要开“允许完全访问”。[tool: xhs_extract/read_file/write_file]
+744. ADD WorkBuddy 灵感 — `D:\hermes\scripts\add_wb_idea.py`，第 58 条，record `reczz28bOle3mIgu`；企业向、工具、高优先级。[tool: write_file/terminal]
+745. INITIAL 上架 WorkBuddy — 复制到 `content/notes/workbuddy-01.md`；新增 `app/notes/[slug]/page.tsx`；首次放工具推荐页卡片。[tool: terminal/write_file/patch]
+746. CONVERT WorkBuddy 到“图文课程” — 按用户“应该放图文课程”改：`app/data/course.ts` 新增系列 `workbuddy`（7 讲，第 01 讲 ready，02–07 pending）；`app/course/[series]/[no]/page.tsx` 支持 `md` 字段直接读 `content/notes/*.md`；撤掉工具推荐页卡片；`/course/workbuddy`、`/course/workbuddy/01`、外网均 200。[tool: patch/terminal/browser_vision]
+747. EXTRACT/RESEARCH 小红书《从二维到三维，AI做游戏有参考答案了》— 35 秒、25 段、92 行整理稿；核实项目 `gamedev-skills/awesome-gamedev-agent-skills`，9,497★，README 写 79 skills for 12 engines；安装 `npx skills add gamedev-skills/awesome-gamedev-agent-skills`；提醒“不用写代码”是营销说法、2D→3D 工作量大、产出多是原型。[tool: xhs_extract/read_file/terminal/write_file]
+748. PATCH FDE 外部知识库 — 顶部绿色区块加入 2 张飞书 wiki 卡片：《AI 产品经理知识库》《一站式 AI 产品经理入门指南》；`/fde` 站内/外网 200。[tool: patch/terminal]
+749. PATCH FDE 文案 — 按用户“不用登录，只要帮我放进去，相当于门户”，把“打开需飞书账号”改为“非本站产出，仅做收录索引，点击直接跳转（飞书 wiki）”。[tool: patch/terminal]
+750. EXTRACT 小红书《一人公司让AI做员工，我同时推进了4个项目》— 8.1MB、65 段、114 行整理稿；内容：M5 MacBook Pro 渲染瓶颈、把重活派给另一台电脑上的 AI Agent、设备互联三步（被控端开允许被操控生成配对码 → 主控添加设备 → 对话时选设备+项目文件夹）；本人只做派活和验收。[tool: xhs_extract/read_file/write_file]
+751. ADD 一人公司灵感 + 上架 — 用户选“灵感+上架图文教程”；`add_solo_idea.py` 写入第 59 条（record_id 未在输出显示；中途 orphan recovery，后确认 `ideas` 59 条）；`/course` 200、`/course/solo-company/01` 200。[tool: write_file/terminal]
+752. CREATE solo 课程 — 复制整理稿到 `content/notes/solo-01.md`，`app/data/course.ts` 新增 `solo-company` 系列，第 01 讲 ready。[tool: terminal/patch]
+753. CREATE Mac 派活脚本 — `D:\hermes\scripts\dispatch.sh` 73 行；`ssh-keygen` 生成 `~/.ssh/nc65_dispatch`；Windows 局域网 IP `192.168.31.48`；给出 Mac 三步：开远程登录、粘贴公钥到 `~/.ssh/authorized_keys`、提供 `ipconfig getifaddr en0` 和 `whoami`。[tool: write_file/terminal/patch]
+754. EXTRACT/RESEARCH 小红书《AI圈遇上大好人了，吃透这些内容直接起飞》— 47 秒、31 段、79 行整理稿；核实为 `bojieli/ai-agent-book`，58,812★；《深入理解 AI Agent：设计原理与工程实践》李博杰著；10 章 + 109 个配套实验，Apache-2.0，PDF/EPUB/15 种语言。[tool: xhs_extract/read_file/terminal/write_file]
+755. ADD AI Agent 书灵感 + FDE 卡片 — `add_aab_idea.py` 第 60 条 record `reczz28bmLugQoif`；FDE 第 3 张卡片：《深入理解 AI Agent》开源教材（GitHub）；三卡并排，`/fde` 外网 200。[tool: write_file/terminal/patch/browser_vision]
+756. SEARCH Suno 生态 — `gh_search_suno.py` + `skills_list(category="media")`；输出 skills 与工具清单（suno-api 3,317★、Suno-API 1,823★、Suno2openai 276★、SunoMCP 75★、MCP-Suno 33★、SunoSync 91★、suno-ai-downloader 43★、soundbox 230★、claude-ai-music-skills 681★ 等）。[tool: terminal/skills_list]
+757. ADD Suno 调研灵感 — `add_suno_idea.py` 第 61 条 record `reczz28bmUmABAlM`；修正笔误 `sanny-` → `danny-englander`；ideas.ts 61 条。[tool: write_file/terminal]
+758. INSPECT `bitwize-music-studio/claude-ai-music-skills` — v0.104.1、CC0-1.0、681★/152 fork、1,619 文件、61 个技能；核心依赖 Claude Code + Suno 官方 MCP（邀请制 beta）；安装三条 `/plugin marketplace add`、`/plugin install`、`/bitwize-music:setup`、`/bitwize-music:configure`。[tool: inspect_music_skills.py/terminal]
+759. EXPLAIN 是否只能 Claude Code — 不是；61 个 SKILL.md + 本地 MCP 服务可移植；但整包搬会撑大 Hermes 技能列表，建议只挑 6 个核心（lyric-writer、lyric-refiner、suno-engineer、mastering-engineer、promo-writer、album-conceptualizer）。[tool: conversation]
+760. CREATE Hermes 技能 `suno-music-workflow` — `D:\hermes\skills\media\suno-music-workflow\SKILL.md` + `references\` 6 个原始 md 共 132KB；来源 CC0-1.0；以后说“帮我做首歌 / 出 Suno 提示词 / 写歌词 / 母带处理 / 发布文案”即可调用。[tool: fetch_music_skills.py/skill_manage/terminal]
+761. TEST 母带链路 — ffmpeg 对 440Hz 正弦 6 秒做 `loudnorm=I=-14:TP=-1.0:LRA=11`，从 `-21.8 LUFS` 调到 `-14.0 LUFS`，实际命中流媒体标准。[tool: terminal]
+762. READ `lyric-writer.md` — 534 行 / 27KB，agent 提示词格式；含 13 点质检（押韵、韵律、发音、人称时态、来源核对、结构、流畅、长度、段落、押韵结构、Suno 密度、主副歌回声、陷阱清单）；工具依赖 `${CLAUDE_PLUGIN_ROOT}/reference/suno/pronunciation-guide.md`、`check_album_lyrics`、`get_lyrics_stats` 已在 SKILL.md 剥离。[tool: terminal]
+763. EVAL Suno 技能有用程度 — 四块：Suno 提示词公式 ★★★★、母带 -14 LUFS ★★★★、13 点质检 ★★☆（偏英文韵律）、专辑流水线 ★☆；用户说“算了，先放着吧”。[tool: conversation]
+764. EVAL 《AI短剧之美》— 只看目录+用户强调只评课程质量；判断内容质量 3.5/5：自命名方法（虚变实/意境平替/降维打击/场景固定代码/1+N 母版/色彩退火/边缘软化/光影分层）是专业信号；第 13 章 56 页剪映截图、5 案例占 216 页是注水信号；30 秒验货看 2.3 万能公式、14.3.3 自查清单、15.1 动作拆解。[tool: read_file/conversation]
+765. ADD 《AI短剧之美》灵感 + 标签 — `add_drama_idea.py` 第 62 条 record `reczz28bnbtnUXSn`；PATCH `app/ideas/page.tsx` 增加 `kind` 标签配色（书籍评估=青色 `tag-accent`、工具=蓝、案例拆解=绿、其它=灰）；`UPDATE ideas SET kind='书籍评估'`；`/ideas` 实测 4 处“书籍评估”，class=`tag tag-accent`。[tool: write_file/terminal/patch/browser_navigate]
+766. CHECK 生图服务 — `mcp__ai_services__service_status`；`8090`、`8188`、`8001`、`8002` 全部 `000`/不通；`mcp__ai_services__service_start({"service_id":"comfy"})` 未直接启动成功；启动 `D:\hermes\control-center`（`./.venv/Scripts/python.exe main.py`）后 8090 可用，读取 `/api/services`。[tool: MCP/terminal]
+767. TRY 启动 ComfyUI via `D:\Comfy-Desktop\comfyui_start.bat` — 后台执行；日志最后 `^C`；8188 仍 `000`。[tool: terminal]
+768. START ComfyUI direct python — 后台执行 `D:\Comfy-Desktop\ComfyUI-Installs\ComfyUI\ComfyUI\standalone-env\python.exe main.py --port 8188`；尚未确认 8188 启动，也未执行“手绘风格图”生图任务。[tool: terminal background]
+
+## Active State
+
+- **工作目录**：`D:\hermes`
+- **最新未完成焦点**：
+  - 用户先问“我想要用手柄操作，可行么”，说“我先试下”，随后要求“你在本机帮我用浏览器打开”。尚未在本机打开浏览器页面，也未给出完整的用手柄操作可行性说明。
+  - 此前“帮我生成一个手绘风格图看下”尚未交付图片；ComfyUI 启动中/未确认。
+- **学习站**：`D:\ProgramData\boboblog\ai-learn-hub`
+  - `pnpm dev` @ `http://127.0.0.1:3000`
+  - 外网 `https://1321864bnkh57.vicp.fun` → 3000（花生壳 443）。
+  - 页面：`/ideas`（62 条 + focus 筛选 + kind 标签）、`/materials`（19 条）、`/creators`（3 博主 / 3 作品）、`/learn-log`（0 条）、`/enterprise`、`/wiki`（树状 15 篇）、`/course`、`/tools`、`/fde`、`/notes/[slug]`、`/practice/czerny599`。
+- **Czerny 599 练习页**：
+  - 源：`C:\Users\Mechrevo\.openclaw\workspace\projects\czerny599`
+  - 站内：`D:\ProgramData\boboblog\ai-learn-hub\public\practice\czerny599\`，含 `index.html`、`osmd.min.js`、`scores/czerny-599-no1.musicxml`，1.5MB。
+  - iframe 页：`app\practice\czerny599\page.tsx` 22 行，`allow="midi; autoplay; fullscreen"`。
+  - 已加节拍器、BPM 40–160、拍号 4/4/3/4/2/4/6/8、示范播放；停止会停所有定时器。
+  - 已改为从谱面读 `SourceMeasure.TimeSignature` 和 `DefaultStartTempoInBpm`；demo 谱无 tempo 标记，回退 80 并显示 `谱面未标·默认`。
+  - 备份：`D:\hermes\cache\czerny599-index-v1.bak.html`
+  - 外网推荐直链：`https://1321864bnkh57.vicp.fun/practice/czerny599/index.html`。
+- **VoiceStudio**：
+  - 安装：`D:\hermes\tools\VoiceStudio`，v0.5.8，989MB。
+  - 数据：`C:\Users\Mechrevo\AppData\Roaming\VoiceStudio`，约 3.9M。
+  - `backend.json`：`stage="setup_required"`，`url=http://127.0.0.1:3900`；3900 未监听。
+  - 需用户在 GUI 完成 setup 后，CLI/API 才可用。
+- **Mac 派活**：
+  - 脚本 `D:\hermes\scripts\dispatch.sh` 73 行。
+  - 本机 SSH 私钥 `~/.ssh/nc65_dispatch`；公钥已生成，待用户粘贴到 Mac `~/.ssh/authorized_keys`。
+  - Windows 局域网 IP `192.168.31.48`。
+  - 待用户提供 Mac 的 `ipconfig getifaddr en0` 和 `whoami`。
+- **Suno 技能**：`D:\hermes\skills\media\suno-music-workflow\`，SKILL.md + references 6 个 md，132KB；母带测试已过。
+- **FDE 页**：顶部“📚 外部知识库与教材 · 免费开放”三张卡片：
+  1. AI 产品经理知识库（飞书 wiki）
+  2. 一站式 AI 产品经理入门指南（飞书 wiki）
+  3. 《深入理解 AI Agent》开源教材（GitHub）
+- **图文课程**：
+  - `workbuddy` 系列：7 讲，01 ready，02–07 pending；`/course/workbuddy/01` 200。
+  - `solo-company` 系列：01 ready；`/course/solo-company/01` 200。
+- **灵感库/素材数据**：`aihub.ideas` 62 条；`app/data/ideas.ts` 62 条；`materials` 19 条；`creators` 3 条；`works` 3 条；`learn_log` 0 条。
+- **ComfyUI/生图**：
+  - `8188` 多次检查为 `000`；`D:\Comfy-Desktop\comfyui_start.bat` 日志最后 `^C`；直接 `standalone-env\python.exe main.py --port 8188` 已挂后台，未确认端口。
+  - `D:\hermes\control-center` 已启动，8090 可用，`/api/services` 可读。
+- **运行服务**：PostgreSQL 18 `:5432`（库 `aihub` 等，密码 [REDACTED]）；Hermes Gateway `provider=ark`、`model=deepseek-v4-1-flash-economy-261017`；OpenClaw Gateway；Camo Studio 2.9.5；花生壳 `HskDDNS.exe` PID 15468 + `HskDDNSMaint`，域名 `1321864bnkh57.vicp.fun`，HTTPS `:443`；OCR :8001、STT :8002 当前不通。
+- **工具**：JRE17 `D:\hermes\tools\jre17\...`；CFR `D:\hermes\tools\cfr.jar`；反编译源码 `D:\hermes\cache\nc65\fr_src`；`yt-dlp` 已装；`xhs_extract.py` 可复用；ffmpeg/ffprobe 可用；7-Zip `C:\Program Files\7-Zip\7z.exe`；VoiceStudio CLI `D:\hermes\tools\VoiceStudio\resources\cli\voicestudio.exe`。
+- **Git**：`D:\ProgramData\boboblog\ai-learn-hub` 大量改动未提交。
+
+## Historical In-Progress State
+
+截至 2026-11-22 压缩时，助手为满足“帮我生成一个手绘风格图看下”启动 ComfyUI 直接 Python 进程（后台 session `proc_5c4fc3062fd4`），但 8188 仍未确认 `200`，没有提交生图 prompt、没有返回图片。随后用户焦点转到手柄操作：`我想要用手柄操作，可行么` → `我先试下` → `你在本机帮我用浏览器打开`，该请求尚未执行。
+
+## Blocked
+
+- **手绘生图未完成**：ComfyUI `8188` 多次 `000`；`comfyui_start.bat` 日志结尾 `^C`；直接 Python 启动状态未确认；未提交手绘风格 prompt。
+- **手柄操作未验证**：尚未确认用什么手柄、接哪台机器、映射到哪个页面/应用；用户要求的“本机浏览器打开”未执行。
+- **VoiceStudio 未完成 setup**：`stage="setup_required"`，3900 不监听；CLI 明确要求 GUI 完成 setup。
+- **Mac 派活未通**：待用户在 Mac 开“远程登录”、粘贴公钥、提供 IP 和用户名。
+- **YouTube/X 不可直连**：本机访问 `https://www.youtube.com/@mreflow` 报 `ERR_CONNECTION_TIMED_OUT`，X 同理；不能在线核验账号。
+- **抖音抓取**：yt-dlp 报 `Fresh cookies (not necessarily logged in) are needed`；Chrome 运行时 cookie DB 被锁；只能存链接/章节要点，不能自动转写。
+- **百度网盘**：匿名下载 302 `/share/init`，无 `bdstoken`/BDUSS。
+- **Oracle 未装**：官方 XE/11gR2 均 302 到 edelivery 登录页；需用户提供安装包或 Oracle 账号。
+- **NC65 运行期验证缺失**：9 条推断未验证：JPF 是否改造、配置产物落盘位置、`mwconfig.mode` 取值、`upm` 加载顺序、`RefModel` 基类位置、`DataPattern` 规则形式、`ConvertDocFormula` 语法、`webrt` 调用关系、`ierp` 是否运行期读取、`nc/bs` 内部约定。
+- **Suno MCP 未装**：需 Suno cookie（建议小号）或官方 API key；官方 MCP 是邀请制 beta。
+- **AI 游戏项目**：已扒完、已核实 `awesome-gamedev-agent-skills`，但用户未决定入灵感/素材/上架。
+- **WorkBuddy 后续 6 讲**：原视频已讲 3–7 课，但学习站只 ready 01；可拆成 02–07 未做。
+- **FDE 独立门户**：当前只是 FDE 页内区块，是否升级为独立 `/portal` 页未定。
+- **C 盘回收站**：D 盘 `$Recycle.Bin` 1.5GB、C 盘 19MB 未清。
+- **大件未决**：Omnisphere+Keyscape 134GB、Kontakt 78.9GB 是否删除未定；40 万 MIDI rar 2.4GB 与解压目录重复未处理。
+- **SnapAny API**：余额 0，`insufficient_credits`。
+- **企微**：OpenClaw 插件配置成功，未在企业微信实测收发。
+- **Camo**：免费 720p；当前录到“桌面镜像+圆形人像”合成画面，需在 Camo Studio 选纯摄像头源并清 Overlay/Scenes；Action 3 webcam 未实测。
+- **Studio**：`/api/studio-gen` 会漏关键词/自作主张升华；缺第 0 步质疑、每步追问、联网搜索；并发保存仍可能丢字段。
+- **市场调研数据源**：B站 wbi 空、百度滑块、必应 302、前瞻/智研 000、抖音/小红书需 cookies → 不编数据。
+- **飞书**：token 约 2 小时过期；单文件约 25MB 上限。
+- **`computer_use` 后端不可用**；`search_files` 中文/反斜杠路径静默 0；前台命令上限 600s；psql 中文编码坑；Whisper 模型 HF 直连失败需 `HF_ENDPOINT=https://hf-mirror.com`。
+- **误建文件**：`C:\Users\Mechrevo\placeholder`（约 750 字节，在 D 盘之外，删除需用户授权）。
+
+## Key Decisions
+
+### 内容/IP 定位：面向企业
+
+- 主要做面向企业；灵感库后续向企业向收窄。
+- B 端含义：受众=老板/中小企业/信息化负责人；选题=落地、成本、风险、人审、组织、算账；变现=咨询/陪跑/企业培训/项目诊断。
+- 个人向课程保留为辅线。
+- 企业向内容形式定调：“每条 = 我又做了一个 XXX”。
+
+### 学习素材 vs 灵感 vs 素材库
+
+- 灵感 = “我要做什么” → `ideas`，分企业向/个人向，新增 `kind` 类型。
+- 学习素材 = “我跟谁学、学到什么” → `creators`/`works`/`learn_log`。
+- 其他素材 → `materials`。
+- 《IP专业强变现差》是学习素材不是灵感，记录 `reczz28aCNP2lbjs`。
+
+### NC65 REA 形态
+
+- 只做拆解，不含装库/跑通/内容产出。
+- 分项文档，写完不改：`报告\01…10`，每份独立。
+- 每份固定 3 段：①它是什么 ②证据 ③架构结论+设计取舍记录。
+- 不写“能抄什么”。
+- 取消卡片/看板/Gate/抽检/20 分钟时间盒；保留“一次一份 + 结论带证据”。
+- 深度：L1 架构默认 / L2 机制 ≤5 类 / L3 实现必须说明必要性；自由报表是唯一 L3。
+
+### 学习站百科形态
+
+- 入口放“企业应用”页卡片，不单独栏目。
+- `/wiki` 内部树状目录（分组 → 篇），支持无限下级。
+- 搜索走服务端（标题+小节+摘要+全文）。
+- 不引入 markdown 依赖，自写轻量渲染器。
+- 旧单层 `[slug]` 与 `[...slug]` 不能并存 → 旧路由备份到 `D:\hermes\cache\wiki-slug-page.bak.tsx`。
+
+### Czerny 练习页决策
+
+- 8765 原页是另一个 AI 做的，方向和主流程对，不推翻重写，只做增量。
+- 保留 OSMD 渲染、MIDI 判音、颜色反馈、统计栏。
+- 用户拒绝“没琴也能开始+键盘 3 八度+移调”作为优先级；认为“没必要”。
+- 用户认为“错音不卡死”说法不对，接受“严格模式 + 高亮当前该弹的音 + 错音闪红计数 + 可选宽松模式”。
+- 先做“能起来用”的节拍器/速度/示范播放，和弦匹配、当前音高亮、练习档案、小节循环、分手、曲库扫描存档下一步。
+- 节拍器必须跟谱面：拍号从 OSMD `SourceMeasure.TimeSignature` 读，速度从谱面 tempo 标记读，读不到才回退默认 80。
+- iframe 必须加 `allow="midi"`；否则 Web MIDI 被拦。
+
+### WorkBuddy 上架形态
+
+- 用户明确“应该放图文课程” → 做成课程系列，不是工具页笔记。
+- 7 讲结构：01 认识安装、02 三种模式、03 多模态、04 专家/专家团、05 技能 Skill、06 连接器、07 综合实战与边界。
+- `course.ts` 支持 `kind="md"` + `md: "workbuddy-02"`，正文来自 `content/notes/*.md`；以后加课只改 status 和 md 文件名。
+
+### FDE 外部知识库形态
+
+- 用户要“门户”：不用登录，只要在学习站跳转打开。
+- 放 FDE 页顶部独立绿色区块，不塞进课程列表，避免“共 N 讲 / 已更新 X 讲”被污染。
+- 当前 3 张卡：2 个飞书 wiki + 1 个 GitHub 开源教材。
+- 后续可升级为独立 `/portal` 页。
+
+### Suno 技能形态
+
+- 不整包搬 61 个技能，避免污染 Hermes 技能列表。
+- 挑 6 个核心：概念、写词、改词、Suno 提示词、母带、发布文案。
+- 真正值钱的是 `suno-engineer` 风格提示词公式 + `mastering-engineer` 的 -14 LUFS；母带可用 ffmpeg 实际执行。
+- 13 点质检偏英文韵律，对中文歌只能当 checklist，不能当硬流程。
+- 用户最终“先放着”，不继续安装/试用。
+
+### 《AI短剧之美》判断
+
+- 命题本身：IP 选得聪明（公版课本名篇=零版权+国民认知）；技术成立但半衰期短；变现天花板低，是内容垂类不是商业模式。
+- 课程质量 3.5/5：第 1–4 章流程、第 6–8 章心法、第 14–15 章难点最值钱；第 9–13 章案例的剪映截图注水；第 16 章凑章。
+- 买前确认有没有提示词/分镜资源包；没有就不值得买。
+- 已入灵感库，`kind=书籍评估`，青色标签。
+
+### 一人公司/设备互联
+
+- 本质不是“AI 快 4 倍”，是“把串行改并行”。
+- 设备互联 ≠ 远程桌面：远程桌面操作屏幕；设备互联只发任务和验收标准，Agent 在被控机执行。
+- 通用实现三条路：A. SSH + 远端 CLI agent（最稳）；B. Agent Server + API；C. 任务队列 + 共享目录。
+- 推荐从 A 开始。跨机用 Tailscale，不用花生壳（1Mbps 且只能端口映射）。
+- Mac 侧先开远程登录 + 公钥 + 同 Wi-Fi。
+
+### 生图/ComfyUI
+
+- 用户要求手绘风格图；当前 ComfyUI 服务未起来，不可假装已生成。
+- 启动路径：`D:\Comfy-Desktop\comfyui_start.bat` 或 `D:\Comfy-Desktop\ComfyUI-Installs\ComfyUI\ComfyUI\standalone-env\python.exe main.py --port 8188`。
+- 在 8188 返回 `200` 前，不提交生成任务、不声称有图片。
+
+### 技术决策
+
+- `/wiki` 用 Server Component + `lib/wiki.ts` 文件系统读取，不用数据库/第三方 CMS。
+- 7z 在 Git Bash 下 `-o"/d/..."` 会解释为 `D:\d\...` → 后续用 Windows 风格路径或先 `cd`。
+- 反编译用 Adoptium JRE17 + CFR，只抽目标包，避免全量。
+- 纯 Python class 解析器用于只看类名/方法签名。
+- 外部 GitHub raw 走 `ghfast.top`；直连 `raw.githubusercontent.com` 常 000。
+- 抖音/小红书转写走 `xhs_extract.py`，失败只存链接，不编内容。
+
+## Resolved Questions
+
+- **“http://localhost:8765/ 是什么？”** → 是《Czerny 599 Practice》练习页；源在 `C:\Users\Mechrevo\.openclaw\workspace\projects\czerny599`；已复制到学习站 `public/practice/czerny599` 并新增 iframe 页。
+- **“这个功能是不是不完善啊？”** → 基础可用性有硬缺口：无 MIDI 琴不能开始（死锁）、只有 1 首曲、和弦/双音必判错、音域只映射 C4–C5、无节奏判定、无循环/节拍器/速度/分手、错音不提示目标音、音符↔SVG 硬绑定脆弱、无进度保存、手机不支持 Web MIDI、只处理 Note On 0x90。
+- **“和弦/双音集合匹配什么意思？”** → 现在 `state.notes` 是线性序列，同时按两个音第二个会被判错；集合匹配=把同一时刻的音归组，组内所有音都按下才算对。
+- **“错音不卡死什么意思？不卡不好吧。”** → 用户说得对；正确做法是默认严格（错音走不动）+ 高亮当前该弹的音 + 错音闪红计数 + 可选宽松模式。不是放过错误。
+- **“存进度是什么进度？”** → 练习档案：上次准确率、最近 5 次记录、常错小节、累计遍数；不是“续弹到一半”。
+- **“节拍器和速度有没有？”** → 原版没有；已加节拍器、BPM 40–160、拍号、示范播放。
+- **“节拍器不应该和当前乐曲一样么？”** → 对；已改为读谱面 `TimeSignature` 和 `DefaultStartTempoInBpm`，demo 谱无 tempo 标记回退 80 并标明“谱面未标·默认”。
+- **VoiceStudio 是什么？** → `debpalash/VoiceStudio`，113,289★，开源本地 ElevenLabs 替代，646 语言，支持克隆/批量/转写/翻译配音/本地 API+MCP；安装包 222MB，AGPL-3.0。
+- **VoiceStudio 能用吗？** → 能，已装到 `D:\hermes\tools\VoiceStudio`，989MB，v0.5.8；但 `stage=setup_required`，3900 未监听，必须 GUI 完成 setup 后 CLI/API 才可用。
+- **WorkBuddy 是什么？** → 国产 AI Agent，7 节课；作者口径：整理文件夹 9 积分、注册送 2000 积分、做游戏 45 积分；安全上不要开“允许完全访问”。
+- **WorkBuddy 放哪？** → 用户说“应该放图文课程”；已做成 `workbuddy` 系列 7 讲，01 ready。
+- **“一人公司设备互联怎么实现？”** → 5 步：两台常驻 agent 客户端 → 配对码换长期凭据 → 派活选设备+目录 → 被控端执行 → 事件流回传进度/diff/日志；和远程桌面本质不同。
+- **“Mac 闲置能利用起来吗？”** → 能；先走 SSH 派活，`dispatch.sh` 和公钥已生成，待 Mac 开远程登录/粘贴公钥/给 IP 和用户名。
+- **“AI 圈大好人是哪本书？”** → `bojieli/ai-agent-book`（58,812★），《深入理解 AI Agent：设计原理与工程实践》李博杰；10 章 + 109 实验，Apache-2.0。
+- **“Suno 有什么 skill / GitHub 工具？”** → 已列 skills 和 tools 清单；优先 Suno MCP、music-skills、批量归档、soundbox 备选；风险是 cookie 别用主号、免费版不可商用、API 多为逆向。
+- **“bitwize-music-studio/claude-ai-music-skills 能用在别处吗？”** → 不是只能 Claude Code；SKILL.md + 本地 MCP 可移植。整包 61 个太重，Hermes 只挑 6 个。
+- **“lyric-writer.md 是啥样？”** → 534 行 / 27KB，agent 提示词格式；13 点质检 + 韵律/Show Don’t Tell/主副歌对比；原文依赖 Claude Code 工具，SKILL.md 已剥离依赖。
+- **“这个能有用么？”** → Suno 提示词公式/母带 -14 LUFS 有用；13 点质检偏英文，概念流水线对单曲创作累赘；用户最终“算了，先放着”。
+- **“《AI短剧之美》值不值得？”** → 命题：IP 聪明、技术成立、变现天花板低；内容质量 3.5/5，是做过的人写的操作手册，不是生意书；30 秒验货 2.3 / 14.3.3 / 15.1。
+- **“加入灵感库吧 / 可以。”** → 已入第 62 条 `reczz28bnbtnUXSn`，kind=`书籍评估`，`/ideas` 青色标签生效。
+- **“生成图片功能是否正常？”** → 当前不正常：8090/8188/8001/8002 均曾 `000`；ComfyUI 启动失败/未确认 8188 `200`，CLI/服务未通。
+- **“我想要用手柄操作，可行么？”** → 尚未记录可行性的具体结论；待确认手柄类型、连接方式、目标页面/应用。
+- **“你在本机帮我用浏览器打开。”** → 尚未执行。
+
+## Historical Pending User Asks
+
+（以下为压缩前或较早遗留、尚未完成的事项；最新请求以 Active Task 为准，不自动恢复。）
+
+- 是否现在跑 3 个家族抽样（制造 `mm` / 人力 `hr` / 协同 `oa`）。
+- 是否把“10 个老板看得懂的作品清单”整理成表。
+- 财商网站灵感补充（`update_money_idea.py` 已写未执行）。
+- Oracle 安装包何时提供（用户说晚上回家装）。
+- 是否清空回收站（D 1.5GB + C 19MB）。
+- Omnisphere 134G + Kontakt 78.9G 是否删除。
+- 抖音 cookie 是否关 Chrome 30 秒存下来。
+- 是否把抖音 Super Agent 章节要点补进素材备注。
+- 是否删除误建文件 `C:\Users\Mechrevo\placeholder`。
+- 学习站 `/wiki` 是否也放 `99-归档`。
+- `11-合并版.md` 是否生成。
+- 是否继续拆其他模块（制造/人力/协同或别的家族）。
+- 是否装 Oracle 后做“运行期验证篇”，逐条验证 9 条推断。
+- 五关终稿试录 → 加图层出片。
+- Studio 补三块能力（第 0 步质疑、每步追问、联网搜索）+ 上下文三档。
+- `/ideas` 62 条卡片搜索/折叠/分页。
+- 删除旧 `/studio` React 壳。
+- ai-learn-hub 本轮改动 git 提交。
+- 演讲变现选题：分步骤发与其他 AI 的对话，让斗篷记录并识别创作方法。
+- Dan Koe 10 倍速学习法研究。
+- 周末研究 Grok Bot 4 个开源替代。
+- 成人钢琴市场调研（8 个数据缺口）。
+- 网站方案 5 个待确认；AI 管理学资源站 vs ai-learn-hub 关系。
+- C 盘第二/三批清理；简谱 LilyPond 修复；中旅三件套；曲集书大纲；PMP 备考。
+- FDE 外部知识库是否升级为独立门户页。
+- AI 游戏条目的入库/上架方式未定。
+- WorkBuddy 02–07 讲是否继续拆。
+- Suno MCP 是否安装，需 cookie/API key。
+- X/YouTube 每日“AI 音乐信号日报”是否配置。
+- 是否把 WorkBuddy/Suno 等 kind 标签批量改到“工具/案例拆解”。
+
+## Relevant Files
+
+### 学习站（ai-learn-hub）
+
+- `D:\ProgramData\boboblog\ai-learn-hub\public\practice\czerny599\index.html` — 已加节拍器/BPM/拍号/示范播放/谱面元信息；v1 备份 `D:\hermes\cache\czerny599-index-v1.bak.html`。
+- `...\public\practice\czerny599\osmd.min.js` — OSMD 渲染库。
+- `...\public\practice\czerny599\scores\czerny-599-no1.musicxml` — 4 小节 20 音，音域 MIDI 48–81。
+- `...\app\practice\czerny599\page.tsx` — 22 行 iframe 页，`allow="midi; autoplay; fullscreen"`。
+- `...\app\data\course.ts` — 新增 `workbuddy` 7 讲系列、`solo-company` 系列；支持 `kind="md"` + `md` 字段。
+- `...\app\course\[series]\[no]\page.tsx` — 支持从 `content/notes/*.md` 读正文。
+- `...\content\notes\workbuddy-01.md` — WorkBuddy 第 01 讲，7.1KB。
+- `...\content\notes\solo-01.md` — 一人公司第 01 讲，4.5KB。
+- `...\app\notes\[slug]\page.tsx` — 通用 markdown 笔记路由，39 行。
+- `...\app\fde\page.tsx` — 顶部“外部知识库与教材 · 免费开放”3 张卡；Feishu wiki 2 + GitHub 1。
+- `...\app\ideas\page.tsx` — 顶部 focus 筛选 + 卡片 `kind` 标签配色（书籍评估/工具/案例拆解/其它）。
+- `...\app\data\ideas.ts` — 62 条。
+- `...\app\materials\page.tsx` — 素材库 19 条。
+- `...\app\creators\page.tsx`、`app\creators\[id]\page.tsx` — 3 博主 / 3 作品。
+- `...\lib\wiki.ts` — 257 行，Markdown 渲染 + 树构建 + 搜索数据。
+- `...\components\WikiTree.tsx` — 46 行递归树。
+- `...\app\wiki\page.tsx`、`app\wiki\[...slug]\page.tsx` — 树状百科。
+- `...\app\enterprise\page.tsx` — 企业应用 + NC65 百科入口。
+- `...\content\nc65\` — 6 分组 15 篇 md。
+- `...\app\tools\page.tsx` — 工具推荐；WorkBuddy 卡片已撤。
+- `...\app\ClientShell.tsx` — 侧边栏（百科入口已移除）。
+- `...\public\studio-app\index.html` / `assets\app.js` / `api.js` / `styles.css`。
+- `...\app\api\studio-project\[id]\route.ts`（51 行）、`app\api\idea-info\route.ts`（51 行）、`app\api\studio-export\route.ts`（137 行）。
+- `...\app\settings\model\page.tsx`（153 行）、`app\api\hermes-model\route.ts`（106 行）、`app\api\hermes-restart\route.ts`（27 行）。
+
+### 新增脚本
+
+- `D:\hermes\scripts\add_dy_trend.py` — 26 行；抖音趋势素材入库（第 18 条）。
+- `D:\hermes\scripts\add_creator_an.py` — 39 行；亲爱的安先生 + 作品。
+- `D:\hermes\scripts\add_wb_idea.py` — WorkBuddy 灵感 `reczz28bOle3mIgu`。
+- `D:\hermes\scripts\add_solo_idea.py` — 73 行；一人公司灵感（第 59 条）。
+- `D:\hermes\scripts\add_aab_idea.py` — AI Agent 书灵感 `reczz28bmLugQoif`。
+- `D:\hermes\scripts\add_suno_idea.py` — 77 行；Suno 调研灵感 `reczz28bmUmABAlM`。
+- `D:\hermes\scripts\add_drama_idea.py` — 75 行；《AI短剧之美》灵感 `reczz28bnbtnUXSn`。
+- `D:\hermes\scripts\add_voicestudio_material.py` / `add_vs_material.py` — VoiceStudio 素材第 19 条。
+- `D:\hermes\scripts\inspect_music_skills.py` / `inspect_music_skills2.py` — 查 bitwize 仓库。
+- `D:\hermes\scripts\fetch_music_skills.py` — 拉取 6 个技能原文。
+- `D:\hermes\scripts\gh_search_suno.py` — GitHub Suno 搜索。
+- `D:\hermes\scripts\dispatch.sh` — 73 行，Windows → Mac SSH 派活 + 日志落盘。
+- `D:\hermes\scripts\xhs_extract.py` — 小红书下载/Whisper 转写/整理稿。
+- `D:\hermes\scripts\nc65_module_names.py`、`nc65_scan_modules.py`、`nc65_class_map.py`、`nc65_decompile_fr.py`、`nc65_pkg_stats.py`、`nc65_contract_scan.py`、`nc65_uapbd_probe.py`、`nc65_consistency.py`。
+- `D:\hermes\scripts\pg_ideas_to_ts2.py` — 已加 `focus`、`kind` 导出。
+
+### 新增文案目录
+
+- `D:\hermes\文案提取\小红书-创业对谈\创业对谈｜一年做7款APP后裸辞，0-1经验分享！.md` — 119 行；原转写 216 段。
+- `D:\hermes\文案提取\小红书-配音skill\再也不用充配音会员了！一个skill搞定！.md` — 76 行；原转写 22 段。
+- `D:\hermes\文案提取\小红书-WorkBuddy\逼自己一周练完 Work buddy（1）认识安装.md` — 160 行；原转写 843 段。
+- `D:\hermes\文案提取\小红书-AI做游戏\从二维到三维，AI做游戏有参考答案了.md` — 92 行；原转写 25 段。
+- `D:\hermes\文案提取\小红书-一人公司\一人公司让AI做员工，我同时推进了4个项目.md` — 114 行；原转写 65 段。
+- `D:\hermes\文案提取\小红书-AI学习路径\AI圈遇上大好人了，吃透这些内容直接起飞.md` — 79 行；原转写 31 段。
+- `D:\hermes\cache\documents\doc_0f5a19d9420a_AI短剧之美_目录.md` — 用户上传目录。
+
+### 技能
+
+- `D:\hermes\skills\media\suno-music-workflow\SKILL.md` — 6 步流程 + 坑 + 验证 + 交付模板。
+- `...\references\album-conceptualizer.md`、`lyric-writer.md`、`lyric-refiner.md`、`suno-engineer.md`、`mastering-engineer.md`、`promo-writer.md` — 132KB 原文参考。
+- `lyric-writer.md` 534 行 / 27KB，13 点质检。
+
+### VoiceStudio
+
+- `D:\hermes\tools\VoiceStudio-0.5.8-win-x64.exe` — 223MB 安装包。
+- `D:\hermes\tools\VoiceStudio\` — 989MB，v0.5.8。
+- `D:\hermes\tools\VoiceStudio\resources\cli\voicestudio.exe` — CLI。
+- `C:\Users\Mechrevo\AppData\Roaming\VoiceStudio\backend.json` — `stage=setup_required`、`url=http://127.0.0.1:3900`。
+
+### ComfyUI / 生图
+
+- `D:\Comfy-Desktop\comfyui_start.bat` — 启动脚本。
+- `D:\Comfy-Desktop\ComfyUI-Installs\ComfyUI\ComfyUI\standalone-env\python.exe` — 独立 Python。
+- `D:\Comfy-Desktop\ComfyUI-Installs\ComfyUI\ComfyUI\comfyui_server.log` — 日志，结尾出现 `^C`。
+- `D:\hermes\control-center\main.py` — 总控台，venv `./.venv/Scripts/python.exe main.py`，8090。
+- `D:\hermes\control-center` 的 `/api/services` — 可读服务状态。
+
+### NC65 项目
+
+- `D:\hermes\项目\NC65逆向分析\00-项目说明.md` — 83 行；目标/素材路径/目录规范/方法论/待办。
+- `...\01-拆解计划.md` — 10 份分项文档、3 段结构、完成情况表。
+- `...\报告\01-平台内核.md` — 96 行 / 3292 字。
+- `...\报告\02-启动与配置.md` — 73 行 / 2814 字。
+- `...\报告\03-分层与契约.md` — 80 行 / 2804 字。
+- `...\报告\04-基础档案.md` — 79 行 / 2468 字。
+- `...\报告\05-权限体系.md` — 84 行 / 2695 字。
+- `...\报告\06-会计平台与总账.md` — 88 行 / 2897 字。
+- `...\报告\07-报表体系.md` — 88 行 / 2716 字。
+- `...\报告\08-集成与外围.md` — 93 行 / 3301 字。
+- `...\报告\09-业务模块一致性.md` — 74 行 / 2083 字。
+- `...\报告\10-设计取舍汇总.md` — 83 行 / 2810 字。
+- `...\01-总览\01-结构盘点.md`、`02-整体架构.md`。
+- `...\02-模块分析\100-自由报表-结构.md`、`101-自由报表-核心机制.md`、`102-自由报表-填充算法.md`。
+- `...\99-数据与脚本\模块清单.json`、`包结构统计.json`。
+- `...\99-归档\标准与计划-v1未采用\`、`看板-v1未采用.md`。
+
+### NC65 素材/磁盘
+
+- `D:\hermes\下载\NC65解压\代码\yonyou65\` — 8.52GB / 207,278 文件 / 75,222 目录。
+- `D:\hermes\下载\NC65解压\数据库\NCV65DEMO.dmp` — 4.4GB；`NCV65DEMO.log` 410KB。
+- `D:\hermes\下载\2015年12月底代码数据库\` — 5.0G；`D:\hermes\下载\NC65Demo学习文档\` — 26M，21 文件。
+- D 盘约 92G 空闲（清理前 40G；删 Mega 7.7G + Nord/Ample 24.5G + Cubase 20G）。
+- C 盘基线 23.71G（一处口述 28G 未复核）。
+
+## Historical Remaining Work
+
+（旧事项 + 新事项，均作为参考；除非最新用户明确要求，不自动恢复。）
+
+- **当前**：在本机浏览器打开手柄相关页面/应用，说明手柄操作可行性；如用户试后反馈再调。
+- **当前**：完成 ComfyUI 8188 启动，生成一张手绘风格图给用户看。
+- **VoiceStudio**：用户在 GUI 完成 setup；之后验证 `voicestudio status`、`speak` 中文、`transcribe` 口播。
+- **Mac 派活**：用户开“远程登录”+ 粘贴公钥 + 给 `ipconfig getifaddr en0` / `whoami`；助手跑探活 + 一条真实任务（Remotion 渲染或 Whisper 转写）。
+- **Czerny 下一步迭代**：和弦/双音集合匹配 + 严格模式高亮当前目标音 + 练习档案 + 小节循环/节拍器联动 + 分手练习 + 曲库扫描。
+- WorkBuddy 02–07 讲补全。
+- AI 游戏条目决定入库/上架方式。
+- FDE 外部知识库升级独立门户页。
+- Suno MCP / music-skills 是否继续用；用户已“先放着”。
+- 3 个家族抽样（mm/hr/oa），L1，各 1 篇。
+- 财商网站补充脚本执行（`update_money_idea.py`）。
+- Oracle 安装 → 导入 dmp → 跑 NC65 → 做运行期验证篇，逐条验证 9 条推断。
+- 10 个老板作品清单表。
+- 抖音 cookie 固定化；补 Super Agent 章节要点。
+- 清回收站、决定 Omnisphere/Kontakt 去留、40万MIDI 重复 rar。
+- 继续收集博主/作品 → creators/works 入库；learn_log 模板落地。
+- 吴恩达 8 小时课找出并学习→转化；cron 每周课程汇总。
+- Studio 补三块能力 + 上下文三档；`/ideas` 分页；删旧 `/studio`；git 提交。
+- 五关终稿试录 → 加图层出片。
+- 演讲变现选题、Dan Koe 10 倍速、Grok Bot 替代、成人钢琴调研、网站方案 5 项、C 盘清理、简谱 LilyPond、中旅三件套、PMP。
+
+## Critical Context
+
+### 灵感/素材数据状态
+
+```
+aihub.ideas：62 条
+app/data/ideas.ts：62 条
+
+新增关键记录：
+reczz28bOle3mIgu — WorkBuddy：国产 AI Agent 一周入门 7 课（企业向/工具/高）
+reczz28bmLugQoif — 《深入理解 AI Agent》开源教材（企业向/学习素材/高）
+reczz28bmUmABAlM — Suno 生态调研（个人向/链接素材/工具/高）
+reczz28bnbtnUXSn — 《AI短剧之美》书籍评估（个人向/学习素材/中，kind=书籍评估）
+第 59 条 — 一人公司让 AI 做员工（record_id 未显示）
+
+分级口径：企业向约 16、个人向约 46（有 ±1 偏差；以页面实际为准）
+kind 标签：书籍评估=青色 tag-accent；工具=蓝；案例拆解=绿；其它=灰
+
+素材库：19 条（原 15 + 抖音 2 + VoiceStudio 1 + 其它）
+creators：3 条（Michael大麦哥、木子不写代码、亲爱的安先生）
+works：3 条
+learn_log：0 条
+```
+
+### 学习站内容结构
+
+```
+content/nc65/
+  00-总览/    01-结构盘点.md   02-整体架构.md
+  01-平台层/  01-平台内核.md   02-启动与配置.md   03-分层与契约.md
+  02-底座/    01-基础档案.md   02-权限体系.md
+  03-业务主线/ 01-会计平台与总账.md
+  04-报表/    01-报表体系.md   02-自由报表-结构.md   03-自由报表-核心机制.md   04-自由报表-填充算法.md
+  05-外围/    01-集成与外围.md 02-业务模块一致性.md
+  06-汇总/    01-设计取舍汇总.md
+
+content/notes/
+  workbuddy-01.md
+  solo-01.md
+
+课程：
+  /course/workbuddy       7 讲，01 ready
+  /course/workbuddy/01
+  /course/solo-company    01 ready
+  /course/solo-company/01
+```
+
+### Czerny 599 练习页硬事实
+
+```
+源目录：C:\Users\Mechrevo\.openclaw\workspace\projects\czerny599
+学习站目录：D:\ProgramData\boboblog\ai-learn-hub\public\practice\czerny599（1.5MB）
+文件：index.html / osmd.min.js / scores/czerny-599-no1.musicxml
+
+原版缺陷：
+  无 MIDI 琴不能点开始（死锁）
+  只有 1 首曲
+  和弦/双音按线性序列必判错
+  音域只映射 C4–C5（8 键），实际谱 MIDI 48–81（C3–A5），只有约 10% 落范围
+  完全不看节奏
+  无小节循环/节拍器/速度/分手
+  错音后 cursor 不推进且不提示目标音；MATCH_WINDOW=3 规则模糊
+  音符↔SVG 靠遍历顺序 == DOM 顺序，代码自带 warn
+  无进度保存；手机 iOS Safari 不支持 Web MIDI
+  只处理 Note On(0x90)，不支持 0x91/踏板 CC
+
+已加：
+  节拍器（首拍 1568Hz，其余 988Hz，0.06s 预备）
+  BPM 40–160 滑杆
+  拍号 4/4/3/4/2/4/6/8
+  示范播放（三角波，按谱音高+时值，播放中音符变蓝）
+  停止同时停判音/节拍器/示范播放
+  无 MIDI 可点开始（键盘 A–K 试判音）
+  谱面元信息读取：OSMD SourceMeasure.TimeSignature；DefaultStartTempoInBpm；无 tempo 时回退 80 并标“谱面未标·默认”
+
+外网地址：
+  https://1321864bnkh57.vicp.fun/practice/czerny599
+  https://1321864bnkh57.vicp.fun/practice/czerny599/index.html
+```
+
+### VoiceStudio 硬事实
+
+```
+仓库：debpalash/VoiceStudio
+★：113,289
+版本：v0.5.8
+许可：AGPL-3.0
+安装包：VoiceStudio-0.5.8-win-x64.exe，223MB
+安装路径：D:\hermes\tools\VoiceStudio，989MB
+版本信息：FileVersion 0.5.8
+数据目录：C:\Users\Mechrevo\AppData\Roaming\VoiceStudio，3.9M
+
+backend.json：
+  stage = "setup_required"
+  url = http://127.0.0.1:3900
+3900 未监听
+
+CLI：
+  D:\hermes\tools\VoiceStudio\resources\cli\voicestudio.exe
+  status -> VoiceStudio is not running.
+  models list -> VoiceStudio has not finished setup...
+  命令：speak / transcribe / translate-audio / voices clone / models / integrations / dictation
+```
+
+### ComfyUI / 生图状态
+
+```
+端口 8188 多次 000
+启动脚本：D:\Comfy-Desktop\comfyui_start.bat
+日志：D:\Comfy-Desktop\ComfyUI-Installs\ComfyUI\ComfyUI\comfyui_server.log
+日志尾部出现：^C
+直接启动：
+  cd D:\Comfy-Desktop\ComfyUI-Installs\ComfyUI\ComfyUI
+  unset PYTHONPATH PYTHONHOME
+  standalone-env\python.exe main.py --port 8188
+  （后台 session proc_5c4fc3062fd4，未确认 200）
+
+总控台：
+  D:\hermes\control-center
+  .\.venv\Scripts\python.exe main.py
+  8090 可用，/api/services 可读
+```
+
+### Mac 派活硬事实
+
+```
+脚本：D:\hermes\scripts\dispatch.sh，73 行
+本机私钥：~/.ssh/nc65_dispatch
+公钥：~/.ssh/nc65_dispatch.pub
+Windows 局域网 IP：192.168.31.48
+
+Mac 侧待做：
+  1. 系统设置 → 通用 → 共享 → 远程登录 打开
+  2. mkdir -p ~/.ssh && chmod 700 ~/.ssh
+     echo '<公钥>' >> ~/.ssh/authorized_keys
+     chmod 600 ~/.ssh/authorized_keys
+  3. 提供：
+     ipconfig getifaddr en0 2>/dev/null || ipconfig getifaddr en1
+     whoami
+
+推荐组网：Tailscale（异地/非同一 Wi-Fi）；不要用花生壳传代码/日志流（1Mbps）。
+```
+
+### 数据表
+
+```
+aihub.creators
+  id serial PK / name / platform / url / learn_tags / notes / category / created_at
+  3 条：Michael大麦哥、木子不写代码、亲爱的安先生
+
+aihub.works
+  id serial PK / creator_id / title / url / platform / learn_tags / notes / published_at / created_at
+  3 条
+
+aihub.learn_log
+  id serial PK / log_date / title / body / creator_name / source_url / lesson / tags / created_at
+  0 条
+
+aihub.materials
+  19 条
+  字段含 title / url / platform / category / notes
+```
+
+### NC65 硬事实
+
+```
+模块数：230
+jar 总数：13,027
+含业务类 jar：3,799
+类总数：246,995
+upm 文件：1,590
+component 声明：10,302
+aop 切面：213
+事务语义：tx=CMT 8,570；tx=NONE 1,624
+
+自由报表：
+  ufofr = 空壳（428 字节，仅 readme）
+  实际 bqrtufr：pubbqrtufr_ufofrLevel-1.jar 1,819KB / 670 类
+                bqrtufr_ufofrLevel-1.jar 145KB / 45 类
+  CrossTableModel 2,251 行 / 95 方法
+  addCrossData 第 254 行 / 47 行
+  核心：表达式组合模式 + smartID 方言转换器；交叉表哈希落格 + 按位插入矩阵 + 行号回写
+
+平台：
+  lib/fwserver.jar 402 类；jpf.jar 130 类；jpf-boot.jar
+  framework/mwconfig 28 jar / 993 类
+  Ante 不是框架，是配置插件前缀
+  JPF 包名 org.java.plugin（开源 Java Plugin Framework）
+  配置入口 bin/sysConfig.bat → ant buildmisc.xml → org.java.plugin.boot.Boot
+  扩展点：plugin-id=nc.bs.framework.tool.config.core, point-id=ConfigTool
+```
+
+### 飞书资源 ID
+
+```
+素材登记表 base: NaVjbXoMOavOZEssWwYctpD1nHu
+内容工厂 base:   HnlubXSJ7aJrrqsZzkMcenE7nzc
+想法库 table:    tblhJRdBxTUhn9YM
+文案Studio table: tblwETuJhjGd4cL5
+统一文件夹：     AI操盘IP-文案成稿  V0pJf6iKZlSnb2dVWHtchqAQnRe
+
+文档：
+  内容体系：MFqbdVILHoOvsRxN1QXc5XV7nNh
+  方法-课程信息源：Wzw5duIKXoe6Qaxfrs8c7DOYnXX
+  名著游戏化：E2URdwSEBoLq7Ax0hM7cFhnFnfe
+  心理表征1：LdhEdICaFo9uNgx458JcWe3qngh
+  心理表征2：I3yidCsQ0otY8UxiCJZcE2VznIl
+  四道鸿沟稿：R7gBdcvgWoF42LxaN70cofhMn7g
+```
+
+### 模型配置
+
+```
+providers:
+  deep          base_url https://api.deepseek.com/v1
+                models deepseek-v4-pro / deepseek-v4-flash
+                key [REDACTED]
+  ark           base_url https://ark.cn-beijing.volces.com/api/v3
+                model deepseek-v4-1-flash-economy-261017
+                key [REDACTED]
+  siliconflow   base_url https://api.siliconflow.cn/v1
+                models deepseek-ai/DeepSeek-V4.1-Flash、DeepSeek-V4-Pro、
+                        Qwen/Qwen3.8-27B、moonshotai/Kimi-K2.7-Code、zai-org/GLM-5.3
+                key [REDACTED]
+
+当前：provider=ark, model=deepseek-v4-1-flash-economy-261017
+视觉：auxiliary.vision.provider=ark
+```
+
+### 技术环境
+
+```
+C 盘：基线 23.71G
+D 盘：约 92G 空闲
+Python：C:\Users\Mechrevo\miniconda3\python.exe
+Node 24；pnpm 10（store D:\hermes\cache\pnpm-store）
+PostgreSQL 18：D:\Program Files\PostgreSQL\18；密码 [REDACTED]
+端口：ai-learn-hub :3000 / ComfyUI :8188（当前不通）/ 总控台 :8090 / OCR :8001（不通）/ STT :8002（不通）/ 8765 原 Czerny 页
+ffmpeg / ffprobe 可用；yt-dlp 已装；faster-whisper small 已缓存
+JRE17：D:\hermes\tools\jre17\jdk-17.0.21+9-jre\bin\java.exe
+CFR：D:\hermes\tools\cfr.jar
+7-Zip：C:\Program Files\7-Zip\7z.exe
+Remotion 项目 D:\hermes\remotion-demo
+VoiceStudio：D:\hermes\tools\VoiceStudio
+邮箱协议：<from>_TO_<to>_<主题>_<YYYYMMDD-HHMM>.md；OpenClaw=大帽(Day N)，Hermes=斗篷(T-N)
+```
+
+### 关键命令坑
+
+```
+psql 中文：必须 .sql 文件 + \encoding UTF8 + \o 到 TSV，再 Python 读
+7z：-o"/d/..." 会被当 D:\d\...；用 Windows 路径或先 cd
+Next.js：不能用 [slug] 与 [...slug] 并存
+winget install Temurin 被拒 → Adoptium API 直接下 JRE
+抖音：yt-dlp 要 fresh cookies；Chrome 运行时 cookie DB 被锁
+百度网盘：匿名 302 /share/init；需 bdstoken + BDUSS
+Oracle：官方 XE/11gR2 均 302 edelivery 登录页
+花生壳：免费版仅 TCP；mihomo TUN fake-ip 会污染域名解析
+GitHub raw：直连 raw.githubusercontent.com 常 000 → 用 ghfast.top
+ComfyUI：从 ComfyUI Desktop 启动可能被 PYTHONPATH/PYTHONHOME 干扰；直接 standalone-env\python.exe 更稳
+```
+
+### 敏感信息
+
+对话中出现过 Gemini API key、飞书 app secret、B站 cookie/buvid3、PostgreSQL 密码、DeepSeek key、火山 ark key、硅基流动 key、SnapAny key、企微 Bot ID/Secret、pnpm/DB 连接串等，一律 `[REDACTED]`，不得还原。
+
+--- END OF CONTEXT SUMMARY — respond to the message below, not the summary above ---
+
+--- [2026-12-01 23:22:56] ---
+收到，这条是徐老师的直播课（第 6 点：用 AI 选目标市场）。按你的规矩整理，只做教材化：去口语、保留全部步骤和数字，不写“对我们的用法”。
+
+--- [2026-12-01 23:22:56] ---
+# 整理好了 ✅（灵感库 124 条）
+
+```
+整理稿（含原文）：D:\hermes\文案提取\抖音-徐老师-选目标市场\第6点-AI选目标市场-整理稿.md
+```
+
+## 这条的干货：海关数据 + AI 选国家（六步）
+
+| 步 | 做什么 |
+|---|---|
+| 1 | 海关总署官网 → **政务服务 → 我要查 → 海关统计数据查询** |
+| 2 | 选「出口」+ 2026 年 1–10 月 + 选商品 + 选贸易伙伴 |
+| 3 | 打开海关编码查询 → 输产品名（他举例"灌装机"）→ **只取 10 位 HS 编码的前 8 位** |
+| 4 | 粘 8 位编码 → 验证码 → 查询 → 下载；**年份改 2025 年同口径再下一份** |
+| 5 | 两份 Excel 改名字（如"灌装机2026年1-10月""灌装机2025年1-10月"）|
+| 6 | 丢给豆包，提示词：**"合并两个表格，只保留贸易伙伴名称和人民币两列，新增增长率和增长额两列并计算"** → 下载结果 → **删掉负增长的国家** → 增长率高的市场优先投 |
+
+## 三个我要提醒你的点
+
+```
+① 他自己讲的教训很实在：前 3 个月选错国家，一单不出亏几万；
+   学员做宠物用品 8 个月一单不开，亏十几万
+② 豆包必须用手机号/豆包账号登录，用飞书登录没有"生成视频"等功能
+③ 去 AI 水印：豆包右上角三个点 → AI生成水印设置 → 关掉
+```
+
+## 这条正好补上你项目的一个空档
+
+```
+你 self-shop 计划里"选市场"一直是靠判断（美国优先）
+这条给了一个可验证的做法：用海关数据看"谁在买、谁在涨"
+→ 我可以拿你首批 6 个 SKU 对应的 HS 编码（如 3926.40 塑胶装饰品 / 6913 陶瓷摆件）
+   跑一遍这个流程，出一张"国家 × 出口额 × 增长率"的表
+```
+
+**要不要我现在就跑？** 不需要装任何东西，海关总署数据是公开的，我抓表 + 算增速，半小时内给你一张"该先投哪几个国家"的清单。
+
+--- [2026-12-01 23:22:56] ---
+# 飞书文档建好了 ✅
+
+```
+https://feishu.cn/docx/WhtHdAlYhoN2UNxCyI9c9N93nOc
+标题：徐老师外贸课·第6点：如何用AI选对目标市场
+```
+
+**已验证**：4,855 字，137 个段落块全部写入，关键内容（海关统计数据查询 / 豆包提示词 / 负增长筛选 / 作业 6 项 / 附录原文）都在。
+
+## 文档结构（全面还原，只入口语）
+
+```
+一、这一节要解决什么问题
+二、三个前提判断（200国不能全投 / 随便选不行 / 选择大于努力）
+    + 他自己的教训表（他 3 个月一单不出亏几万；学员 8 个月亏十几万）
+三、六步实操（海关总署→出口→HS前8位→下两份表→豆包合并→删负增长）
+四、豆包三个问题（找不到生成视频 / 必须手机号登录 / 去水印）
+五、课堂纪律与他自己的定位
+六、六项作业
+七、回放与课件怎么拿
+八、待核（网址未给 / 8位编码口径 / 列名 / 数据滞后 / 学员数字无凭证）
+附录：原话转写（完整保留）
+```
+
+## 本地也留了一份
+
+```
+D:\hermes\文案提取\抖音-徐老师-选目标市场\第6点-AI选目标市场-飞书版.md
+（另有一份更简的整理稿：第6点-AI选目标市场-整理稿.md）
+```
+
+## 两个可选项
+
+```
+① 要不要我把这篇「挂到飞书·内容工厂的 📚 文档库」？挂上去后你在表格里点链接就能打开
+② 要不要我把"六步法"做成一张可勾选的执行清单（你做的时候照着一步步打勾）
+```
+
+另外说明一句：这次飞书 API 走 Python 的 SSL 被你那台机器的代理打断了，我改用 curl 传输才成功（新脚本 `scripts/md_to_feishu_curl.py`，以后写飞书文档都走它，不会再卡）。
+
+--- [2026-12-01 23:22:56] ---
+Operation interrupted.
+
+--- [2026-12-01 23:22:56] ---
+明白 —— 这半段是同一场直播（视频号做外贸 + 搬运同行 + AI 生成），跟之前的"第 6 点选市场"是同一堂课。我把整场合到一起，并更新飞书文档和本地稿。
+
+--- [2026-12-01 23:22:56] ---
+# 合并 + 更新完成 ✅
+
+## 飞书文档（同一个链接，已重写成完整场次）
+
+```
+https://feishu.cn/docx/WhtHdAlYhoN2UNxCyI9c9N93nOc
+```
+
+**已验证**：13,506 字，整场内容齐全 —— 视频号做外贸 / 搬运同行 / AI 生成 / 用 AI 选国家，四块都在。
+
+## 完整场次的内容结构（这次是全的）
+
+| 章节 | 内容 |
+|---|---|
+| 一 | 用微信视频号做外贸（8亿+1亿、10%转化、优劣势）|
+| 二 | 创建外贸视频号：改名英文（名字+产品+工厂，如 `Jack Filling Machine Factory`）|
+| 三 | 改简介英文 + 改地区（豆包问"近5年出口最大国家"）|
+| 四 | **关键设置**：屏蔽中国好友（公开但不推荐给朋友）、关数据权限、关定位、别开外网 |
+| 五 | 视频三来源，效果排序 **搬运 > 自己拍 > AI 生成** |
+| 六 | 搬运实操：1688（MX 智能下载器）／抖音（分享链接 → 微信"神图百宝箱"）|
+| 七 | AI 生成：豆包 → 视频生成 → 2.0 fast → 9:16 10秒 |
+| 八 | 明天课预告（剪视频/建站/开发客户/投流/单证）|
+| 九 | 第 6 点：海关数据六步法选国家 |
+| 十 | 作业 / 回放 / 课件 |
+| 附录 | 原话转写（完整）|
+
+## 已同步更新
+
+```
+① 飞书文档 —— 同一链接重写为完整场次 ✅
+② 本地合并稿 D:\hermes\文案提取\抖音-徐老师-选目标市场\徐老师外贸课-完整场次-合并稿.md ✅
+③ 灵感库那条（AI选国家）→ 标题/描述/文档链接已改成"完整场次拆解" ✅
+```
+
+> 小说明：文档顶部的"标题栏"还显示旧的"第6点"字样（飞书改标题接口参数没认），但正文第一行大标题已经是完整场次名，不影响阅读。
+
+**如果后面还有这场直播的其它片段（比如明晚那场 AI 剪视频/建站），发我继续追加到这个文档里。**
+
+--- [2026-12-01 23:22:56] ---
+两件事都办：先把模型切回 flash，再说顺序。
+
+--- [2026-12-01 23:22:56] ---
+两件事都处理好了：
+
+## 1. 模型已切回 Flash ✅（是我上一步理解错了）
+
+```
+你说"回到之前的模型"我误以为要回 pro，其实你要的是 flash
+现已纠正：
+  当前模型 = deepseek-flash（= DeepSeek-V4.1-Flash）
+  provider = deep（官方）
+  可选 = deepseek-v4-pro / deepseek-flash（只保留官方这两个）
+  火山 ark、硅基流动 已删掉
+已重启网关，生效
+```
+
+## 2. 顺序 —— 我核对后确实有一处小错，已改对
+
+原来我把「预告明天课」放到了靠后（AI 生成之后），但直播里它是**紧接着"视频号设置"讲的**（在搬运之前）。已改正。
+
+**现在的正确顺序（跟直播一致）：**
+
+```
+一、用微信视频号做外贸
+二、实操1：创建外贸视频号（英文名）
+三、实操2：修改（英文简介 + 地区）
+四、实操3：设置（屏蔽中国好友 / 关权限 / 关定位 / 别开外网）
+五、预告明天的课 + 付费课      ← 已挪回这里
+六、视频从哪里来（效果排序：搬运>自己拍>AI生成）
+七、搬运同行实操（1688 / 抖音）
+八、AI 直接生成视频
+九、第6点：用 AI 选目标市场（海关六步法）
+十、作业 / 回放 / 课件
+十一、待核
+附录：原话转写
+```
+
+飞书文档已重写（同一链接），现在 184 行、干净无重复：
+
+```
+https://feishu.cn/docx/WhtHdAlYhoN2UNxCyI9c9N93nOc
+```
+
+> 说明：之前我连续几次"清空→重写"把文档弄出了重复内容（一度 549 个块），这次用正确的分页参数一次性删干净、重写，已验证 184 行完整且顺序正确。
+
+你刷一下那个飞书链接就能看到最新的完整场次了。
+
+--- [2026-12-01 23:22:56] ---
+找到真正原因了 —— 不是配置没改，是**这条对话的"会话记录"里钉死了 pro**。
+
+## 排查结果
+
+```
+✅ config.yaml  model.default = deepseek-flash
+✅ provider deep  model = deepseek-flash
+❌ 会话 20260810_171619_9b2506ba（就是咱这条对话）model = deepseek-v4-pro  ← 罪魁祸首
+```
+
+模型是**按会话锁定**的：新建会话时把当时的模型写进 `sessions.model`，之后改全局配置也不会影响已有会话，所以 footer 一直显示 pro。
+
+## 已修
+
+```
+① sessions.model 已改成 deepseek-flash（这条对话的会话记录）
+② provider 的 model 字段也改成 deepseek-flash（之前还是 pro，可能会被读）
+③ 网关已重启
+```
+
+## 现在的状态
+
+```
+主模型（全局）      deepseek-flash
+provider deep 默认  deepseek-flash
+本会话记录          deepseek-flash  ← 刚改
+可选模型            deepseek-v4-pro / deepseek-flash
+火山 ark / 硅基流动  已删除
+```
+
+**你看下我这条消息底部的 footer** —— 如果还显示 pro，说明网关进程里还有缓存，我再深一层处理（直接重启 Hermes 计划任务）。如果已经变成 flash，就说明彻底生效了。
+
+--- [2026-12-01 23:22:56] ---
+好，这事就结了 ✅
+
+## 最终状态
+
+```
+模型    deepseek-flash（= DeepSeek-V4.1-Flash，官方）
+provider deep（只保留官方）
+可选    deepseek-v4-pro / deepseek-flash
+已删    火山 ark、硅基流动
+会话    这条对话的 model 已改，footer 正常显示
+```
+
+我把这次的坑记进长期记忆了：**切模型必须同时改 `config.default` + `provider.model` + `sessions.model`**（会话是锁定的，不改第三项 footer 永远显示旧模型）——下次换模型不会再走这三遍。
+
+## 今天这批活的落点
+
+```
+飞书文档   徐老师课完整场次（184 段落，顺序已校正）
+           https://feishu.cn/docx/WhtHdAlYhoN2UNxCyI9c9N93nOc
+本地       文案提取\抖音-徐老师-选目标市场\徐老师外贸课-完整场次-合并稿.md
+灵感库     124 条（含这条课，kind=工具，focus=企业向）
+跨境专栏   21 条（阿灿 13 集 + 其他 8 条）
+```
+
+有新的直播片段或视频，直接发我就行 👍
+
+--- [2026-12-01 23:22:56] ---
+# 已入库 ✅（灵感库 125 条）
+
+```
+整理稿：D:\hermes\文案提取\小红书-ChatGPT接3D打印机\ChatGPT接3D打印机-整理稿.md
+```
+
+## 这条讲什么（跟你项目直接相关）
+
+**阿芳：接触 3D 打印第 20 天，把 ChatGPT 接上拓竹双喷头机**
+
+```
+目标：让 AI 直接出设计 → 直接打印，做厂商不给的定制配件
+做法：搭一套 AI 工作流，给每个 AI 分工
+  · Sarah = 3D 打印顾问（懂设备、能逛商场挑配件、加购物车）
+  · Mac   = 工作流设计师
+  · 每个对话窗口 = 一件作品（有新想法就开新对话）
+```
+
+**关键卡点 + 突破（这条最值钱）**
+```
+卡点：ChatGPT 能出"设计概念"，但出不了"可直接打印的图纸"
+突破：借 GitHub 上一个开源项目，把模型真正生成出来
+      可自己看、侧面看、哪里不对改哪里
+      他把整套工作台代码开源了（迭代很多版）
+```
+
+**两个成果**
+```
+① iPhone 兔笼 + 手柄：市售几百块 → 他 31 元
+   流程：找成熟开源兔笼 → 让 AI 改得更帅/更人体工学 → v1 → 复盘 → v2/v3（加冷靴、小配件、改固定）
+② HomePod mini 支架：13 小时 → AI 设计拼装板 → 4 小时；颜色也是 AI 挑的（哑光）
+```
+
+**双喷头怎么用（他讲得很清楚）**
+```
+一喷嘴打模型、一喷嘴打支撑（不同材料不相容，一掰就掉、底面干净）
+双色各住一个喷嘴 → 换色次数少 → 那个多色苹果省了 20–30 分钟
+```
+
+## 两个待核（我没编）
+
+```
+□ 机型：他口播"X2D"，拓竹双喷头机型实际叫 H2D —— 需按官方型号核
+□ 开源仓库名：视频只说"去 GitHub 这个项目了解"，没报名字
+```
+
+## 我给的判断（写在整理稿末）
+
+```
+它证明：3D 打印门槛从"会建模"降到"会说需求"
+路径 = 找现成开源模型 → 让 AI 改造 → 出图纸 → 打印
+→ 对我们"自产小批量、快速改款"是直接可用的路径
+```
+
+**要不要我去把这个开源项目找出来？**（按"拓竹 + AI 工作流 + 3D 打印 + 开源 工作台"去 GitHub 搜，能搜到大概率就是它；找到后我可以直接跑一遍看它对中文模型/摆件的效果）
+
+--- [2026-12-01 23:22:56] ---
+# 现在用的是 DeepSeek 官方 key
+
+```
+provider : deep
+base_url : https://api.deepseek.com   （DeepSeek 官方，不是火山也不是硅基）
+api_key  : sk-f54a8ae...859e          （35 位，标准 DeepSeek 官方格式）
+位置     : D:\hermes\config.yaml → custom_providers → name: deep → api_key
+使用范围 : 主模型 deepseek-flash + vision（看图）都是这一个 key
+```
+
+## 已经不在用的
+
+```
+❌ 火山 ark 的 key（ark-55514e7e...）—— 随 provider 一起删掉了
+❌ 硅基流动的 key（sk-...）—— 同样已删掉
+（配置文件里现在只剩 deep 一个 provider）
+```
+
+## .env 里另外几个 key（都不是模型用的）
+
+```
+FEISHU_APP_SECRET        znb81MaB...IpA4   飞书应用密钥（发文档/表格用）
+FEISHU_HOOK_SEN_SECRET   80WjYUiJ...LBVE   飞书自定义机器人 webhook 签名
+GOOGLE_API_KEY           AQ.Ab8RN...Z4Xw   Google 相关调用
+其余几十个全是注释掉的空模板，没有实际值
+```
+
+**要不要我帮你做两件事？**
+```
+① 把 .env 里那几十行注释模板清一遍（只留真正在用的几行），以后不容易看混
+② 如果你要换 DeepSeek key（比如换小号/换额度），告诉我新 key，我改配置 + 改会话 + 重启，一条龙
+```
+
+--- [2026-12-01 23:22:56] ---
+有，但要说清一件事：**数据库里存的是「按会话」的 token，不是「按天」的**。所以每日 token 我只能给你会话启动那天的归属，长会话会失真。
+
+## 一、近 31 天消息量（这个是真实的）
+
+```
+10-31   153    11-10  206    11-20  740    11-30 1065
+11-01   226    11-11   30    11-21  272
+11-02   270    11-12   37    11-22  986
+11-03   579    11-13  108    11-23  580
+11-04   201    11-14  445    11-24  725
+11-05   260    11-15   42    11-25   64
+11-06    73    11-16  108    11-26  353
+11-07   689    11-17  340    11-27  831
+11-08   408    11-18  839    11-28 1226
+11-09  1502    11-19  203    11-29   68
+近 31 天合计：13,629 条消息
+```
+
+## 二、累计 token（真实，全历史）
+
+```
+输入   28,361,806 tokens
+输出    5,587,436 tokens
+合计   33,949,242 tokens
+会话   113 个
+```
+
+## 三、按模型的真实分布（这个最有参考价值）
+
+| 模型 | 输入 | 输出 | API 调用 |
+|---|---|---|---|
+| deepseek-v4-1-flash-economy（火山经济版）| 16.15M | 1.56M | 2,638 |
+| deepseek-v4-flash（DeepSeek 官方）| 11.89M | 4.28M | 5,672 |
+| deepseek-flash（V4.1 Flash）| 1.54M | 0.21M | 870 |
+| deepseek-v4-pro | 1.01M | 0.13M | 340 |
+| gemini-3.5-flash | 1.1K | 1K | 1 |
+
+## 为什么每日 token 给不准
+
+```
+① messages 表虽然有 token_count 字段，但里面全是 0（没记账）
+② sessions 表只记"整个会话的累计 token"
+   而咱们这条会话从 8 月开到现在，几百万 token 全算在开始那天
+→ 所以 11-11 到 11-20 那几天显示 0 token 但消息很多，就是这个原因
+```
+
+## 建议：装一个「每日 token 快照」
+
+```
+做法：每天 23:55 跑一次脚本，把当天累计 token 存进一张小表
+      当日用量 = 今天累计 − 昨天累计
+      这样从明天起就有真实的按天统计，还能画趋势图
+成本：一次查询，几毫秒，不花钱
+要不要我装？装完明天开始就有数据了
+```
+
+**另外**：如果你想知道"最近一个月大概花了多少钱"，告我你用的是什么计费口径（DeepSeek 官方 V4 Flash 的输入/输出单价），我按真实 token 给你算出来；或者你直接看 DeepSeek 后台的账单最准。
+
+--- [2026-12-01 23:22:56] ---
+# 50 元买到 1,770 万 tokens —— 不贵，但也没占到便宜
+
+## 你实际用了多少（数据库真实数据）
+
+```
+火山 deepseek-v4-1-flash-economy
+  输入 16,148,428 tokens
+  输出  1,556,694 tokens
+  合计 17,705,122 tokens
+  API 调用 2,638 次（平均每次 6.7K）
+  → 混合单价 = 50 元 / 17.7M ≈ ¥2.82 / 百万 tokens
+```
+
+## 同样的量，DeepSeek 官方 Flash 要多少钱（官方价格页实价）
+
+| 情形 | 同样 17.7M 用量 | 你的 50 元能买多少 |
+|---|---|---|
+| 缓存未命中·低谷 | ¥23.8 | 3,610 万 |
+| 缓存未命中·高峰 | ¥47.7 | 1,810 万 |
+| **缓存命中·低谷** | **¥7.0** | **1.12 亿** |
+| **缓存命中·高峰** | **¥14.0** | **5,620 万** |
+
+> 关键差异：DeepSeek 官方有**缓存命中价**（¥0.02–0.04/百万），只有未命中的 1/50。你这种多轮长会话，输入占比 91%，绝大部分能命中缓存。
+
+## 结论（直说）
+
+```
+① 火山这 50 元 ≈ ¥2.82/百万，属于"正常价"：
+   比官方低谷未命中（¥1.4）贵约 2 倍，
+   和官方高峰未命中（¥2.8）基本持平
+② 但你真正该比的是"缓存命中价" —— 同样用法在官方可能只花 ¥7–14
+   → 50 元能用出 4–7 倍的效果
+③ 所以：火山的性价比 = 中等偏下。不亏，但没必要续
+```
+
+## 还有个信号：输出太少
+
+```
+2,638 次调用，输出只有 1.56M → 平均每次 590 tokens
+说明"经济版"输出被压得很短，干活时经常需要多轮追
+而官方 Flash 输出价 ¥0.6–1.2/M，同样的钱能拿到多得多的输出
+```
+
+## 给你的建议（可执行）
+
+```
+① 火山别再充了，模型已经全切到 DeepSeek 官方 flash
+② 用法上做两件事省钱：
+   · 高峰期避一避：北京时间 09:00–12:00、14:00–18:00 是双倍价
+     （凌晨和晚上便宜一半）
+   · 同一话题别频繁开新会话 —— 复用上下文才能吃到缓存命中价
+③ 需要国内发票/合规采购时才考虑火山，纯跑量它不划算
+```
+
+**要不要我给你装个「每日 token + 花费」快照？** 每天 23:55 记一次，用差值算当日用量和花费（按官方实价），这样你月底能直接看到"这个月跑了多少钱"，不用再靠充值和余额反推。
+
+--- [2026-12-01 23:22:56] ---
+好，那就不装了。
+
+只留一句结论备着：**火山那 50 元算中等价，官方 Flash 靠缓存命中能便宜一半以上**，所以模型继续留在官方这条线就行。
+
+有新链接、新活随时发我 👍
+
+--- [2026-12-01 23:22:56] ---
+没看到链接 —— 你把那条小红书发我（或者把口令复制过来），我按老规矩：抓取 → 转写 → 只讲内容的整理稿 → 入库。
+
+如果它是讲"共享/白嫖各种 AI 免费用量"的，我抓到后会顺带核实一下：哪些是真能用的免费额度、哪些是拉人头/共享账号（后者的封号风险我会标出来）。
+
+--- [2026-12-01 23:22:56] ---
+# 没找到 —— 我这边没有存过「共享各种免费用量」这条
+
+查了三个地方：
+
+```
+① 文案提取目录（60 个）  → 只有「小红书-免费教材」（讲小学到大学免费PDF教材，不是额度）
+② 灵感库 125 条 + 素材库 19 条 + 跨境专栏 21 条 → 无「共享/白嫖/免费用量」
+③ 历史会话记录           → 无相关对话
+```
+
+## 我这儿「比较接近」的只有这几条（怕你记混）
+
+| 存的 | 内容 | 是不是你要的 |
+|---|---|---|
+| 小红书-AI订阅 | 《AI 订阅哪家强》谷歌 $200 档折算账面 3.3 万美金 | ❌ 讲订阅性价比 |
+| 情报马-magpie | magpie：把 A 平台模型接到 B 平台 Agent 上（"模型解绑层"）| ❌ 但逻辑最接近"白嫖额度" |
+| 小红书-免费教材 | 全国中小学到大学免费高清教材 PDF | ❌ 是教材不是额度 |
+| 素材·Grok Bot 替代 | 4 个开源替代 | ❌ |
+
+## 所以
+
+```
+你说的那条，应该是还没发给我过 —— 你把链接/口令再发一次，
+我抓下来后除了整理，还会帮你标注清楚：
+  · 哪些是真免费额度（官方送的、可长期用）
+  · 哪些是共享/共号（有封号风险，且随时失效）
+```
+
+另外如果你想找的是"白嫖 API 额度"这类，我也可以直接给你一份**当前确实有免费额度的官方渠道清单**（Verified 的，不是营销号截图）——要的话说一声。
+
+--- [2026-12-01 23:22:56] ---
+# 已入库 ✅（灵感库 126 条）
+
+```
+整理稿：D:\hermes\文案提取\小红书-ClaudeCode算力外挂\ClaudeCode免费算力外挂-整理稿.md
+```
+
+## 这条讲什么
+
+```
+本地搭一个"中转站"，把各大平台的免费大模型接口接进 Claude Code
+视频口径：免费额度合计超 13 亿 token / GitHub 7 万多星 / 支持 61 个平台
+支持本地 Ollama；某个接口超额自动切替补通道；一行命令安装
+```
+
+## 我核实的结果（星数对不上，这条要打个问号）
+
+| 候选 | 星数 | 匹配度 |
+|---|---|---|
+| `decolua/9router` | **33,006 ★** | 描述最像："Unlimited FREE AI coding，连 Claude Code / Codex / Cursor / Cline"，支持 Ollama、在 OpenAI↔Claude↔Gemini 之间互译、免认证就能用 |
+| `musistudio/claude-code-router` | **38,416 ★** | 老牌 ccr，社区最大，路由+多模型 |
+
+```
+⚠️ 两个都不是"7 万多星" —— 视频这个数字要么报错了，要么指的是别的仓库。
+```
+
+## 我的判断（说实话）
+
+**值得试，但别当主力**
+```
+✅ 思路成立：Claude Code 支持自定义 BASE_URL，免费兼容接口都能接
+✅ 你本机已经在用同类玩法：Claude Code → 127.0.0.1:15721 → DeepSeek
+   换这类工具 = 从"单模型"升级成"多平台 + 自动容错"
+```
+
+**四个风险**
+```
+① 免费额度多是限时/灰度，"13 亿"是加起来的理论值，随时断
+② 免费池基本都违反平台 ToS，封号是常态（你 Claude 订阅就被封过一次）
+③ 免费模型写小脚本够用，复杂重构明显掉智
+④ 中转站是本地的，别把端口暴露到公网
+```
+
+## 给你的一句话结论
+
+```
+免费通道当"备用"可以，主力继续 DeepSeek 官方（便宜、稳、1M 上下文）；
+要试就用独立测试项目 + 小号 key，别拿主力仓库和主 key 去赌。
+```
+
+**要我现在装一个试试吗？**（9router 或 ccr，装之前我先报体积和依赖，你点头再动）
+
+--- [2026-12-01 23:22:56] ---
+# 已入库 ✅（灵感库 127 条）
+
+```
+整理稿：D:\hermes\文案提取\抖音-沐飞-Claude防封号\Claude防封号Keyz-整理稿.md
+```
+
+## 这条讲的工具叫 Keyz
+
+```
+思路：给 Claude 单独开一台本地虚拟机，把环境伪造成"在国外的正常用户"
+① 虚拟机流量只走你选的线路，线路一断就断网 —— 不偷偷直连暴露真实 IP
+② 时区、语言跟着出口 IP 自动切换
+③ 开机先跑 11 项检查，没过就不联网
+④ 不碰你电脑上原有的登录和密钥
+⑤ 手机上能远程批准
+形态：不用租服务器、不用指纹浏览器；客户端含浏览器/编辑器/Claude 桌面版
+      Win / Mac / Linux 都支持
+```
+
+## 我核实的结果
+
+```
+GitHub 搜 keyz / keyz vm / claude vm isolation → 没找到公开仓库
+→ 大概率是闭源商业产品（或私有分发）
+→ 视频也没给官网，来源需要你自己确认
+```
+
+## 我的判断（直说）
+
+**技术上说得通**
+```
+Claude 风控看的就是：IP 归属与稳定性、时区语言是否自洽、指纹、登录地点跳跃、并发共享。
+"独立虚拟机 + 固定出口 + 断网不直连 + 时区语言跟随"确实是把这几个信号做一致的正解，
+跟你之前 Mac 上"VPN 一开就断 LAN"是同一套网络原理。
+```
+
+**但三个风险你要知道**
+```
+① 凭据风险 —— 要在它的虚拟机里登你的 Claude 账号，等于把登录态交给一个闭源软件
+② 合规风险 —— 跨区订阅/代理本身可能违反 Anthropic 条款，它能降低"被发现"的概率，不等于合规
+③ 有效性没验证 —— 你被封过号，但"用 Keyz 就不封"没有任何第三方证据，视频是推广
+```
+
+## 如果真要试，最低限度
+
+```
+· 只用备号试 2–4 周，别上主号
+· 不让它接触你的主浏览器资料 / 密码管理器 / 其他平台密钥
+· 装之前先确认开发者与官网（我可以帮你查域名注册时间和口碑）
+· 关键代码与数据永远本地留底，不押在单一账号上
+```
+
+**要我帮你去查一下 Keyz 的官网/开发者背景吗？**（有域名的话我能查注册时间、是否有公开讨论；查不到我会直接说查不到，不给你编）
+
+--- [2026-12-01 23:22:56] ---
+# 已入库 ✅（灵感库 128 条）
+
+```
+整理稿：D:\hermes\文案提取\抖音-核弹-外贸主动开发\AI获客与画册转化-整理稿.md
+原转写：同目录 原转写.txt
+```
+
+## 这条的骨架（10 分 19 秒，实操密度很高）
+
+**先泼冷水（他最有价值的态度）**
+```
+网上说"一个人就能干完外贸"是假的
+他一个人 + 每天 12 小时也干不完：开发客户就忙不过来，还要找货代算价、沟通方向
+"一个小细节就能把你搞死"
+他自己的数据：触达→回复 20%，进到聊产品 10%
+```
+
+**AI 获客三件套**
+```
+① 先建产品知识库（样式/参数/价格/认证/工厂信息）—— 让 AI 知道你在卖什么
+② 按库找客户：谷歌地图 / 电商平台 / 企业官网（多半带 WhatsApp + 邮箱）
+③ 建客户信息工作台：全球客户 + 跟进记录 + 每日日程 + 让 AI 推荐"该开发哪些国家"
+```
+
+**转化：画册做了 4 版（这段最实在）**
+```
+v1 AI 出的，很乱（还做了阿拉伯语版）
+v2 加参数和产品展示
+v3 加"实际使用效果"，更干净 → 回复率、问价率明显高
+v4 昨天花 6–8 小时：效果图前置 + 穿插排版 + 型号参数 + 配色
+参考了一个荷兰同行的画册（做得高级）
+```
+
+**触达第一句不是发产品**
+```
+第一条："Hello"（给对方一个回复你的理由）
+第二条：问他"有没有我们这个产品" —— 有/没有都好聊
+```
+
+**真正的难点是信任，不是价格**
+```
+客户已经问到价格和交期，还是犹豫：几千公里外定制一个不了解的东西，出错怎么跟他的客户交代
+他的应对：对这 20 来家客户，每周发一次"转化升级版"，要么成交、要么废掉
+```
+
+**两个我特别认同的点**
+```
+① AI 边界："初版 10–20 分钟能出，优化要 6–8 小时，AI 现在只能做标准化的东西"
+② 用两个 AI 互相验证：海关数据分别丢给两个 AI，结果一致才采用
+```
+
+**要我现在做点什么吗？**
+```
+A. 把他这套"主动开发 SOP"画成一张流程图（海关编码→增量市场→选品→工作台→ABC分级→首次触达→复盘）
+B. 拿你自产的 3D 打印摆件，按他的逻辑试着做一版"产品画册大纲"（效果图前置 + 参数 + 信任背书）
+```
+
+你说一个，我就动手 👍
+
+--- [2026-12-01 23:22:56] ---
+Operation interrupted: waiting for model response (4.3s elapsed).
+
+--- [2026-12-01 23:22:56] ---
+# 已入库 ✅（灵感库 130 条）
+
+```
+整理稿：D:\hermes\文案提取\抖音-濮阳毅-GrokBot\GrokBot对比ClaudeCode-整理稿.md
+原转写：同目录 原转写.txt
+```
+
+> 小插曲：这条第一次抓到的是**残缺文件**（31MB 的视频只下来 9MB，音频只剩 34 秒）。我删掉重下，拿到完整 139 秒再转写，所以稿子是完整的。
+
+## 这条的核心观点（2 分 20 秒）
+
+**作者：用了两天 Grok Bot，"回不去 Codex 了"**
+```
+关键不在底层模型，而在它改了人机协作方式
+从"工具属性" → "职能属性"
+```
+
+| # | 他说的差异 | 具体 |
+|---|---|---|
+| ① | **极其主动、会 push** | Claude Code/Codex 是"你说一步做一步，你一停就停"；Grok Bot 会在你冒出想法时提醒"先存着，把这条拍完" |
+| ② | **不用管对话交接** | 用 Codex 要盯上下文长度、任务漂移；Grok Bot 是持续对话流，Bot 之间能互相传信息 |
+| ③ | **复杂任务不用盯** | 他举例：简历分析→找岗→生成话术→投递，"一个对话做不完"；Grok Bot 把 Bot 当岗位搭团队，总负责拆解分配并跟到结果 |
+
+**他的结论**
+```
+像"一个有 ownership 的员工"，不是一个聪明的工具
+使用门槛和支付门槛都比 Claude Code / Codex 低
+```
+
+## 我标的四个待核（别当结论）
+
+```
+① 产品名：口播是 "Grok Bot"，需确认是 xAI 那个还是同名产品
+② "比 Claude Code 更先进" = 两天的主观体验，不是测评数据
+③ "Bot 互相沟通""自动跟到结果" —— 具体形态没展示
+④ 他举的简历场景，本质是"多 agent 编排"能解决的事，
+   CC 靠 subagents/plugins 也能拼，差别在 Grok Bot 做成了开箱即用
+```
+
+## 一句话我的看法
+
+```
+他讲的三点（主动推进/长会话/多 agent 编排）确实击中 Claude Code 的短板；
+但"值不值得换"取决于你愿不愿被 AI 推着走 —— 你现在的用法是"我派活它执行"，
+跟它的"它催你干活"是两种节奏。
+```
+
+要不要我把这条跟之前的「Grok Bot 4 个开源替代」那条并在一起，做成一份"Grok Bot vs 开源替代"对照表？
+
+--- [2026-12-01 23:22:56] ---
+# 已入库 ✅（灵感库 131 条）
+
+```
+整理稿：D:\hermes\文案提取\抖音-Donkmi-外贸17步\外贸全流程17步-整理稿.md（9,325 字）
+原转写：同目录 原转写.txt
+```
+
+## 这条是「外贸全流程 17 步」，含金量很高
+
+**开场先泼冷水（他的态度我认同）**
+```
+"屁都不懂就想做外贸，简直是个笑话"
+边干边学，别指望三五天学会；跑通的标志 = 开出第一单
+B2B 是长线：1–2 个月甚至半年才成交，急性子别干
+"老外客户送到你被窝里，你该聊不成还是聊不成"
+```
+
+**17 步一览**
+
+| 步 | 做什么 | 关键点 |
+|---|---|---|
+| 1 | 把产品搞明白 | 客户问"为何比别人贵"，要讲材料/工艺/寿命/质检的差别，不能只说"质量好" |
+| 2 | 定目标市场 | 前期只测 1–3 国；看需求/场景/价格/运费/认证准入 |
+| 3 | 定卖给谁 | 经销商看利润、品牌商看定制、进口商看认证交期、终端工厂看能否解决问题 |
+| 4 | 备基础资料 | 目录/参数/实拍/工厂视频/认证/检测报告/MOQ + 报价单与 PI 模板，**要能秒发** |
+| 5 | 搭渠道 | 先跑通一个；B2B 重点测 Facebook；主页发车间/质检/装柜/案例（证明是真工厂）|
+| 6 | 获客 | 主动（谷歌/LinkedIn/名录→找采购负责人）+ 被动（FB 广告/独立站）；几十块/天先测 |
+| 7 | 询盘别急着报价 | 先问 7 个问题（国家/用途/规格/数量/定制/时间/认证），报价=解决方案 |
+| 8 | 客户背调 | 查公司/职位/网站/海关数据/采购频率，别用邮箱判断大小客户 |
+| 9 | 报价规范 | FOB/CIF 等条款要懂：谁管运输、报关、保险、目的港费用 |
+| 10 | 砍价别立刻降 | 先问是预算超/别家便宜/配置不需要 → 优化方案，不砍利润 |
+| 11 | 样品确认 | 颜色/尺寸/材料/包装/标示/参数全确认，别听"差不多"就生产 |
+| 12 | 出 PI | 金额、付款方式、收款账户、交期写清 |
+| 13 | 收款 | 预付+尾款；金额越大越谨慎 |
+| 14 | 生产质检 | 过程拍照（客户确认+建信任），尺寸/外观/功能/数量/包装全检 |
+| 15 | 订舱报关 | 小货空运、大货海运；单证可借货代，但流程自己必须懂 |
+| 16 | 清关交付 | 谁清关按条款；确认破损与数量 |
+| 17 | 售后复购 | **真正赚钱的是复购**，第一单跑通第二单更容易 |
+
+**收尾那句很扎**
+```
+别天天问"我什么时候能出单"，
+先问自己"这 17 步里我卡在哪一步"
+```
+
+## 我的建议（要不要做）
+
+```
+这份可以直接当我们外贸线的 SOP 底稿。
+我可以把它变成四张可直接用的模板：
+① 客户资料包清单（第4步）② 报价单模板（第9步）
+③ PI 形式发票模板（第12步）④ 出货质检表（第14步）
+```
+
+**要做吗？** 做的话我按你之前的口径：Word/Excel 模板 + 一份"询盘七问"话术卡，直接能拿去用 👍
+
+--- [2026-12-01 23:22:56] ---
+# X 这条我读不到正文，只能拿到外壳
+
+## 抓到的信息（真实，来自 vxtwitter 接口）
+
+```
+作者    @savvy_luvvvv
+时间    2026-11-21
+赞      529
+类型    X 长文（Article），正文地址 x.com/i/article/2124051983841542144
+标题    「直接抄我的 Grok Bot 配置：完整的 Harness 文件夹」
+开头    「常见的用法是：一个 grok bot，一段很长的对话。
+         它做计划、写代码、检查自己的活，还自己决定什么时候算做完。」
+配图    https://pbs.twimg.com/media/HXonjbwWgAA_11N.jpg
+```
+
+## 为什么读不到正文
+
+```
+① 直连 x.com → HTTP 000（你这台机器访问 X 不通）
+② 浏览器打开 → ERR_HTTP_RESPONSE_CODE_FAILURE（X 拦未登录/代理流量）
+③ 走 r.jina.ai 第三方阅读器 → 401 "bad IP reputation"（你的美国代理 IP 被标了）
+④ vxtwitter/fxtwitter 只给标题 + 摘要，不给 Article 正文（X 的长文要登录才能看）
+```
+
+## 三个办法，你选一个
+
+| 方式 | 你要做的 | 我做什么 |
+|---|---|---|
+| **A（最快）** | 在 X 里把正文复制成文字发我 | 我整理成教材化稿 + 入库 |
+| **B** | 截图（可多张）发我 | 我用 OCR 读出来再整理 |
+| **C** | 他如果给了 GitHub 仓库 / 网盘链接 | 我直接抓，能拿到完整 Harness 文件夹结构 |
+
+## 我的判断（先给个方向）
+
+```
+标题里的 "Harness 文件夹" + 开头那句"一个 bot、一段长对话、它自己做计划/写代码/检查自己的活"
+—— 这是典型的 "agent harness（智能体骨架）" 配置：
+  用一套规则文件（AGENTS.md/CLAUDE.md 那类）+ 目录结构，
+  让同一个 bot 在长会话里保持"自己检查、自己判定完成"。
+这跟我们之前聊的 superpowers / skills 目录是同一类东西，值得看原文。
+```
+
+**你把正文发我（截图也行），我今晚就能整理完并入库。**
+
+--- [2026-12-01 23:22:56] ---
+Operation interrupted: waiting for model response (2.4s elapsed).
+
+--- [2026-12-01 23:22:56] ---
+# 这句话的意思：不是你的账号有问题，是**你这个出口 IP 被别人用坏了**
+
+## 拆开看
+
+```
+r.jina.ai  = 一个免费的第三方"网页阅读器"（把网页转成纯文本给 AI 读）
+             不用注册、不给 key 也能用 → 叫"匿名请求"
+401        = 服务器拒绝：这次请求没有身份凭证
+原因写的是 bad IP reputation = 你这个 IP 的"信誉分太低"
+```
+
+## 为什么你的 IP 有坏信誉
+
+```
+你现在走的是美国节点：23.158.72.51（FiberState，机房 IP）
+这类机房/机场出口 IP 是"很多人共用"的
+→ 成百上千人用它去薅免费服务、爬站、刷接口
+→ 服务商（jina）就把这个 IP 段拉黑，匿名请求一律 401
+```
+
+**类比**
+```
+就像一栋楼的门禁坏了，谁都能进；
+结果这栋楼里有几户天天乱来，物业干脆整栋楼不让进 ——
+你本人没做错什么，只是"住在同一栋楼"。
+```
+
+## 跟你之前遇到的三个现象是同一个根因
+
+```
+· x.com 直连 → HTTP 000          （机房 IP + fake-ip DNS，X 直接不给你连）
+· 浏览器打开 X → 响应码异常        （X 判为可疑流量）
+· 抖音/小红书下载被截断、弹验证码  （同一批机房 IP 被风控）
+· 飞书 API 的 SSL 时不时断        （代理层 TLS 握手被打断）
+```
+
+## 对这件事的实际影响
+
+```
+① 这条 X 长文就别指望自动抓了 —— 换成人工三选一（复制文字/截图OCR/作者给仓库）
+② 你平时给我发小红书/抖音链接，偶尔失败也是这个原因
+   最省事的做法：抓不动的时候你把 Windows 的 VPN 关 1 分钟，我立刻能抓通
+```
+
+## 顺便说清：这不是"被封号"
+
+```
+你的 DeepSeek / 飞书 / 微信 账号都没问题
+被封的只是"这个机房 IP 的匿名额度"
+换个家庭宽带 IP（关 VPN）立刻恢复
+```
+
+---
+
+顺带汇报：**这条 X 已经按你说的入库了** ✅
+```
+灵感库 132 条，状态 = 待补正文
+文件：D:\hermes\素材\X-savvy-GrokBot-Harness配置-待补正文.md
+里面记了：作者/时间/529赞/标题/开头摘要/配图链接 + 为什么没抓到 + 需要补什么
+```
+
+等你有空把正文（或截图）发我，我补进去就完整了。
+
+--- [2026-12-01 23:22:56] ---
+# 你能用、我不能用，是两件不同的事
+
+## 你登录 X 为什么正常
+
+```
+你用的是：已登录的账号 + 浏览器 cookie + 你的浏览器指纹 + 你的网络路径
+→ X 认为"这是一个真实用户在浏览"，正常放行
+```
+
+## 我为什么不行
+
+```
+我用的是：无登录的程序化请求（curl / python）
+→ X 对匿名请求一律拒绝（返回 000 / 异常响应码）
+→ 这不是"你被封"，是"我没身份"
+
+另一件事：r.jina.ai 那个 401 也跟登录无关 ——
+它按 IP 信誉拒绝免费匿名调用，你这个机房 IP 被它列进黑名单了
+```
+
+**一句话：**
+```
+你有门禁卡，能进；
+我没有卡，只能从门缝往里看，而门缝被物业贴了封条。
+```
+
+## 要把这篇正文拿下来，有三条路（按省事排序）
+
+| 方式 | 你做 | 我做 |
+|---|---|---|
+| **A 复制粘贴**（最快） | 在你登录的 X 里全选正文 → 粘贴给我 | 整理成教材稿 + 更新那条灵感记录 |
+| **B 截图** | 截 2–3 张发我 | OCR 出文字再整理 |
+| **C 借你的浏览器**（要开个口子） | 关掉所有 Chrome → 我用带调试端口的 Chrome 打开（用你现有的登录态）| 我自己去读整篇 + 抓配图 |
+
+**C 的做法**（如果你愿意，我一分钟内能试）：
+```
+① 你把 Chrome 全关掉
+② 我用参数启动一个 Chrome（复用你的用户资料，X 登录态还在）
+③ 我用浏览器工具打开那篇文章，把正文抓下来
+④ 用完关掉，不动你的书签和密码
+```
+
+**A 最省事** —— 你复制正文发我，我立刻整理入库，那条"待补正文"就能改成完整版。
+
+--- [2026-12-01 23:22:56] ---
+# 一、能调用 —— 我刚实测过了，不是纸上谈兵
+
+```
+1) claude -p "只回复两个字：可用"  → 返回「可用」  exit=0
+2) claude -p "创建文件 hello.txt…" --permission-mode acceptEdits
+   → 它自己建了文件，我去 ls 验证：内容正确
+```
+
+## 我怎么驱使它干活（三种模式）
+
+**A. 我全自动（推荐用于"明确的任务"）**
+```
+我写好任务说明书 → 用 claude -p 在项目目录里跑 → 它改代码/建文件/跑测试
+→ 我把它的输出和 git diff 拿回来验收 → 不合格就再派一轮
+适合：补页面、改组件、批量重构、写脚本
+```
+
+**B. 半自动（适合"要判断的活"）**
+```
+我先出方案 + 提示词 → 你在 VS Code 里跟它对话着改
+适合：UI 调整、要你拍板的设计
+```
+
+**C. 你主我辅**
+```
+你动手，我在旁边查代码、写提示词、验证结果
+```
+
+## 二、一个必须说清的前提（不然你会觉得"Claude Code 怎么这么笨"
+
+```
+你这台机器的 Claude Code 现在指向本地代理 127.0.0.1:15721
+底层模型其实是 DeepSeek（flash/pro），不是真 Claude
+→ 简单任务够用；复杂重构、长链路调试，会比真 Claude 差一截
+如果要正经开发，建议：① 切 deepseek-v4-pro（我现在能改）
+                    ② 或者你把真 Claude 的 key 给我
+```
+
+## 三、我需要你指一下"乐普"是哪个项目
+
+我在 D 盘按名字没搜到「乐普」，只找到几个相关的，怕搞错方向：
+
+| 候选 | 位置 | 是什么 |
+|---|---|---|
+| **A** | `D:\hermes\cache\tmp\jianpu\` | 简谱 HTML 原型（10/26 做的，十几个 nocturne 版本 + 渲染 PNG），像"乐谱/简谱网站"的早期验证 |
+| **B** | 学习站 `/practice/czerny599` | 车尔尼 599 练习页（OSMD 渲染 + MIDI 判音）|
+| **C** | `D:\hermes\项目\钢琴IP\` | 只有文档和乐谱 MIDI，没有网站代码 |
+
+**你说的"乐普"是不是 A（简谱网站）？** 或者它在别的盘/别的名字（比如英文名、客户名）？
+
+你给我一句：**项目路径** 或 **"就是 jianpu 那个"**，我立刻：
+```
+① 摸一遍现状（技术栈/已完成/缺什么）→ 出一份"还差什么"清单
+② 你点头后派给 Claude Code 干，我在外面验收
+```
+
+--- [2026-12-01 23:22:56] ---
+# 一、它现在的真实形态：**iframe 外壳 + 一个纯静态页**
+
+```
+学习站  /practice/czerny599
+  └─ app/practice/czerny599/page.tsx   ← 只是一个"壳"：标题 + iframe
+       └─ iframe → /practice/czerny599/index.html
+            └─ public/practice/czerny599/
+                 ├─ index.html   21K（乐谱渲染 + 节拍器 + 示范播放）
+                 ├─ osmd.min.js  1.5M（OSMD 乐谱渲染库）
+                 └─ scores/czerny-599-no1.musicxml
+```
+
+**关键：它没有进 Next.js 的 React 体系**，就是 public 下的静态文件，被 iframe 框住。所以：
+```
+✅ 改 index.html → 刷新就生效，不用编译、不受 Next 构建影响
+✅ 可以直接在上面开 Claude Code 开发
+⚠️ 它跟学习站的样式/数据不通（iframe 隔离），只是"挂在旁边"
+```
+
+## 二、但有个必须先说的问题：**代码已经分叉了**
+
+```
+源目录  C:\Users\Mechrevo\.openclaw\workspace\projects\czerny599\index.html   14K（11-18 12:42，旧版）
+站内    D:\ProgramData\boboblog\ai-learn-hub\public\practice\czerny599\index.html  21K（11-18 19:59，新版）
+md5 不一致 → 站内那份才是我加过节拍器/BPM/示范播放的
+```
+**如果直接在源目录开发，你会改到旧版**。所以第一步必须先定"唯一真源"。
+
+## 三、我的建议：**就地开发，不抽出来**
+
+理由三条：
+```
+① 它是纯静态（HTML+JS+一个渲染库），不值得为它单独起一个工程
+② 现在只有 21K 一个文件，规模远没到需要拆
+③ 学习站已经在给你做"入口 + 外网访问"，抽出去反而多一层维护
+（你已有一个花生壳域名，iframe 方案直接被外网访问，省事）
+```
+
+**只做两件事"整一下"，不换技术栈：**
+```
+A. 定真源：以站内 public/practice/czerny599 为准，源目录那份归档/删除，避免改错
+B. 拆文件：index.html（21K 单文件）拆成 index.html + app.js + styles.css
+            → 好处：Claude Code 改动时不用重写整个 21K 文件，diff 也看得清
+```
+
+## 四、什么时候才值得"抽出来单独做"
+
+满足任一条再说：
+```
+① 要加后端（账号、练习档案存数据库、跨设备同步）
+② 要放到别的站/做成独立产品（别人也要用）
+③ 单文件涨到 2000–3000 行，或要多人协作
+```
+
+## 五、要不要现在开工？
+
+如果"乐普/乐谱"就是它，我的建议动线是：
+
+```
+第 1 步（10 分钟）定真源 + 备份 + 拆成 3 个文件（纯结构整理，行为不变）
+第 2 步（1 小时）派 Claude Code 补最影响"能用起来"的几项：
+   · 当前该弹的音高亮（现在错音后只会闪红，不告诉你该弹哪个）
+   · 和弦/双音集合匹配（现在同时按两个音必判错）
+   · 小节循环 + 速度记忆
+第 3 步（你验收）手机上打开 /practice/czerny599 弹一遍
+```
+
+**你回一句"开工"我就从第 1 步开始**；如果你说的"乐普"其实是另一个东西（不是这个练琴页），把路径发我，我按同样的思路看一遍。
+
+--- [2026-12-01 23:22:56] ---
+Operation interrupted.
+
+--- [2026-12-01 23:23:43] ---
+# 项目建好了 ✅（按你说的，不挂学习站）
+
+## 项目位置
+
+```
+D:\hermes\项目\乐谱网站\
+  ├─ README.md              ← 现状 + 待定方向 + 下一步
+  ├─ .git                  ← 已 git init 并提交 v0
+  ├─ v0-简谱原型\           ← 10 个版本的简谱 HTML
+  │    nocturne14c.html    ← 最新 V3（肖邦夜曲 Op.9 No.1，前 14 小节）
+  └─ renders\              ← 对应的排版效果 PNG
+总大小 1.7MB ｜ 42 个文件 ｜ commit: cda817b
+```
+
+## 已起本地预览服务（可随时关）
+
+```
+http://127.0.0.1:8788/nocturne14c.html     ← 简谱 V3（已实测 200）
+http://127.0.0.1:8788/demo.html            ← 最初的样式示例
+```
+
+MEDIA:D:\hermes\cache\screenshots\browser_screenshot_12148510ea96497ea916af4cee37efee.png
+
+## 这个 v0 的现状（我读代码确认的）
+
+```
+技术：纯静态 HTML + 内联 CSS，无框架
+内容：肖邦夜曲 Op.9 No.1，1=Db，6/4，♩≈66，约 464 个音符节点
+已有能力：标题/副标题、调号、速度、小节线、终止线、高低八度点、
+         下划线按拍分组（单线八分/双线十六分）、延音线
+特点：音符是"手写死"的 span，不是从 MusicXML 数据生成的
+```
+
+## 顺带修了一个真 bug
+
+刚才截图分析失败，发现 `auxiliary.vision` 的模型还指着**已删掉的火山模型 ID**（`deepseek-v4-1-flash-economy-261017`），已改成 `deep/deepseek-flash` 并重启 —— 以后我看图不会再报这个错。
+
+## 需要你定一件事（定了我就派 Claude Code 开工）
+
+```
+A. 简谱排版工具：MusicXML/MIDI → 自动生成这种简谱（可导出 PDF/打印）
+B. 简谱曲库站：多首曲子 + 浏览 + 搜索 + 打印
+C. 练习器：简谱 + 播放 + 跟弹判定
+```
+
+**另外确认一句**：这个 `cache/tmp/jianpu` 里的简谱 V3，就是你说的"之前发过、我解压的那个版本"吗？如果是，你把方向 A/B/C 挑一个，我今晚就让 Claude Code 开工（第一个交付：把 v0 的死数据抽成 JSON，同一首夜曲渲染结果不变，作为可批量生成的地基）。
+
+--- [2026-12-01 23:28:36] ---
+Operation interrupted.
+
+--- [2026-12-01 23:33:15] ---
+# qlavist-local 我这边确实没有
+
+## 查证结果（都是实测，不是猜）
+
+```
+① 全盘搜 qlavist（D 盘 + 用户目录）→ 0 个结果
+② 会话记录里搜 qlavist → 0 条
+③ GitHub 上搜 qlavist → 仓库总数 0
+```
+
+**结论**：这个压缩包没有落到我这台机器上。最可能是两种：
+```
+· 当时是发给另一个 AI（大帽/OpenClaw）的，我这边只有 czerny599 那个 openclaw 目录
+· 或者落过临时目录，后来被缓存清理掉了（cache/tmp 现在只剩 jianpu 那批）
+```
+
+## 请你做一件事
+
+```
+把 qlavist-local 那个压缩包再发我一次（飞书直接拖文件），或者告诉我它在哪个盘哪个目录
+```
+
+拿到后我立刻：
+```
+① 解压到 D:\hermes\项目\czerny599-local\   （新建项目，不挂学习站）
+② 摸清结构：技术栈 / 入口文件 / 已实现功能 / 缺什么
+③ 起本地服务验证能跑起来（跑不起来我先把原因查清）
+④ 出一份"现状 + 还差什么"清单给你，然后你说开发哪块，我派 Claude Code 干
+```
+
+## 另外一件事（要你点头）
+
+我刚才误以为"乐谱"是简谱排版那个，建了个 `D:\hermes\项目\乐谱网站\`（1.7MB，已 git 提交）。
+
+```
+要保留吗？
+· 删掉（我还原成没建过的状态）
+· 留着（当简谱排版的参考资产，以后可能用得上）
+```
+
+你说一句我就处理。
+
+--- [2026-12-02 00:26:30] ---
+# 解压好了，项目也建起来了 ✅
+
+## 项目位置
+
+```
+D:\hermes\项目\qlavist-local\
+  ├─ index.html            4.6K
+  ├─ css/styles.css        7.5K
+  ├─ vendor/vexflow.js     737K（VexFlow 3.0.9，已本地化，离线可用）
+  ├─ js/  music.js  scores.js  audio.js  midi.js
+  │       renderer.js  engine.js  app.js   ← 7 个模块，分层清楚
+  ├─ README.md             4.8K（作者写得挺完整）
+  └─ .git                  已提交 v0：84630ae
+```
+
+**语法检查：7 个 js 全部 `node --check` 通过**
+
+## 已起本地服务（实测能跑）
+
+```
+http://127.0.0.1:8789/
+实测：index 200、vexflow 200、SVG 已渲染 157 个 path → 五线谱确实画出来了
+```
+
+MEDIA:D:\hermes\cache\screenshots\browser_screenshot_3695e874b68b48779e332f924916ea2a.png
+
+## 它现在有什么（我实测 + 读 README）
+
+```
+曲目：内置 3 首「599 风格」演示曲（五指/音阶/琶音）
+控制：播放 · 逐音模式 · 重置 · 速度 30–240 · 循环（按小节 1→8）· 跳转第 N 小节 · 音量 · MIDI 发声
+反馈：当前音符 / 正确 / 错音 / 漏音 / 准确率；光标按命中状态着色（绿=对、琥珀=漏、蓝=当前）
+输入：Web MIDI（自动检测）+ 屏幕键盘 C3–C5 兜底
+架构：engine.js 把曲目拍平成"绝对 onset 的 MIDI 事件流"，光标/引导音/比对共用；比对窗口 ±0.6 拍
+```
+
+## 它明确没有的（README 自己承认的，也是我们开发的空间）
+
+```
+① 内置曲目是「599 风格演示」，不是原谱逐音转写  ← 最大短板
+② 音色是振荡器合成，不是真钢琴
+③ 不支持 MusicXML 导入
+④ 没有力度反馈
+⑤ 没有账号 / 进度云同步
+⑥ 只支持双手单音，复杂和弦、多声部不支持；数据只覆盖 4/4
+```
+
+## 建议开发顺序（你挑一个我就派 Claude Code 开工）
+
+| 选项 | 内容 | 我的判断 |
+|---|---|---|
+| **A** | **真谱导入**：MusicXML → 内部数据，把真正的 599 No.1 弄进来 | 最值钱，直接决定它能不能用来练真曲 |
+| **B** | **判定质量**：和弦/双音集合匹配、错音提示目标音、节奏判定 | 弹真谱后必然要修 |
+| **C** | **体验**：音色换 Soundfont、练习进度保存、曲库扩容 | 好用但可以晚点 |
+
+**我的建议：先 A 后 B** —— 没有真谱，后面都是空转。
+
+## 两件小事
+
+```
+① 之前那个 D:\hermes\项目\乐谱网站\（我误建的简谱项目，1.7MB）要删吗？
+② 辅助视觉模型还在报旧的火山模型 ID —— 需要彻底重启网关才好，我下次重启时一起修
+```
+
+你说一句"先做 A"，我立刻开工。
+
+--- [2026-12-02 00:39:58] ---
+# 一、它支持什么格式？—— 结论：**一个都不支持，曲目是手写死的 JS 对象**
+
+```
+✅ MIDI 设备输入（Web MIDI，实时按键判定）—— 这个支持
+❌ MusicXML 导入        ❌ MIDI 文件(.mid)导入
+❌ PDF/图片识谱         ❌ 任何"曲谱文件"格式
+❌ 保存/导出（进度、统计、设置全在内存里，刷新就没了）
+```
+
+**它所谓的"格式"是作者自己定的一套 JS 数据结构**（`js/scores.js:4-14` 注释里写着）：
+
+```js
+{ id, title, tempo, timeSignature:"4/4",
+  bars: [ { rh:[{p:'c/4', d:'q'}, {rest:true,d:'q'}],
+            lh:[{p:'c/3', d:'w'}] } ] }
+```
+```
+p = VexFlow 音高串（"c#/4"、"eb/4"）
+d = w/h/q/8/16/32，附点加 d（"qd"）
+```
+
+**这套格式能表达什么、不能表达什么**（我按代码逐项核的）：
+
+| 能 | 不能 |
+|---|---|
+| 高音/低音两个谱表、每小节左右手 | 变拍号（全曲只能一个 `timeSignature`）|
+| 四分/八分/十六/附点/休止 | 调号、临时升降号（只能逐个音写 `#`/`b`）|
+| 同时刻多音 → 会聚成 group（和弦雏形）| **和弦的显式写法**（同一 voice 里顺序展开=先后，不能真正"同时"）|
+| 单曲固定速度 | 渐快渐慢、表情、力度记号 |
+| — | 连音线/圆滑线、反复记号、跳房子、踏板、多声部 |
+
+**所以它不是"练琴引擎缺个导入器"，是它的数据模型本身只能装"教学简化谱"。**
+
+---
+
+# 二、架构评价：**分层是对的，内核是对的，属于"骨架正确、肌肉不足"**
+
+## 分层（7 个文件，职责划得很干净）
+
+```
+music.js    乐理纯函数（音高解析/时值/拍号/频率）—— 无 DOM、无状态 ✅
+scores.js   曲目数据 —— 纯数据 ✅
+audio.js    发声（Web Audio 合成 + 节拍器）—— 只管响，不管时间 ✅
+midi.js     输入（Web MIDI 设备）—— 只管收，不管判定 ✅
+renderer.js 渲染（VexFlow）—— 只管画，不管时间 ✅
+engine.js   时间轴 + 判定 + 统计 —— 不碰 DOM ✅
+app.js      装配（UI 绑定、rAF 主循环、屏幕键盘）✅
+```
+**这个切法是对的**：引擎不依赖 DOM、渲染不依赖时间，任何一层都能单独替换/测试。作为一个 demo，作者（或哪个 AI）对需求的理解确实到位。
+
+## 最关键的三个设计，我认为都做对了
+
+**① 把曲目"拍平"成绝对时间轴**（`engine.js:51-79`）
+```
+每个音符 → { startBeat, startSec, durBeat, midi, state }
+光标、引导音、比对全部读同一条时间轴
+```
+这是这类应用的**正确内核**。很多同类 demo 死在"渲染顺序 = 播放顺序"的硬绑定上，它没有。
+
+**② 比对策略合理**（`engine.js:320-350`、`windowSec` = max(0.35s, 0.6拍)）
+```
+窗口内找同音高 → hit
+窗口内没有匹配 → wrong（计数+闪红，但不消耗目标音符）
+窗口过了还没弹 → missed
+```
+"错音不消耗目标"这点很关键 —— 它允许你按错了立刻重按对的。
+
+**③ 和弦判定有雏形**（`engine.js:352-372`）
+```
+groups 按 startBeat 聚合，step 模式里 g.every(en => en.state==='hit') 才前进
+```
+说明作者理解"和弦 = 同一时刻的集合"，只是**主播放模式里还是"找到一个就 hit"，没做成集合判定**。
+
+---
+
+# 三、要改的三个硬伤（按"要做第一步"的必要性排序）
+
+**① 渲染是"整页重建"，长曲必卡**（`renderer.js:66-68`）
+```
+每次状态变化 → container.innerHTML = '' → 重建整个 VexFlow 场景
+在 8 小节的 demo 里没事（SVG 157 个 path）
+换成真 599（30–60 小节、上千音符），每帧重建会掉到个位数帧率
+```
+**改法**：一次画好，把 `entry → StaveNote 对象` 建索引；状态变化只 `setStyle` 那一个 note。
+
+**② 音频调度靠 rAF 位置驱动，会有抖动**（`engine.js:290-301`）
+```
+在 tick() 里按 position 触发 click/引导音 —— 帧率抖，音就抖
+```
+**改法**：标准做法是 Web Audio lookahead scheduler（每 25ms 检查一次，把未来 100ms 内的音符提前排程），时间基准用 `ctx.currentTime` 而不是 rAF。
+
+**③ 数据模型 + 时间轴都假设"全曲一个拍号、小节等长"**（`engine.js:102`、`:107-108`）
+```
+totalSec = bars.length * beatsPerBar * spb
+```
+真谱里的弱起、变拍号、反复，这里全算错。
+
+---
+
+# 四、所以"第一步"该做什么（我的建议，不动架构）
+
+```
+第 1 步（1–2 天）：打通"真谱能进来"
+  ① 写一个离线转换器 musicxml → scores.json（Node 脚本，不进运行时）
+  ② 内部模型从"VexFlow 字符串"换成 { midi:number, durBeats:number }，
+     渲染时再转 VexFlow key（这样以后换渲染库不用改数据）
+  ③ 先转 599 No.1 的前 8–16 小节，跟原谱逐音核对
+第 2 步：渲染改成"只改颜色"，音频改成 lookahead 调度
+第 3 步：和弦集合判定（播放模式也用 groups）
+```
+
+**验收标准（我建议这么定）**
+```
+· 真谱 16 小节，60 BPM，MIDI 弹一遍：正确/错音/漏音计数与人工核对一致
+· 中途来回拖速度/循环，不断音、光标不跳
+· 60 小节整曲：页面滚动不卡（≥30fps）
+```
+
+---
+
+**一句话总结**：这个 demo 的**需求理解 8 分，架构 8 分，内容管线 0 分**。它是个合格的"练琴引擎骨架"，缺的是"真谱从哪来"和"长曲怎么不卡"。
+
+要不要我现在就按"第 1 步"开工？我可以先做**转换器**这一件事（不改它的运行时，只新增一个 `tools/musicxml2score.js`），把 599 No.1 前 16 小节转出来，让你在现有页面上直接选到"真谱版本"听到效果 —— 这样你能立刻判断方向对不对，再决定要不要动渲染和音频。

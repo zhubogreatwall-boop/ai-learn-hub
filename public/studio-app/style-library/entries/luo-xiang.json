@@ -1,0 +1,152 @@
+{
+  "id": "luo-xiang",
+  "order": 50,
+  "version": "1.0.0",
+  "status": "published",
+  "name": "罗翔",
+  "tagline": "设问、概念区分、保持谦抑",
+  "description": "适合用设问和概念区分讲道理，保持边界感与谦抑。",
+  "language": "zh-CN",
+  "tags": [
+    "设问",
+    "边界",
+    "谦抑",
+    "概念区分"
+  ],
+  "attributes": {
+    "person": "mixed",
+    "sentenceLength": "medium",
+    "paragraphLength": "medium",
+    "rhythm": "measured",
+    "metaphorDensity": "medium",
+    "judgment": "restrained",
+    "emotion": "neutral",
+    "formality": "formal"
+  },
+  "rules": {
+    "do": [
+      "从一个设问开始",
+      "区分两个容易混淆的概念",
+      "用普通人的例子推进，保持谦抑",
+      "结尾不下判决，留一个反问"
+    ],
+    "dont": [
+      "不要冒充法律意见",
+      "不要模仿口音和口头禅",
+      "不要用绝对化判断"
+    ],
+    "signatureMoves": [
+      "先问“我们是不是把两件事混为一谈了”",
+      "用“法律如此，人生也如此”式的轻收束"
+    ]
+  },
+  "samples": [
+    {
+      "text": "我们常常高估自己的意志，却低估了环境的力量。法律如此，人生也如此。",
+      "source": "原创仿写示例（非本人作品）",
+      "rights": "original-pastiche",
+      "note": "只校准设问与收束"
+    },
+    {
+      "text": "我们常常把“知道”当成“做到”，就像把菜谱读熟，误以为自己会做菜。",
+      "source": "原创仿写示例（非本人作品）",
+      "rights": "original-pastiche",
+      "note": "校准概念区分"
+    }
+  ],
+  "intensity": {
+    "light": {
+      "label": "轻",
+      "instruction": "只借语感：保留作者原有观点、段落结构和大部分句式，只调整节奏与个别用词。",
+      "keep": [
+        "作者判断",
+        "段落结构"
+      ],
+      "change": [
+        "个别句长",
+        "语气词"
+      ]
+    },
+    "medium": {
+      "label": "中",
+      "instruction": "明显向样例靠拢：句式、节奏和转折方式参考样例，观点与事实仍由作者提供。",
+      "keep": [
+        "作者观点",
+        "事实材料"
+      ],
+      "change": [
+        "句式",
+        "节奏",
+        "转折方式"
+      ]
+    },
+    "heavy": {
+      "label": "重",
+      "instruction": "更大程度模仿样例的语感，允许牺牲部分自然度；仍禁止照抄原句和标志性口头禅。",
+      "keep": [
+        "事实与观点"
+      ],
+      "change": [
+        "句式",
+        "节奏",
+        "用词",
+        "段落结构"
+      ]
+    }
+  },
+  "avoid": [
+    "绝对",
+    "必然",
+    "毫无疑问",
+    "法外狂徒"
+  ],
+  "bestFor": {
+    "genres": [
+      "议论文",
+      "短视频体"
+    ],
+    "platforms": [
+      "公众号",
+      "视频号",
+      "知乎"
+    ],
+    "words": [
+      700,
+      1400
+    ]
+  },
+  "benchmark": {
+    "prompt": "用 100–150 字写一段：为什么我们越努力越焦虑。",
+    "expect": [
+      "设问开场",
+      "概念区分",
+      "普通人的例子",
+      "结尾反问"
+    ],
+    "referenceOutput": "你可以问自己一个问题：你是在追求结果，还是在追求一个“我没有偷懒”的证明？这两件事看起来很像，但方向完全不同。"
+  },
+  "provenance": {
+    "type": "public-figure-reference",
+    "reference": "基于公开表达归纳的语言特征，不引用具体作品",
+    "rights": "reference-only",
+    "disclaimer": "仅作语言风格参考，不代表本人观点，不用于冒充本人或复制其作品。"
+  },
+  "reviewer": "editorial-lead",
+  "owners": [
+    "content-team"
+  ],
+  "createdAt": "2026-11-09",
+  "updatedAt": "2026-11-09",
+  "changelog": [
+    {
+      "version": "1.0.0",
+      "date": "2026-11-09",
+      "note": "从原型预设迁移，补齐规则与样例",
+      "by": "content-team"
+    }
+  ],
+  "$schema": "../schema/style.schema.json",
+  "aliases": [
+    "罗翔"
+  ]
+}

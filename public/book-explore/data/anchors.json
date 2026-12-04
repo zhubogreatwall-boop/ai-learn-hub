@@ -1,0 +1,125 @@
+{
+ "anchors": [
+  {
+   "id": "yuanxiao",
+   "kind": "festival",
+   "name": "元宵",
+   "date": "正月十五",
+   "tag": "元妃省亲 · 开园",
+   "ci": 16,
+   "para": 50,
+   "quote": "展眼元宵在迩",
+   "num": 17
+  },
+  {
+   "id": "mangzhong",
+   "kind": "festival",
+   "name": "芒种",
+   "date": "四月二十六",
+   "tag": "饯花神 · 葬花之日",
+   "ci": 25,
+   "para": 2,
+   "quote": "四月二十六日，原来这日未时交芒种节",
+   "num": 27
+  },
+  {
+   "id": "duanyang",
+   "kind": "festival",
+   "name": "端阳",
+   "date": "五月初五",
+   "tag": "清虚观打醮 · 撕扇",
+   "ci": 28,
+   "para": 22,
+   "quote": "原来明日是端阳节",
+   "num": 30
+  },
+  {
+   "id": "xue",
+   "kind": "festival",
+   "name": "雪",
+   "date": "十月",
+   "tag": "芦雪广联句 · 琉璃世界",
+   "ci": 48,
+   "para": 153,
+   "quote": "这才是十月里头场雪",
+   "num": 50
+  },
+  {
+   "id": "zhongqiu",
+   "kind": "festival",
+   "name": "中秋",
+   "date": "八月十五",
+   "tag": "凸碧堂联诗 · 凹晶馆联句",
+   "ci": 74,
+   "para": 20,
+   "quote": "三五中秋夕",
+   "num": 76
+  },
+  {
+   "id": "yuanchun",
+   "kind": "birthday",
+   "name": "元春",
+   "date": "正月初一",
+   "tag": "大年初一 · 贵妃",
+   "ci": 1,
+   "para": 16,
+   "quote": "生在大年初一，这就奇了",
+   "num": 2
+  },
+  {
+   "id": "baochai",
+   "kind": "birthday",
+   "name": "宝钗",
+   "date": "正月二十一",
+   "tag": "即将及笄之年",
+   "ci": 20,
+   "para": 0,
+   "quote": "二十一是薛妹妹的生日",
+   "num": 22
+  },
+  {
+   "id": "daiyu",
+   "kind": "birthday",
+   "name": "黛玉",
+   "date": "二月十二",
+   "tag": "花朝节同日",
+   "ci": 60,
+   "para": 10,
+   "quote": "二月十二是林姑娘",
+   "num": 62
+  },
+  {
+   "id": "qiaojie",
+   "kind": "birthday",
+   "name": "巧姐",
+   "date": "七月初七",
+   "tag": "乞巧之日 · 以毒攻毒",
+   "ci": 40,
+   "para": 4,
+   "quote": "可巧是七月初七日",
+   "num": 42
+  },
+  {
+   "id": "fengjie",
+   "kind": "birthday",
+   "name": "凤姐",
+   "date": "九月初二",
+   "tag": "凑份子庆寿",
+   "ci": 41,
+   "para": 12,
+   "quote": "展眼已是九月初二日",
+   "num": 43
+  },
+  {
+   "id": "jiamu",
+   "kind": "birthday",
+   "name": "贾母",
+   "date": "八月初三",
+   "tag": "八旬大庆",
+   "ci": 69,
+   "para": 1,
+   "quote": "因今岁八月初三日乃贾母八旬之庆",
+   "num": 71
+  }
+ ]
+}

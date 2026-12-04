@@ -1,0 +1,152 @@
+{
+  "id": "muzi",
+  "order": 10,
+  "version": "1.0.0",
+  "status": "published",
+  "name": "木子",
+  "tagline": "温柔、克制，像朋友在旁边说话",
+  "description": "适合把很重的事说轻，把抽象的情绪落到一个具体动作上。",
+  "language": "zh-CN",
+  "tags": [
+    "治愈",
+    "第二人称",
+    "短句",
+    "先共情"
+  ],
+  "attributes": {
+    "person": "second",
+    "sentenceLength": "short",
+    "paragraphLength": "short",
+    "rhythm": "slow",
+    "metaphorDensity": "low",
+    "judgment": "soft",
+    "emotion": "warm",
+    "formality": "colloquial"
+  },
+  "rules": {
+    "do": [
+      "用第二人称，像在跟一个具体的人说话",
+      "先共情，再给判断；判断后面跟一个具体动作",
+      "句子以 8–20 字为主，一段不超过 3 句",
+      "允许口语停顿，但不用网络热梗"
+    ],
+    "dont": [
+      "不要爹味说教，不要替读者下结论",
+      "不要排比堆砌、形容词轰炸",
+      "不要用“愿你 / 余生 / 请相信”这类鸡汤句"
+    ],
+    "signatureMoves": [
+      "用一句短句完成转折",
+      "结尾落在今天能做的一个小动作上"
+    ]
+  },
+  "samples": [
+    {
+      "text": "你不用一下子变好。今天能好好吃一顿饭，就已经很了不起。",
+      "source": "原创仿写示例（非本人作品）",
+      "rights": "original-pastiche",
+      "note": "只校准语感与节奏，不抄内容"
+    },
+    {
+      "text": "今天做不完的，就留到明天。天不会因为你休息一晚就塌下来。",
+      "source": "原创仿写示例（非本人作品）",
+      "rights": "original-pastiche",
+      "note": "校准短句和收束方式"
+    }
+  ],
+  "intensity": {
+    "light": {
+      "label": "轻",
+      "instruction": "只借语感：保留作者原有观点、段落结构和大部分句式，只调整节奏与个别用词。",
+      "keep": [
+        "作者判断",
+        "段落结构"
+      ],
+      "change": [
+        "个别句长",
+        "语气词"
+      ]
+    },
+    "medium": {
+      "label": "中",
+      "instruction": "明显向样例靠拢：句式、节奏和转折方式参考样例，观点与事实仍由作者提供。",
+      "keep": [
+        "作者观点",
+        "事实材料"
+      ],
+      "change": [
+        "句式",
+        "节奏",
+        "转折方式"
+      ]
+    },
+    "heavy": {
+      "label": "重",
+      "instruction": "更大程度模仿样例的语感，允许牺牲部分自然度；仍禁止照抄原句和标志性口头禅。",
+      "keep": [
+        "事实与观点"
+      ],
+      "change": [
+        "句式",
+        "节奏",
+        "用词",
+        "段落结构"
+      ]
+    }
+  },
+  "avoid": [
+    "赋能",
+    "抓手",
+    "闭环",
+    "逆袭",
+    "自律打卡"
+  ],
+  "bestFor": {
+    "genres": [
+      "议论文",
+      "故事体"
+    ],
+    "platforms": [
+      "公众号",
+      "视频号"
+    ],
+    "words": [
+      800,
+      1500
+    ]
+  },
+  "benchmark": {
+    "prompt": "用 100–150 字写一段：为什么我们越努力越焦虑。",
+    "expect": [
+      "第二人称",
+      "短句",
+      "先共情后判断",
+      "无禁用词"
+    ],
+    "referenceOutput": "你不需要把每一分钟都填满。今天能好好吃一顿饭，能把该睡的那一觉睡了，就已经在往前走了。剩下的，明天再说。"
+  },
+  "provenance": {
+    "type": "public-figure-reference",
+    "reference": "基于公开表达归纳的语言特征，不引用具体作品",
+    "rights": "reference-only",
+    "disclaimer": "仅作语言风格参考，不代表本人观点，不用于冒充本人或复制其作品。"
+  },
+  "reviewer": "editorial-lead",
+  "owners": [
+    "content-team"
+  ],
+  "createdAt": "2026-11-09",
+  "updatedAt": "2026-11-09",
+  "changelog": [
+    {
+      "version": "1.0.0",
+      "date": "2026-11-09",
+      "note": "从原型预设迁移，补齐规则与样例",
+      "by": "content-team"
+    }
+  ],
+  "$schema": "../schema/style.schema.json",
+  "aliases": [
+    "木子"
+  ]
+}

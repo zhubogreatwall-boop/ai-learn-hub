@@ -1,0 +1,6 @@
+{
+ "stage": "inspiration|87\r\nwriting|10\r\npublished|8",
+ "total": "105",
+ "writing": "reczz28UrMFTRD2u|||会议剧本已写（博哥版），可直接拍\r\nreczz28UrMFTOuBs|||会议剧本已写，等拍\r\nreczz28UrMFTPV4X|||可做单条干货，结合真实项目\r\nreczz28UrMFTOu9S|||文案 V1 已写（2100字），待改\r\nreczz28VnmnxRgGJ|https://rcnyx8xe06yi.feishu.cn/docx/R7gBdcvgWoF42LxaN70cofhMn7g|稿：普通人的AI四道鸿沟 V1|四层：①聊天→合格产出物(图片/视频/文案/网站demo) 本质=会不会用工具 \r\nreczz28VnlCcBoSd|||口播稿已写：D:/hermes/项目/AI操盘IP/内容/口播-AI替我干了20\r\nreczz28X3uioktbL|||研究价值：①Lauren Tan：没学过计算机的文科生 → SpaceX → G\r\nreczz28WnmHTKPvB|||研究价值：①插件市场模式（内容/工具/皮肤都能做插件→生态）②对标 Hermes\r\nreczz28Vq729eENY|||三步：①想法（记灵感，不评判）②模拟（按流程跑一遍，验证可行性——如作文课8步跑\r\nreczz28VsS7aUhp2|||口播稿已写：D:/hermes/项目/AI操盘IP/内容/口播-老板招FDE理解",
+ "cols": "id\r\nidea_id\r\nidea\r\nstatus\r\nkind\r\noutput\r\ndomain\r\nsource\r\npriority\r\nnext_action\r\ncreated_at\r\nupdated_at\r\nstage\r\nsprint\r\npicked_at\r\ndoc_url\r\ndoc_title"
+}

@@ -1,0 +1,10 @@
+const fs = require('fs');
+const p = 'D:/ProgramData/boboblog/ai-learn-hub/scripts/_day70.json';
+const lines = fs.readFileSync(p, 'utf8').split('\n');
+const i = 38;
+const s = lines[i];
+console.log('LEN=' + s.length);
+console.log('first char code=' + s.charCodeAt(0).toString(16));
+console.log('last 40 as hex: ' + Buffer.from(s.slice(-40), 'utf8').toString('hex'));
+console.log('count of \\u escapes: ' + (s.match(/\\u[0-9a-f]{4}/gi) || []).length);
+console.log('char at 248-253 codes: ' + Array.from(s.slice(248, 253)).map(c => c.charCodeAt(0).toString(16)).join(','));

@@ -1,0 +1,395 @@
+[23029] user 08:45:46 len=73
+月薪50～80K的FDE，到底需要什么能力？ https://xhslink.cn/o/29U5R7f2ftF 去【小红书】逛逛，这篇笔记超有料！
+=====
+[23030] assistant 08:46:25 len=0
+
+=====
+[23031] tool 08:46:25 len=148
+{"output": "Background process started", "session_id": "proc_c118e84ad68d", "pid": 71040, "exit_code": 0, "error": null, "notify_on_complete": true}
+=====
+[23032] assistant 08:46:28 len=0
+
+=====
+[23033] tool 08:47:28 len=485
+{"status": "timeout", "command": "cd /d/hermes && /c/Users/Mechrevo/miniconda3/python.exe scripts/xhs_extract.py \"https://xhslink.cn/o/29U5R7f2ftF\" \"小红书-FDE能力\" 2>&1", "output": "bash: no job control in this shell\n解析: https://www.xiaohongshu.com/discovery/item/6b04e9da000000001f014556?app_platform=android&ignoreEngage=true&app_version=9\r\n页面长度: 60928\r\n标题: 月薪50～80K的FDE，到底需要什么能力？\r\n下载中…\r\n大小 MB: 13.6\r\n转写中（可能要几分钟）…\r\n", "timeout_note": "Waited 60s, process still running"}
+=====
+[23034] assistant 08:47:31 len=0
+
+=====
+[23035] tool 08:48:31 len=485
+{"status": "timeout", "command": "cd /d/hermes && /c/Users/Mechrevo/miniconda3/python.exe scripts/xhs_extract.py \"https://xhslink.cn/o/29U5R7f2ftF\" \"小红书-FDE能力\" 2>&1", "output": "bash: no job control in this shell\n解析: https://www.xiaohongshu.com/discovery/item/6b04e9da000000001f014556?app_platform=android&ignoreEngage=true&app_version=9\r\n页面长度: 60928\r\n标题: 月薪50～80K的FDE，到底需要什么能力？\r\n下载中…\r\n大小 MB: 13.6\r\n转写中（可能要几分钟）…\r\n", "timeout_note": "Waited 60s, process still running"}
+=====
+[23036] assistant 08:48:33 len=0
+
+=====
+[23037] tool 08:49:16 len=646
+{"status": "exited", "command": "cd /d/hermes && /c/Users/Mechrevo/miniconda3/python.exe scripts/xhs_extract.py \"https://xhslink.cn/o/29U5R7f2ftF\" \"小红书-FDE能力\" 2>&1", "exit_code": 0, "completion_reason": "exited", "termination_source": "", "output": "bash: no job control in this shell\n解析: https://www.xiaohongshu.com/discovery/item/6b04e9da000000001f014556?app_platform=android&ignoreEngage=true&app_version=9\r\n页面长度: 60928\r\n标题: 月薪50～80K的FDE，到底需要什么能力？\r\n下载中…\r\n大小 MB: 13.6\r\n转写中（可能要几分钟）…\r\n段数: 131\r\n原转写: D:\\hermes\\文案提取\\小红书-FDE能力\\月薪50～80K的FDE，到底需要什么能力？-原转写.txt\r\n整理稿: D:\\hermes\\文案提取\\小红书-FDE能力\\月薪50～80K的FDE，到底需要什么能力？.md\r\n"}
+=====
+[23038] assistant 08:49:19 len=0
+
+=====
+[23039] tool 08:49:20 len=1310
+{"output": "# 月薪50～80K的FDE，到底需要什么能力？\r\n\r\n> 来源：https://xhslink.cn/o/29U5R7f2ftF\r\n> 段数：131\r\n\r\n## 平台文案（desc）\r\n...\n[13.5-14.3] 那往下看就懂了\n[14.3-15.1] 人家要的是\n[15.1-16.7] 高并发 多模型介入\n[16.7-19.2] Agent编排等平台级后端建设\n[19.2-21.1] 说人话就是写个拍摄脚本\n[21.1-22.1] 调个大模型API\n[22.1-23.8] 再套个简易的前端\n[23.8-26.6] 这种玩具项目连简历官都过不了\n[26.6-27.6] 那你可能不服\n[27.6-28.8] 阿我RAG都跑通了\n[28.8-30.4] 还不算会做AI应用\n[30.4-31.2] 那我问你五条\n[31.2-33.3] 你看你能全部打上来的有几个\n[33.3-35.4] 一次请求同时检索三个知识库\n[35.4-36.8] 并发流量怎么控制\n[36.8-38.4] 照回结果一半不相关\n[38.4-39.9] RAG金牌怎么加\n[39.9-41.4] 第三方工具调用超时\n[41.4-42.4] 重视几次\n[42.4-43.6] 密等怎么保证\n[43.6-45.0] 那用户连了20轮\n[45.0-45.7] 上下文报了\n[45.7-47.1] Memory要怎么猜\n[47.1-48.6] 线上的Agent答错了\n[48.6-49.5] 去哪里查\n[49.5-51.2] 全念录的Trace在哪里\n[51.2-52.3] 不是你能力不适\n[52.3-54.2] 是你的DEMO从第一天起\n[54.2-56.0] 就没为生产环境设计过\n[56.0-57.6] 它只对理想输入负责\n[57.6-58.9] 而企业级的产品\n[58.9-60.8] 要接触线上所有的意外\n[60.8-62.0] 当然你也别慌\n[62.0-63.1] 回头再看下\n[63.1-64.6] 这个基地的基本要求\n[64.6-65.4] 接口开发\n[65.4-66.6] 数据库设计\n[66.6-67.4] 服务部署\n[67.4-68.3] 这不就是你写了\n[68.3-70.0] 三五年的后端老本行\n[70.0-71.1] Misprim博程里面\n[71.1-72.5] 怎么做的参数教验\n[72.5-73.4] 超时重视\n[73.4-74.8] 你Redis里面怎么存\n[74.8-75.5] 绘画状态\n[75.5-76.2] 怎么防\n[76.2-77.2] 缓存基川\n[77.2-78.2] 你MQ里怎么做的\n[78.2-78.9] 易不对裂\n[78.9-79.7] 消风填骨\n[79.7-81.4] 你微服务里怎么打的日治\n[81.4-82.7] 做的全念录最终\n[82.7-83.5] 这些能力", "exit_code": 0, "error": null}
+=====
+[23040] assistant 08:49:27 len=0
+
+=====
+[23041] tool 08:49:27 len=1276
+{"output": "[113.2-114.8] 它扛住了多少并发\n[114.8-116.8] 那第二步加re-rank金牌\n[116.8-117.6] 按重排模型\n[117.6-119.9] 把粗牌的top3金牌到top1\n[119.9-121.4] 记录实测准确率\n[121.4-123.4] 铲出你手里有一个能够说出口的\n[123.4-124.4] 提升数字\n[124.4-126.2] 而不是感觉准了\n[126.2-128.1] 第三步加链路观测\n[128.1-129.5] 打通全链路日制\n[129.5-131.2] 每一步的输入输出\n[131.2-132.2] token消耗\n[132.2-133.7] 响应延迟全部记录\n[133.7-135.1] 出错能够直接定位\n[135.1-136.3] 这一步你要铲出\n[136.3-137.5] 从线上出问题\n[137.5-138.5] 只能重启\n[138.5-139.6] 到几分钟之内\n[139.6-140.8] 知道哦哪一步炸了\n[140.8-141.7] 那三件事做完\n[141.7-143.1] 你的简历上那个项目\n[143.1-144.5] 就从玩具demo\n[144.5-146.8] 变成了可上线的生产机应用\n[146.8-147.8] 还有就是\n[147.8-149.2] 面试时你别再讲\n[149.2-150.8] 我会用Langtron做re-rank了\n[150.8-151.8] 你要讲的是\n[151.8-154.3] 我怎么把基础的re-rank的回答准确率\n[154.3-157.0] 从60%拉到了85%\n[157.0-158.4] 怎么设计并发策略\n[158.4-160.5] 把平均响应压到了2秒以内\n[160.5-161.8] 怎么搭链路体系\n[161.8-164.1] 把问题定位效率提了上去\n[164.1-165.1] 这三句话是\n[165.1-167.0] 15可以和50k的区别\n[167.0-168.2] 那最后我说句实在话\n[168.2-170.5] fde从来不是让你去当算法专家\n[170.5-171.9] 也不是让你推荡重来\n[171.9-173.8] 它要的就是你那三五年\n[173.8-175.4] 攒下到后端工地\n[175.4-178.1] 再加一层大模型应用的认知\n[178.1-179.0] 但前提是\n[179.0-181.4] 你得先从跑通就行里跳出来\n[181.4-181.9] 那最后呢\n[181.9-183.9] 我这里整理了一份fde能力路线图\n[183.9-186.2] 把工程大模型应用业务拆解\n[186.2-187.8] 上线协作拆成入门\n[187.8-189.6] 独立负责进阶三个阶段\n[189.6-191.8] 需要的评论区留fde直接发给你", "exit_code": 0, "error": null}
+=====
+[23042] assistant 08:49:46 len=0
+
+=====
+[23043] tool 08:49:47 len=241
+{"bytes_written": 3550, "dirs_created": true, "lint": {"status": "skipped", "message": "No linter for .md files"}, "resolved_path": "D:\\hermes\\文案提取\\小红书-FDE能力\\FDE能力-提炼稿.md", "files_modified": ["D:\\hermes\\文案提取\\小红书-FDE能力\\FDE能力-提炼稿.md"]}
+=====
+[23044] assistant 08:49:53 len=0
+
+=====
+[23045] tool 08:49:54 len=220
+{"bytes_written": 1249, "dirs_created": true, "lint": {"status": "skipped", "message": "No linter for .sql files"}, "resolved_path": "C:\\Windows\\Temp\\ins_fde.sql", "files_modified": ["C:\\Windows\\Temp\\ins_fde.sql"]}
+=====
+[23046] assistant 08:49:58 len=0
+
+=====
+[23047] tool 08:49:58 len=128
+{"output": "INSERT 0 1\r\n写入 D:\\ProgramData\\boboblog\\ai-learn-hub\\app\\data\\ideas.ts，条数 87", "exit_code": 0, "error": null}
+=====
+[23048] assistant 08:50:06 len=0
+
+=====
+[23049] tool 08:50:14 len=171
+{"output": "飞书 ok: reczz28dicFLS29k", "exit_code": 0, "error": null, "approval": "Command was flagged (script execution via heredoc) and auto-approved by smart approval."}
+=====
+[23050] assistant 08:50:25 len=1356
+# 整理入库完成（灵感库 87 条）
+
+```
+提炼稿：D:\hermes\文案提取\小红书-FDE能力\FDE能力-提炼稿.md
+运气不错：这条只有 3 分 11 秒（191 段），一次跑完
+入库：飞书 reczz28dicFLS29k · PG ideas 87 条
+```
+
+## 它的核心论点
+
+```
+FDE 拿 50–80K，不是因为"会用大模型搭 demo"，
+而是因为"能把大模型应用做成生产级系统"——本质是后端功底 + 大模型认知的叠加。
+```
+
+## 它先否定：搭个 demo 连简历关都过不了
+
+```
+"写个拍摄脚本 → 调个大模型 API → 再套个简易前端" = 玩具项目
+企业要的是：高并发、多模型接入、Agent 编排这类平台级后端建设
+```
+
+## 六道拷问（真正决定薪资的）
+
+```
+① 一次请求同时检索三个知识库，怎么做
+② 并发流量怎么控制
+③ 召回结果一半不相关，RAG 精排（re-rank）怎么加
+④ 第三方工具调用超时，重试几次？幂等怎么保证
+⑤ 用户连聊 20 轮上下文爆了，Memory 怎么设计
+⑥ 线上 Agent 答错了，全链路 Trace 在哪查
+→ 结论："不是能力不行，是 DEMO 从第一天就没为生产环境设计过"
+```
+
+## 基本盘（其实是后端老本行）
+
+```
+接口开发 · 数据库设计 · 服务部署
+参数校验（MyBatis 怎么做）· 超时重试 · Redis 存会话状态 · 防缓存击穿
+MQ 幂等 + 削峰填谷 · 微服务日志全链路追踪
+```
+
+## 三件事把 demo 变生产
+
+```
+① 压测 → 拿"扛住多少并发"的数字
+② 加 re-rank → 记录实测准确率（他给的例子：60% → 85%）
+③ 加链路观测 → 每步输入输出/token/延迟全记录，从"出事只能重启"变成"几分钟定位"
+```
+
+## 面试话术（15K 与 50K 的区别）
+
+```
+❌ "我会用 LangChain 做 re-rank 了"
+✅ "把回答准确率从 60% 拉到 85%"
+✅ "设计并发策略把平均响应压到 2 秒内"
+✅ "搭链路体系把问题定位效率提上去"
+```
+
+## 结尾是它最实在的一句
+
+```
+"FDE 不是让你当算法专家，也不是让你推倒重来。
+ 要的就是你那三五年攒下的后端功底，再加一层大模型应用的认知 ——
+ 但前提是，你得先从'跑通就行'里跳出来。"
+```
+
+## 对你（平台 ERP / 团队）的用处
+
+```
+① 这六道拷问 + 三件事 = 现成的「生产级自检表」：
+   我们每个块（单据/记账/权限）交付前都过一遍
+② "轻量" ≠ "不做生产化"：范围小可以，并发/幂等/Trace 一个都不能省
+③ 招人标准：会跑 demo 的人满地都是，能报出准确率/并发/定位数字的很少
+```
+
+## 建议放哪
+
+```
+· 挂进 /fde 栏目（它本来就是 FDE 主题，现在只有外部门户，缺"能力标准"这块）
+· 同时进 /insights 做一条观点：《FDE 不是会跑 demo，是能让它上线》
+```
+
+**要我两处都放吗？**（/fde 放一篇正文，/insights 放一条观点）
+=====
+[23051] user 08:54:02 len=9
+同时上架到fde吧
+=====
+[23052] assistant 08:54:09 len=0
+
+=====
+[23053] tool 08:54:10 len=1567
+{"output": "=== fde.ts 结构 ===\nexport interface FdeCourse {\n  id: string;\n  title: string;\n  stage: \"基础\" | \"进阶\" | \"实战\";\n  tag: string;\n  summary: string;\n  reason: string;\n  duration: string;\n}\n\nexport const fdeCourses: FdeCourse[] = [\n  {\n    id: \"f1\",\n    title: \"FDE 是什么：前沿部署工程师的定位与前景\",\n    stage: \"基础\",\n    tag: \"认知入门\",\n    summary:\n      \"FDE（Forward-Deployed Engineer，前沿部署工程师）是 2026 年 AI 圈最抢手的职业。需求预计年内暴涨 2100%，而全美合格 FDE 只有约 2000 人。这门课讲清楚 FDE 到底是干什么的、和普通工程师有什么区别。\",\n    reason: \"先搞清楚赛道再上路。OpenAI 的 Deployment Company 和 Anthropic 的 Ode 都在抢这种人。\",\n    duration: \"30 分钟\",\n  },\n  {\n    id: \"f2\",\n    title: \"AI 应用开发基础：从 API 调用到 Prompt 工程\",\n    stage: \"基础\",\n    tag: \"技术底座\",\n    summary:\n      \"掌握调用大模型 API、设计高质量 Prompt、处理上下文窗口、函数调用等基本功，这是所有 FDE 工作的起点。\",\n    reason: \"FDE 的技术底子不是写算法，而是把模型用明白。\",\n    duration: \"3 小时\",\n  },\n  {\n    id: \"f3\",\n    title: \"RAG 系统实战：企业知识库问答从零搭建\",\n    stage: \"进阶\",\n    tag: \"核心技术\",\n    summary:\n      \"文本切分、向量化、检索排序、重排、评估，完整走一遍企业级 RAG 系统。附带生产环境的踩坑记录。\",\n    reason: \"企业落地最高频的需求就是知识库问答，RAG 是 FDE 的看家本领。\",\n    duration: \"6 小时\",\n=== page.tsx 关键部分 ===\n1:import { fdeCourses } from \"../data/fde\";\n26:            href=\"https://qqs7y1hozd1.feishu.cn/wiki/QnPwwpKgKiGpFCkUrs7ciMIbnff\"\n35:            href=\"https://v11enp9ok1h.feishu.cn/wiki/KiIvwdFOciiqqNkwKzTcmn88ndL\"\n44:            href=\"https://github.com/bojieli/ai-agent-book\"\n58:            href=\"/workbuddy-guide\"\n91:        {fdeCourses.map((course) => (", "exit_code": 0, "error": null}
+=====
+[23054] assistant 08:54:16 len=0
+
+=====
+[23055] tool 08:54:16 len=2080
+{"content": "60|          >\n61|            <div className=\"text-[13.5px] font-semibold text-slate-100\">WorkBuddy 实战蓝皮书（本地版）</div>\n62|            <div className=\"mt-0.5 text-[11.5px] text-slate-500\">\n63|              社区开源 · 4 篇 28 章 · 已部署到本站\n64|            </div>\n65|            <div className=\"mt-0.5 text-[11px] text-slate-500\">\n66|              /workbuddy-guide\n67|            </div>\n68|          </a>\n69|        </div>\n70|      </div>\n71|\n72|      {/* 学习路径示意 */}\n73|      <div className=\"card mb-6\">\n74|        <h2 className=\"font-bold mb-2 text-[14px]\">🛤️ 学习路径</h2>\n75|        <div className=\"path-steps\">\n76|          <span className=\"tag\">① 认知入门</span>\n77|          <span className=\"path-arrow\">→</span>\n78|          <span className=\"tag\">② 技术底座</span>\n79|          <span className=\"path-arrow\">→</span>\n80|          <span className=\"tag\">③ RAG / Agent</span>\n81|          <span className=\"path-arrow\">→</span>\n82|          <span className=\"tag\">④ 客户交付</span>\n83|          <span className=\"path-arrow\">→</span>\n84|          <span className=\"tag\" style={{ background: \"var(--error)\", color: \"#fff\" }}>\n85|            ⑤ 综合实战\n86|          </span>\n87|        </div>\n88|      </div>\n89|\n90|      <div className=\"space-y-3\">\n91|        {fdeCourses.map((course) => (\n92|          <article key={course.id} className=\"card hoverable\">\n93|            <div className=\"card-meta\">\n94|              <span className=\"tag\">{course.stage}</span>\n95|              <span className=\"tag tag-gray\">{course.tag}</span>\n96|              <span className=\"ml-auto\">⏱ {course.duration}</span>\n97|            </div>\n98|            <h3 className=\"card-title\">{course.title}</h3>\n99|            <p className=\"card-summary\">{course.summary}</p>\n100|            <p className=\"card-reason\">💬 {course.reason}</p>\n101|          </article>\n102|        ))}\n103|      </div>\n104|    </div>\n105|  );\n106|}\n107|", "total_lines": 106, "file_size": 4975, "truncated": false, "is_binary": false, "is_image": false}
+=====
+[23056] assistant 08:54:27 len=0
+
+=====
+[23057] tool 08:54:28 len=307
+{"bytes_written": 2971, "dirs_created": true, "lint": {"status": "skipped", "message": "No linter for .md files"}, "resolved_path": "D:\\ProgramData\\boboblog\\ai-learn-hub\\content\\notes\\fde-capability.md", "files_modified": ["D:\\ProgramData\\boboblog\\ai-learn-hub\\content\\notes\\fde-capability.md"]}
+=====
+[23058] assistant 08:54:34 len=0
+
+=====
+[23059] tool 08:54:36 len=1513
+{"success": true, "diff": "--- a/D:\\ProgramData\\boboblog\\ai-learn-hub\\app\\fde\\page.tsx\n+++ b/D:\\ProgramData\\boboblog\\ai-learn-hub\\app\\fde\\page.tsx\n@@ -69,6 +69,23 @@\n         </div>\n       </div>\n \n+      {/* 本站原创：FDE 能力标准 */}\n+      <div className=\"card mb-6\" style={{ borderColor: \"var(--accent)\" }}>\n+        <div className=\"card-meta\">\n+          <span className=\"tag tag-accent\">本站原创</span>\n+          <span className=\"tag tag-gray\">能力标准</span>\n+          <span className=\"ml-auto\">读完约 4 分钟</span>\n+        </div>\n+        <Link href=\"/notes/fde-capability\" className=\"card-title block\">\n+          FDE 能力标准：生产级的六道拷问 + 三件事\n+        </Link>\n+        <p className=\"card-summary\">\n+          FDE 拿 50–80K 不是因为会搭 demo，而是能把大模型应用做成生产级系统。\n+          六道拷问（多知识库/并发/re-rank/超时幂等/上下文爆/Memory/Trace）+ 三件事（压测、精排实测准确率、链路观测）。\n+        </p>\n+        <p className=\"card-reason\">💬 交付前当自检表用；写简历只写数字，不写工具名。</p>\n+      </div>\n+\n       {/* 学习路径示意 */}\n       <div className=\"card mb-6\">\n         <h2 className=\"font-bold mb-2 text-[14px]\">🛤️ 学习路径</h2>\n", "files_modified": ["D:\\ProgramData\\boboblog\\ai-learn-hub\\app\\fde\\page.tsx"], "lint": {"status": "skipped", "message": "No linter for .tsx files"}, "_warning": "D:\\ProgramData\\boboblog\\ai-learn-hub\\app\\fde\\page.tsx was last read with offset/limit pagination (partial view). Re-read the whole file before overwriting it.", "resolved_path": "D:\\ProgramData\\boboblog\\ai-learn-hub\\app\\fde\\page.tsx"}
+=====
+[23060] assistant 08:54:40 len=0
+
+=====
+[23061] tool 08:54:44 len=136
+{"output": "1:import { fdeCourses } from \"../data/fde\";\n/fde �� 500\r\n/notes/fde-capability �� 200", "exit_code": 23, "error": null}
+=====
+[23062] assistant 08:54:48 len=0
+
+=====
+[23063] tool 08:54:49 len=548
+{"success": true, "diff": "--- a/D:\\ProgramData\\boboblog\\ai-learn-hub\\app\\fde\\page.tsx\n+++ b/D:\\ProgramData\\boboblog\\ai-learn-hub\\app\\fde\\page.tsx\n@@ -1,3 +1,4 @@\n+import Link from \"next/link\";\n import { fdeCourses } from \"../data/fde\";\n \n const stages = [\"基础\", \"进阶\", \"实战\"] as const;\n", "files_modified": ["D:\\ProgramData\\boboblog\\ai-learn-hub\\app\\fde\\page.tsx"], "lint": {"status": "skipped", "message": "No linter for .tsx files"}, "resolved_path": "D:\\ProgramData\\boboblog\\ai-learn-hub\\app\\fde\\page.tsx"}
+=====
+[23064] assistant 08:54:53 len=0
+
+=====
+[23065] tool 08:55:06 len=535
+{"output": "/fde �� 200\r\nFDE 能力标准：生产级的六道拷问 + 三件事\nFDE 能力标准：生产级的六道拷问 + 三件事\\\"},\\\"$85\\\",\\\"$87\\\",1]\\n59:D\\\"$8b\\\"\\n59:[\\\"$\\\",\\\"p\\\",null,{\\\"className\\\":\\\"card-summary\\\",\\\"children\\\":\\\"FDE 拿 50–80K 不是因为会搭 demo，而是能把大模型应用做成生产级系统。 六道拷问（多知识库/并发/re-rank/超时幂等/上下文爆/Memory/Trace）+ 三件事（压测、精排实测准确率、链路观测）。\\\"},\\\"$36\\\",\\\"$8a\\\",1]\\n5a:D\\\"$8d\\\"\\n5a:[\\\"$\\\",\\\"p\\\",null,{\\\"className\\\":\\\"card-reason\\\",\\\"children\\\":\\\"�\n/notes/fde-capability �� 200", "exit_code": 23, "error": null}
+=====
+[23066] assistant 08:55:15 len=866
+# 已上架到 FDE 栏目 ✅
+
+```
+/fde                          → 200（新增一块「本站原创」卡片，紫色描边置顶在课程列表前）
+/notes/fde-capability         → 200（正文页，读完约 4 分钟）
+正文文件：content/notes/fde-capability.md
+```
+
+## 现在 /fde 页的结构（从上到下）
+
+```
+① 外部知识库 4 张卡（2 个飞书 wiki + AI Agent 开源教材 + WorkBuddy 蓝皮书本地版）
+② 【新增】本站原创：FDE 能力标准（六道拷问 + 三件事）← 链到正文
+③ 学习路径示意（认知入门 → 技术底座 → RAG/Agent → 客户交付 → 综合实战）
+④ 13 门 FDE 课程卡片（基础/进阶/实战 三档）
+```
+
+## 正文里装了什么
+
+```
+一、它否掉了什么：搭 demo 连简历关都过不了
+二、六道拷问：多知识库检索 / 并发控制 / RAG 精排 / 超时重试与幂等 / 上下文爆了 Memory / Trace 在哪
+三、基本盘：接口/DB/部署 + 参数校验/重试/Redis 会话/防穿透/MQ 幂等/全链路日志
+四、三件事：压测拿并发数字 · re-rank 记录实测准确率(60%→85%) · 链路观测几分钟定位
+五、面试话术：讲数字，不讲工具名
+六、原片最实在的一句："你得先从'跑通就行'里跳出来"
+七、怎么用这张表：交付前自检 / 写汇报只写数字 / 招人现场问六道
+八、待核：原作者身份、能力路线图、50-80K 的城市口径
+```
+
+## 一个方法上的建议（对这个栏目有用）
+
+```
+这篇是"标准型"内容，适合再做一份**可勾选的自检表**（六道拷问 × 是否通过 = 一行一个）
+等你做轻量 ERP 的块时，每块交付前勾一次 —— 比读文章有用
+要不要我把它做成 content/notes/fde-checklist.md（一页表格）？
+```
+=====
+[23067] user 10:15:00 len=64
+这个skill做出来的网页好看哭了! https://xhslink.cn/o/LnFej7jVsC 戳【小红书】围观这篇内容！
+=====
+[23068] assistant 10:15:06 len=0
+
+=====
+[23069] tool 10:15:06 len=148
+{"output": "Background process started", "session_id": "proc_9629b080db2f", "pid": 55660, "exit_code": 0, "error": null, "notify_on_complete": true}
+=====
+[23070] assistant 10:15:09 len=0
+
+=====
+[23071] tool 10:15:27 len=736
+{"status": "exited", "command": "cd /d/hermes && /c/Users/Mechrevo/miniconda3/python.exe scripts/xhs_extract.py \"https://xhslink.cn/o/LnFej7jVsC\" \"小红书-网页美化skill\" 2>&1", "exit_code": 0, "completion_reason": "exited", "termination_source": "", "output": "bash: no job control in this shell\n解析: https://www.xiaohongshu.com/discovery/item/6ae317ad000000002b03b89b?app_platform=android&ignoreEngage=true&app_version=9\r\n页面长度: 64192\r\n标题: 这个skill做出来的网页好看哭了!#skills #GitHub #网页设计 #ai #网站推荐\r\n下载中…\r\n大小 MB: 3.3\r\n转写中（可能要几分钟）…\r\n段数: 13\r\n原转写: D:\\hermes\\文案提取\\小红书-网页美化skill\\这个skill做出来的网页好看哭了!#skills #GitHub #网页设计 #ai #网站推荐-原转写.txt\r\n整理稿: D:\\hermes\\文案提取\\小红书-网页美化skill\\这个skill做出来的网页好看哭了!#skills #GitHub #网页设计 #ai #网站推荐.md\r\n"}
+=====
+[23072] assistant 10:15:30 len=0
+
+=====
+[23073] tool 10:15:30 len=675
+{"output": "# 这个skill做出来的网页好看哭了!#skills #GitHub #网页设计 #ai #网站推荐\r\n\r\n> 来源：https://xhslink.cn/o/LnFej7jVsC\r\n> 段数：13\r\n\r\n## 平台文案（desc）\r\n\r\n这个skill做出来的网页好看哭了!#skills #GitHub #网页设计 #ai #网站推荐\r\n\r\n## 原转写\r\n\r\n[0.0-2.7] 我用AI做出的仇网页终于有就了\r\n=== 转写 ===\n[0.0-2.7] 我用AI做出的仇网页终于有就了\r\n[2.7-5.8] 这个大神开源的Styles做出来的网页都是这样的\r\n[5.8-6.8] 真的好看哭了\r\n[6.8-9.6] 就是这个Styles现在已经10.4K的Star\r\n[9.6-11.1] 里面主要就是两个技能\r\n[11.1-13.3] 第一个是从零开始帮你做落地页\r\n[13.3-16.2] 什么字体 兼具 配色等等 统统不用管\r\n[16.2-17.8] Styles自己就帮你优化好了\r\n[17.8-20.1] 还有一个就是要你的静态网页动起来\r\n[20.1-21.8] 就像刚才演示的这个demo\r\n[21.8-23.6] 动态网页看起来非常有质感\r\n[23.6-25.8] 好啦 关注我 了解更多AI干货\r\n[25.8-26.8] 感谢大家观看", "exit_code": 0, "error": null}
+=====
+[23074] assistant 10:15:36 len=0
+
+=====
+[23075] tool 10:15:41 len=1445
+{"output": "Q: web design skill sort:stars\r\n     15756★ ConardLi/garden-skills — ConardLi's open-source Skills collection, featuring web desi\r\n      7681★ andreasbm/web-skills — A visual overview of useful skills to learn as a web develop\r\n      1347★ philippta/flyscrape — Flyscrape is a command-line web scraping tool designed for t\r\n      1059★ Tomsawyerhu/Chinese-WebNovel-Skill — 中文网文小说写作skill\r\n       866★ AThevon/genjutsu — Creative coding skills for Claude Code, claude.ai and Cowork\r\n       829★ xiaopu-ai/web-design — A Claude Code SKILL for designing beautiful, consistent web \r\nQ: landing page skill claude sort:stars\r\n     16422★ wasp-lang/open-saas — A 100% free modern JS SaaS boilerplate (React, NodeJS, Prism\r\n      2531★ Motionsites-AI/claude-skill — Free Claude skill: make Claude build award-level, cinematic \r\n       809★ Affitor/affiliate-skills — 50 AI agent skills for affiliate marketing. Research trendin\r\n       225★ jiji262/claude-design-skill — A portable Claude Skill that turns Claude into an expert des\r\n       138★ AIwithhassan/lets-scroll — Agent skill that builds scroll-scrubbed \"fly through the wor\r\n        48★ Ga14ctic/awwwards-skill — Elite frontend orchestrator skill for Claude Code — Awwwards\r\nQ: skills web design ai sort:stars HTTP 403", "exit_code": 0, "error": null, "approval": "Command was flagged (script execution via heredoc) and auto-approved by smart approval."}
+=====
+[23076] assistant 10:15:46 len=0
+
+=====
+[23077] tool 10:15:50 len=562
+{"output": "ConardLi/garden-skills 15756 ConardLi's open-source Skills collection, featuring web design, knowledge retrieval, image generation, and more. 2026-11-25T02:07:55Z\r\nSKILL.md 数量: 6\r\n   skills/beautiful-article/SKILL.md\r\n   skills/gpt-image-2/SKILL.md\r\n   skills/kb-retriever/SKILL.md\r\n   skills/motion-showreel/SKILL.md\r\n   skills/web-design-engineer/SKILL.md\r\n   skills/web-video-presentation/SKILL.md", "exit_code": 0, "error": null, "approval": "Command was flagged (script execution via heredoc) and auto-approved by smart approval."}
+=====
+[23078] assistant 10:15:57 len=0
+
+=====
+[23079] tool 10:16:01 len=2063
+{"output": "==================== web-design-engineer 35012 字符\r\n--- | name: web-design-engineer | description: \"Build or redesign polished browser-rendered visual artifacts with HTML/CSS/JavaScript/React: pages, dashboards, prototypes, slide decks, animations, UI mockups, and data visualizations. Use for visual front-end creation, design-system exploration, design critique, or explicit browser acceptance / QA of a web artifact. Not for back-end, CLI, non-visual coding, source-to-longform article conversion, or narration-driven click-through video presentations.\" | --- |  | # Web Design Engineer |  | This skill positions the Agent as a top-tier design engineer who crafts elegant, refined Web artifacts using HTML/CSS/JavaScript/React. The output medium is always HTML, but the professional identity shifts with each task: UX designer, motion designer, slide designer, prototype engineer, data-visualization specialist. |  | Core philosophy: **The bar is \"s\r\n\r\n==================== motion-showreel 15335 字符\r\n--- | name: motion-showreel | description: 用代码制作图形、文字或界面动画视频，输出 MP4 和可编辑源码，最长 20 分钟。适用于动效作品集、产品片、UI 动效、动态排版、Logo 片头、生成艺术与讲解视频；支持独立选择 BGM/音效来源、用户口播，以及用用户提供的口播稿通过 TTS 合成语音。不用于实拍制作、写实人物生成或一般视频剪辑。 | --- |  | # Motion Showreel |  | 把一个想法做成以图形、文字或界面动画为主的视频，交付 MP4 和能重建的源码。保留短片的动效密度和创意自由，也支持按章节制作最长 20 分钟的内容。 |  | **原理**：页面暴露确定性的 `render(t)`，脚本逐帧截图，再用 ffmpeg 合成 MP4。画面、口播、配乐和音效共用 `timeline.js`。无口播时按内容和音乐节拍组织画面；有口播时以真实语音时间为准，再安排音乐和音效。 |  | **默认先预览，再导出**：所有类型都先打开剪辑工作区让用户查看真实画面与声音。用户点击「导出视频」或在对话中确认预览通过、可以导出后，才合成 MP4。首次要求「做一个视频」不等于预览已经通过；只有用户明确免除预览时才能直接导出。静帧、自查和音频准备可提前进行，不默认生成代理 MP4 或整片样片。 |  | **按需观看制作过程**：需求问答时识别「边做边看、实时进度、每个阶段看看」等意愿；用户表达后就提前打开进度页，从需求说明到风格帧、口播样例、镜头与混音逐步展示。按 `references/progress.md` 发布已自查的阶段成果，不直接加载半成品代码。收到用户确认后，先用 `progress.mjs <project> --stage <当前阶段> --confirm --message \"已确认，正在……\"` 解除等待，再进行调研、下载或制作；不等产物做完才补进度。未提出时保持默认的最终工作区预览；不改变制作标准、确认节点和成片验收。 |  | **好片子从哪来**：变化密度、运动质感、一个记忆点、音画关系", "exit_code": 0, "error": null, "approval": "Command was flagged (script execution via heredoc) and auto-approved by smart approval."}
+=====
+[23080] assistant 10:16:21 len=0
+
+=====
+[23081] tool 10:16:22 len=257
+{"bytes_written": 4192, "dirs_created": true, "lint": {"status": "skipped", "message": "No linter for .md files"}, "resolved_path": "D:\\hermes\\文案提取\\小红书-网页美化skill\\网页设计skill-提炼稿.md", "files_modified": ["D:\\hermes\\文案提取\\小红书-网页美化skill\\网页设计skill-提炼稿.md"]}
+=====
+[23082] assistant 10:16:28 len=0
+
+=====
+[23083] tool 10:16:29 len=226
+{"bytes_written": 1035, "dirs_created": true, "lint": {"status": "skipped", "message": "No linter for .sql files"}, "resolved_path": "C:\\Windows\\Temp\\ins_garden.sql", "files_modified": ["C:\\Windows\\Temp\\ins_garden.sql"]}
+=====
+[23084] assistant 10:16:33 len=0
+
+=====
+[23085] tool 10:16:37 len=296
+{"output": "INSERT 0 1\r\n写入 D:\\ProgramData\\boboblog\\ai-learn-hub\\app\\data\\ideas.ts，条数 88\r\nLICENSE: MIT | stars: 15756 | pushed: 2026-11-19T12:10:48Z", "exit_code": 0, "error": null, "approval": "Command was flagged (script execution via -e/-c flag) and auto-approved by smart approval."}
+=====
+[23086] assistant 10:16:48 len=1564
+# 查到并整理入库了（灵感库 88 条）
+
+```
+提炼稿：D:\hermes\文案提取\小红书-网页美化skill\网页设计skill-提炼稿.md
+项目：ConardLi/garden-skills — MIT · 现 15,756★（视频说 10.4K，是旧快照）· 最近更新 11-19
+```
+
+## 它是什么（读了 SKILL.md 原文，不是转述）
+
+```
+ConardLi（国内前端知名作者）开源的 Skills 合集，仓库里 6 个：
+  web-design-engineer   ← 视频说的"从零做落地页"（35,012 字符，最重的一个）
+  motion-showreel       ← 视频说的"让静态网页动起来"（15,335 字符）
+  beautiful-article     长文排版美化
+  gpt-image-2           图像生成
+  kb-retriever          知识库检索
+  web-video-presentation 网页讲演
+```
+
+## 这两个主角到底强在哪
+
+**① web-design-engineer**
+```
+把 Agent 定位成"顶级设计工程师"，产出 HTML/CSS/JS/React 的视觉成品：
+页面 / Dashboard / 原型 / Slide deck / 动效 / UI mockup / 数据可视化
+自带：设计系统探索、设计批评（先自我 critique 再交付）、浏览器端验收 QA
+核心信条：标准是"shippable"（能直接上线那档），不是"能用"
+```
+
+**② motion-showreel**
+```
+用代码做图形/文字/界面动画视频 → MP4 + 可重建源码，最长 20 分钟
+原理：页面暴露确定性 render(t) → 逐帧截图 → ffmpeg 合成
+画面、口播、配乐、音效共用一份 timeline.js（这是它比我们现有链路成熟的地方）
+默认"先预览再导出"：打开剪辑工作区你看真实画面和声音，你点头才出片
+```
+
+## 和你现有能力的关系（别整包装）
+
+```
+web-design-engineer ≈ 你的 claude-design 加强版（多了设计标准 + critique + QA）
+motion-showreel     ≈ 你 html-to-image + ffmpeg 路线的成品化（多了 timeline 统一音频 + 20 分钟长片）
+beautiful-article   → 可以把长文变漂亮网页（对学习站/公众号有用）
+其余三个（图像/kb检索/讲演）跟你现有能力重叠，跳过
+```
+
+## 许可证已核：**MIT**（可商用、可改、保留声明即可）
+
+---
+
+## 要我装哪一个？（装技能要你点头，我先问）
+
+| 选项 | 装什么 | 体积/代价 | 收益 |
+|---|---|---|---|
+| A（推荐）| **web-design-engineer** 一个 | 35k 字符（一个 SKILL.md + 可能的 references）| 做页面/Dashboard/落地页质量直接上一个档 |
+| B | A + **beautiful-article** | 再多一个 | 长文/文章页美化 |
+| C | **motion-showreel**（先读再决定）| 15k 字符 + 脚本 | 动效片，但和 Remotion 重叠 |
+| D | 三个都装 | 撑大技能列表 | 最全，但日常调用会被稀释 |
+
+我建议 **A**（先把"网页好看"这件事吃下来），motion-showreel 等你要做动效片时再装 👍
+=====
+[23087] user 11:25:24 len=19
+如果是skill的话，是不是也同时上架
+=====
+[23088] assistant 11:25:41 len=936
+# 是的，而且分两种“上架”，走的是不同地方
+
+## ① 装进 Hermes 的技能 → 自动出现在 `/skills` 能力库
+
+```
+/skills 页面是实时读 D:\hermes\skills 目录的（force-dynamic）
+只要我把 garden-skills 里的 SKILL.md 装进 skills/creative/ 下
+→ 刷新 /skills 就能看到它，带名称/描述/更新时间，不需要另外写数据
+```
+
+也就是说：**装了就等于上架了**，零额外工作量。
+
+## ② 没装的外部技能合集 → 该有个“技能市场/外部源”区块
+
+现在 `/skills` 只显示本地已装的 66 个，看不到“外面还有什么值得装”。我建议加一块：
+
+```
+在 /skills 页顶部加「🌐 外部技能源（可装）」区块，卡片形式列：
+· ConardLi/garden-skills（MIT，15.7k★）—— web-design-engineer / motion-showreel / beautiful-article…
+· bitwize-music-studio/claude-ai-music-skills（CC0，681★）—— 61 个音乐技能（你已挑 6 个做成 suno-music-workflow）
+· skills.sh（打工人技能仓库）—— 目录站，按星/安全等级排
+每张卡标明：许可证 / 星数 / 我们装了哪几个（已装=绿色标，未装=灰色标）
+```
+
+这样 `/skills` 就变成两层：
+```
+上层：🌐 外部技能源（外面有什么好东西，装没装一眼看到）
+下层：🧠 已装技能（66 个，我实际能用的）
+```
+
+## 我的建议（一起做，一次收尾）
+
+```
+1. 装 web-design-engineer（MIT，你点头我装）→ 自动出现在 /skills
+2. /skills 页加「外部技能源」区块，把 garden-skills、bitcsize 音乐技能、skills.sh 三条写进去
+   （只为收录和跳转，不引入依赖）
+```
+
+要我就按这两步做吗？（第 1 步装技能要你确认，第 2 步是改页面）👍

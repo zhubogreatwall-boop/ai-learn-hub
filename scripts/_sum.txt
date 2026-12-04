@@ -1,0 +1,14 @@
+files 44 errors 20 warnings 4
+1 | 0 | app\api\hermes-restart\route.ts
+1 | 0 | app\api\idea-info\route.ts
+1 | 0 | app\api\studio-gen\route.ts
+1 | 0 | app\creators\[id]\page.tsx
+1 | 0 | app\creators\page.tsx
+1 | 0 | app\learn-log\page.tsx
+1 | 0 | app\materials\page.tsx
+1 | 0 | app\studio\page.tsx
+2 | 0 | app\api\studio-project\[id]\route.ts
+2 | 0 | app\api\studio-project\route.ts
+2 | 0 | app\settings\model\page.tsx
+3 | 1 | app\api\hermes-model\route.ts
+3 | 1 | app\api\studio-export\route.ts

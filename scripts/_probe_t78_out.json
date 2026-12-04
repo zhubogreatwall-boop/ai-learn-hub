@@ -1,0 +1,997 @@
+{
+ "window": {
+  "start": 1794510000,
+  "end": 1794596400
+ },
+ "msgs": [
+  {
+   "id": 17624,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "user",
+   "tool_name": null,
+   "timestamp": 1794528544.63851,
+   "len": 200,
+   "content": "帮我寄一个新的灵感啊，就是吴恩达应该是公开过一个ai的课程嘛，大概八小时对后面我可以去学习一下这个课程，然后把这个课程的内容总结出来，作为我的视频内容，同时这个灵感不止局限于他的课程，就是嗯，我想要收集，这就是定时的吧，就会把一些国外的一些大佬讲的一些这种课程搬运出来啊，就首先自己学习转化，那我怎么才能够知道及时的知道这些呢？你有什么办法，除了帮我记忆一个这个灵感以外，同时也要帮我想一下有什么方法"
+  },
+  {
+   "id": 17625,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "assistant",
+   "tool_name": null,
+   "timestamp": 1794528613.522758,
+   "len": 0,
+   "content": ""
+  },
+  {
+   "id": 17626,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "tool",
+   "tool_name": "write_file",
+   "timestamp": 1794528616.0399635,
+   "len": 208,
+   "content": "{\"bytes_written\": 3224, \"dirs_created\": true, \"lint\": {\"status\": \"ok\", \"output\": \"\"}, \"resolved_path\": \"D:\\\\hermes\\\\scripts\\\\add_course_idea.py\", \"files_modified\": [\"D:\\\\hermes\\\\scripts\\\\add_course_idea.py\"]}"
+  },
+  {
+   "id": 17627,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "assistant",
+   "tool_name": null,
+   "timestamp": 1794528620.720253,
+   "len": 0,
+   "content": ""
+  },
+  {
+   "id": 17628,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "tool",
+   "tool_name": "terminal",
+   "timestamp": 1794528626.218784,
+   "len": 185,
+   "content": "{\"output\": \"飞书: 0 success\\r\\nPG: 0 \\r\\nrecord_id: reczz28YxWk9XKO6\\r\\n=== 同步 ===\\n写入 D:\\\\ProgramData\\\\boboblog\\\\ai-learn-hub\\\\app\\\\data\\\\ideas.ts，条数 115\", \"exit_code\": 0, \"error\": null}"
+  },
+  {
+   "id": 17629,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "assistant",
+   "tool_name": null,
+   "timestamp": 1794528645.3953764,
+   "len": 1140,
+   "content": "# ✅ 已入库 + 方法给你\n\n```\n记录：reczz28YxWk9XKO6\n灵感：搬运国外大佬 AI 课程（学习→转化→做视频）\n起点：吴恩达 8 小时课\n灵感库：115 条\n```\n\n# 📡 怎么\"及时知道\"这些（3 层，由轻到重）\n\n## 第一层：订阅（最省力，每天自动推）\n\n```\n① Newsletter（邮件，最靠谱）\n   · The Rundown AI（每天 AI 新闻，5 分钟）\n   · Ben's Bites（AI 产品）\n   · Import AI（Jack Clark，技术深度）\n   → 建议：注册 1-2 个，每天早上刷\n\n② YouTube 订阅\n   · 吴恩达（DeepLearning.AI）\n   · Andrej Karpathy\n   · Lex Fridman（长访谈）\n   → 开\"订阅通知\"（新视频推送）\n\n③ X 关注（已给你的清单）\n   · @AndrewYNg（吴恩达）\n   · @dotey（宝玉，中文翻译）\n   → 设\"通知\"（不用刷也能看到）\n```\n\n## 第二层：RSS 聚合（我用 blogwatcher 帮你盯）\n\n```\n· 我可以配 blogwatcher（你有这个 skill）\n· 盯几个源（吴恩达博客/THE DECODER/Simon Willison）\n· 有更新 → 推给你\n→ 要的话我配\n```\n\n## 第三层：定时任务（全自动，每周给你一份）\n\n```\n· cron 任务（每周一早上）\n· 抓：X 热搜 / YouTube 新视频 / Newsletter 标题\n· 生成\"本周值得学的 5 个东西\"→ 发你\n→ 要的话我做\n```\n\n# 🎯 我的建议（针对\"课程搬运\"）\n\n```\n① 先把吴恩达那门课学了（8 小时，一周内）\n   学完笔记 → 提炼 → 一条视频（这是\"转化\"的样板）\n\n② 建\"课程清单\"（PG 或飞书表）\n   字段：课程名/作者/时长/语言/难度/学完没/转化没\n\n③ 之后每周固定 1 次\"收集\"\n   周一早上：看 Newsletter + YouTube → 挑 3 个 → 入库\n   （30 分钟/周，不用天天盯）\n```\n\n## 关键原则（别贪多）\n\n```\n· 一周只学 1 个（学透 + 转化），不是收藏 100 个\n· \"学完能讲出来\" = 真学会（不是看完）\n→ 你已经踩过\"收集上瘾不消化\"的坑（灵感库 115 条）\n```\n\n---\n\n**要我做哪个？**\n1. 配 blogwatcher 盯几个源（30 分钟）\n2. 做\"每周课程推荐\"cron（每周一推）\n3. 先帮你把吴恩达那门课找出来（链接/大纲）\n\n👍"
+  },
+  {
+   "id": 17630,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "user",
+   "tool_name": null,
+   "timestamp": 1794529258.985022,
+   "len": 60,
+   "content": "你说的订阅，但是你向谁讲了，他不一定啊，你比如说你订阅了文达，文达也不并不是一直开课呀，就是你不知道忽然谁是就会讲了啥？"
+  },
+  {
+   "id": 17631,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "assistant",
+   "tool_name": null,
+   "timestamp": 1794529278.0588267,
+   "len": 872,
+   "content": "# 你说得对（订阅作者 ≠ 有新课）\n\n## 问题在哪\n\n```\n订阅作者（吴恩达）→ 他不常发，发了也可能是旧内容\n→ 你等的是\"人\"，但\"人\"不稳定\n```\n\n# 🎯 正确做法：订阅\"平台/榜单\"，不是订阅\"人\"\n\n## 方法 1：课程聚合站（总有新课）\n\n```\n· Class Central（class-central.com）—— 全球 MOOC 聚合\n  搜 \"AI\" + 按时间排序 → 新课一目了然\n\n· DeepLearning.AI（吴恩达的站）—— 课程列表页（不是等推送）\n  每周看一眼\"New courses\"\n\n· Coursera / edX —— 按\"最新\"排序\n\n→ 这些站\"只要有新课就列出来\"（不依赖作者发不发）\n```\n\n## 方法 2：社区热度（谁火看谁）\n\n```\n· Hacker News（news.ycombinator.com）—— AI 项目/课程会被顶上来\n· Reddit r/MachineLearning / r/LocalLLaMA\n· 即刻/少数派的 AI 圈\n→ 好课程会被反复提及（不用你找）\n```\n\n## 方法 3：定期搜索（关键词 + 时间）\n\n```\n搜：\"AI course 2026\" / \"LLM tutorial\" / \"免费 AI 课程\"\n+ 过滤\"最近一个月\"\n→ 比订阅更主动\n```\n\n## 方法 4（我帮你做）：每周自动汇总\n\n```\ncron 任务（每周一）：\n· 抓 Class Central 新 AI 课\n· 抓 HN 上 AI 相关的热帖\n· 抓 YouTube \"AI tutorial\" 本周新视频\n→ 生成\"本周 5 个值得学的\"发你\n（这才是\"不依赖某个作者\"的方案）\n```\n\n# 💡 一句话\n\n```\n订阅\"人\" → 靠运气（他发才有）\n订阅\"平台/榜单/搜索\" → 靠机制（有就出现）\n→ 后者才是\"及时知道\"的正解\n```\n\n---\n\n**要我做那个\"每周自动汇总\"吗**？（cron 任务，每周一早上给你一份清单）👍"
+  },
+  {
+   "id": 17632,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "user",
+   "tool_name": null,
+   "timestamp": 1794529379.790126,
+   "len": 73,
+   "content": "你先把我这个需求和这个和你初步想的一些方案嗯，就是这几种方案等等可行不可行的，反正你都整理一下，也入一个库，因为它本身也是一种可以作为一个灵感，作"
+  },
+  {
+   "id": 17633,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "assistant",
+   "tool_name": null,
+   "timestamp": 1794529405.610223,
+   "len": 0,
+   "content": ""
+  },
+  {
+   "id": 17634,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "tool",
+   "tool_name": "write_file",
+   "timestamp": 1794529406.8845108,
+   "len": 243,
+   "content": "{\"bytes_written\": 4117, \"dirs_created\": true, \"lint\": {\"status\": \"skipped\", \"message\": \"No linter for .md files\"}, \"resolved_path\": \"D:\\\\hermes\\\\项目\\\\AI操盘IP\\\\方法-怎么及时知道国外AI课程.md\", \"files_modified\": [\"D:\\\\hermes\\\\项目\\\\AI操盘IP\\\\方法-怎么及时知道国外AI课程.md\"]}"
+  },
+  {
+   "id": 17635,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "assistant",
+   "tool_name": null,
+   "timestamp": 1794529414.7997715,
+   "len": 0,
+   "content": ""
+  },
+  {
+   "id": 17636,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "tool",
+   "tool_name": "terminal",
+   "timestamp": 1794529422.06174,
+   "len": 179,
+   "content": "{\"output\": \"doc_id: Wzw5duIKXoe6Qaxfrs8c7DOYnXX\\r\\n块 70/70\\r\\n记录: 0 success\\r\\n文档: https://rcnyx8xe06yi.feishu.cn/docx/Wzw5duIKXoe6Qaxfrs8c7DOYnXX\", \"exit_code\": 0, \"error\": null}"
+  },
+  {
+   "id": 17637,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "assistant",
+   "tool_name": null,
+   "timestamp": 1794529439.245268,
+   "len": 0,
+   "content": ""
+  },
+  {
+   "id": 17638,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "tool",
+   "tool_name": "write_file",
+   "timestamp": 1794529440.1978045,
+   "len": 202,
+   "content": "{\"bytes_written\": 4344, \"dirs_created\": true, \"lint\": {\"status\": \"ok\", \"output\": \"\"}, \"resolved_path\": \"D:\\\\hermes\\\\scripts\\\\add_src_idea.py\", \"files_modified\": [\"D:\\\\hermes\\\\scripts\\\\add_src_idea.py\"]}"
+  },
+  {
+   "id": 17639,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "assistant",
+   "tool_name": null,
+   "timestamp": 1794529444.7909899,
+   "len": 0,
+   "content": ""
+  },
+  {
+   "id": 17640,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "tool",
+   "tool_name": "terminal",
+   "timestamp": 1794529450.8655446,
+   "len": 274,
+   "content": "{\"output\": \"移动: 0 success\\r\\n飞书: 0 success\\r\\nPG: 0 \\r\\nrecord_id: reczz28YxlFjl3k6\\r\\ndoc: https://rcnyx8xe06yi.feishu.cn/docx/Wzw5duIKXoe6Qaxfrs8c7DOYnXX\\r\\n=== 同步 ===\\n写入 D:\\\\ProgramData\\\\boboblog\\\\ai-learn-hub\\\\app\\\\data\\\\ideas.ts，条数 116\", \"exit_code\": 0, \"error\": null}"
+  },
+  {
+   "id": 17641,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "assistant",
+   "tool_name": null,
+   "timestamp": 1794529460.4390666,
+   "len": 724,
+   "content": "# ✅ 入库了（含方案可行性对比）\n\n```\n记录：reczz28YxlFjl3k6\n灵感：怎么及时知道国外大佬的 AI 课程（信息源方案对比）\n文档：https://rcnyx8xe06yi.feishu.cn/docx/Wzw5duIKXoe6Qaxfrs8c7DOYnXX\n（已进「AI操盘IP-文案成稿」文件夹）\n灵感库：116 条\n```\n\n## 方案对比结论（文档里的核心）\n\n| 方案 | 可行性 | 可靠性 | 我的判断 |\n|---|---|---|---|\n| ① 订阅作者 | ✅ 易 | ❌ 差 | **你自己否掉的**（人不常开课）|\n| ② 订阅课程聚合站（Class Central / Coursera / DeepLearning.AI）| ✅ | ✅ 好 | **最靠谱**（有新课就列出）|\n| ③ 社区热度（HN / Reddit）| ✅ | ⚠️ 中 | 辅助（好课会被反复提及）|\n| ④ 定期搜索（关键词+时间）| ✅ | ⚠️ 中 | 辅助 |\n| ⑤ 定时自动汇总（cron 每周）| ⚠️ 要实现爬虫 | ✅ 最好 | **最省力**（我帮你做）|\n\n## 最终组合（写进文档了）\n\n```\n主线：⑤ 我每周一自动汇总（5 个值得学的）\n辅助：② 你自己偶尔看聚合站\n兜底：③④ 社区/搜索\n```\n\n## 一条铁律（也写进去了）\n\n```\n一周只学 1 个（学透 + 转化）\n→ 现在灵感库 116 条，已经在犯\"收集不消化\"的病\n```\n\n---\n\n**下一步要我做哪个？**\n1. 找出吴恩达那门 8 小时课（确认是哪门）\n2. 配 cron 每周汇总\n3. 先不做（你自己按文档走）\n\n👍"
+  },
+  {
+   "id": 17642,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "user",
+   "tool_name": null,
+   "timestamp": 1794529544.853305,
+   "len": 158,
+   "content": "然后我又有一个新的灵感啊，就是什么呢？我们啊，就是这个，我们使用AI的时候有一种方法就是用AI可以用a，调用具有接口的这种软件，可以通过mcp去调用的，比如说blender嗯，或者是其他的一些达芬奇等等啊，不管视频的视频剪辑的还是音乐制作的，我我印象中都是都有的，我们可以搜集一些部分这部分的内容，然后作为出一期课题"
+  },
+  {
+   "id": 17643,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "assistant",
+   "tool_name": null,
+   "timestamp": 1794529563.394634,
+   "len": 0,
+   "content": ""
+  },
+  {
+   "id": 17644,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "tool",
+   "tool_name": "write_file",
+   "timestamp": 1794529564.3856184,
+   "len": 281,
+   "content": "{\"bytes_written\": 3382, \"dirs_created\": true, \"lint\": {\"status\": \"error\", \"output\": \"SyntaxError: invalid syntax. Perhaps you forgot a comma? (line 26, column 5)\"}, \"resolved_path\": \"D:\\\\hermes\\\\scripts\\\\add_mcp_idea.py\", \"files_modified\": [\"D:\\\\hermes\\\\scripts\\\\add_mcp_idea.py\"]}"
+  },
+  {
+   "id": 17645,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "assistant",
+   "tool_name": null,
+   "timestamp": 1794529579.1398404,
+   "len": 0,
+   "content": ""
+  },
+  {
+   "id": 17646,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "tool",
+   "tool_name": "write_file",
+   "timestamp": 1794529580.0424569,
+   "len": 202,
+   "content": "{\"bytes_written\": 3377, \"dirs_created\": true, \"lint\": {\"status\": \"ok\", \"output\": \"\"}, \"resolved_path\": \"D:\\\\hermes\\\\scripts\\\\add_mcp_idea.py\", \"files_modified\": [\"D:\\\\hermes\\\\scripts\\\\add_mcp_idea.py\"]}"
+  },
+  {
+   "id": 17647,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "assistant",
+   "tool_name": null,
+   "timestamp": 1794529583.90601,
+   "len": 0,
+   "content": ""
+  },
+  {
+   "id": 17648,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "tool",
+   "tool_name": "terminal",
+   "timestamp": 1794529587.7904434,
+   "len": 185,
+   "content": "{\"output\": \"飞书: 0 success\\r\\nPG: 0 \\r\\nrecord_id: reczz28Yxngj9ktv\\r\\n=== 同步 ===\\n写入 D:\\\\ProgramData\\\\boboblog\\\\ai-learn-hub\\\\app\\\\data\\\\ideas.ts，条数 117\", \"exit_code\": 0, \"error\": null}"
+  },
+  {
+   "id": 17649,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "assistant",
+   "tool_name": null,
+   "timestamp": 1794529598.3653643,
+   "len": 838,
+   "content": "# ✅ 入库了\n\n```\n记录：reczz28Yxngj9ktv\n灵感：用 MCP 让 AI 直接操作专业软件（Blender/达芬奇/剪辑/音乐）\n优先级：高\n灵感库：117 条\n```\n\n## 我知道的 MCP 软件（可以参考）\n\n| 软件 | MCP 项目 | 能干什么 |\n|---|---|---|\n| **Blender** | `ahujasid/blender-mcp`（最火）| AI 建模/材质/渲染/场景 |\n| **DaVinci Resolve** | `davinci-resolve-mcp` | AI 剪辑/调色/时间线 |\n| **Ableton Live** | `ableton-mcp` | AI 编曲/轨道/效果器 |\n| **Figma** | 官方 MCP | AI 改设计稿/生成组件 |\n| **Unity** | `unity-mcp` | AI 建场景/改脚本 |\n| **Unreal** | 社区版本 | AI 搭关卡 |\n| **Photoshop** | 官方 MCP（新版）| AI 修图/图层 |\n| **OBS** | 社区 | AI 控直播 |\n\n## 这个选题的价值（我的判断）\n\n```\n① 真实差异化（大部分人只会\"AI 写文案/画图\"，不知道 AI 能操作专业软件）\n② 你有硬件（RTX 4060 + ComfyUI + Remotion）\n③ 能亲手验证（Blender MCP 装起来就能跑）\n④ 跟你现有素材串（视频剪辑/AI 操盘 IP）\n```\n\n## 警告（别踩坑）\n\n```\n· MCP 操作专业软件，稳定性一般（AI 会乱来）\n· Blender MCP 对配置要求高（要开 Blender 的 socket）\n→ 录内容时，\"翻车\"也是好素材（真实）\n```\n\n---\n\n**要不要我先帮你试一个**（比如 Blender MCP，装+跑通）？\n或者先把这期内容的提纲写出来？👍"
+  },
+  {
+   "id": 17650,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "user",
+   "tool_name": null,
+   "timestamp": 1794529639.153846,
+   "len": 140,
+   "content": "灵感库里面应该没有这么多，你是不是把木子的50几条全部分别当成50几条了？木子的你应该是当成一条，你帮我改一下，然后木子的内容，因为我没有存储的嘛，也就是说木子只是一个呃呃，一条灵感就是学习木子，考木子的话题和风格，自己去学习，他模仿去创造，而并不是说把木子的所有的都搬出来拿出来"
+  },
+  {
+   "id": 17651,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "assistant",
+   "tool_name": null,
+   "timestamp": 1794529649.0199542,
+   "len": 0,
+   "content": ""
+  },
+  {
+   "id": 17652,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "tool",
+   "tool_name": "terminal",
+   "timestamp": 1794529649.358763,
+   "len": 133,
+   "content": "{\"output\": \"错误:  无效的 \\\"UTF8\\\" 编码字节顺序: 0xd7 0xd3\\r\\n=== 前10条 ===\\n错误:  无效的 \\\"UTF8\\\" 编码字节顺序: 0xd7 0xd3\", \"exit_code\": 0, \"error\": null}"
+  },
+  {
+   "id": 17653,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "assistant",
+   "tool_name": null,
+   "timestamp": 1794529656.7852252,
+   "len": 0,
+   "content": ""
+  },
+  {
+   "id": 17654,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "tool",
+   "tool_name": "write_file",
+   "timestamp": 1794529657.5705955,
+   "len": 225,
+   "content": "{\"bytes_written\": 241, \"dirs_created\": true, \"lint\": {\"status\": \"skipped\", \"message\": \"No linter for .sql files\"}, \"resolved_path\": \"C:\\\\Windows\\\\Temp\\\\check_muzi.sql\", \"files_modified\": [\"C:\\\\Windows\\\\Temp\\\\check_muzi.sql\"]}"
+  },
+  {
+   "id": 17655,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "assistant",
+   "tool_name": null,
+   "timestamp": 1794529661.4220457,
+   "len": 0,
+   "content": ""
+  },
+  {
+   "id": 17656,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "tool",
+   "tool_name": "terminal",
+   "timestamp": 1794529666.764278,
+   "len": 219,
+   "content": "{\"output\": \"�����ʽ�� unaligned.\\r\\n��λ�ָ������� \\\"\\t\\\".\\r\\n=== 结果 ===\\n木子相关条数: 0\", \"exit_code\": 0, \"error\": null, \"approval\": \"Command was flagged (script execution via -e/-c flag) and auto-approved by smart approval.\"}"
+  },
+  {
+   "id": 17657,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "assistant",
+   "tool_name": null,
+   "timestamp": 1794529674.7693937,
+   "len": 0,
+   "content": ""
+  },
+  {
+   "id": 17658,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "tool",
+   "tool_name": "write_file",
+   "timestamp": 1794529675.5672874,
+   "len": 225,
+   "content": "{\"bytes_written\": 205, \"dirs_created\": true, \"lint\": {\"status\": \"skipped\", \"message\": \"No linter for .sql files\"}, \"resolved_path\": \"C:\\\\Windows\\\\Temp\\\\ideas_stat.sql\", \"files_modified\": [\"C:\\\\Windows\\\\Temp\\\\ideas_stat.sql\"]}"
+  },
+  {
+   "id": 17659,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "assistant",
+   "tool_name": null,
+   "timestamp": 1794529679.4185207,
+   "len": 0,
+   "content": ""
+  },
+  {
+   "id": 17660,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "tool",
+   "tool_name": "terminal",
+   "timestamp": 1794529681.4323816,
+   "len": 338,
+   "content": "{\"output\": \"状态/类型 分布:\\r\\n  灵感\\t\\t63\\r\\n  灵感\\t具体素材\\t14\\r\\n  已产出\\t\\t8\\r\\n  灵感\\t链接素材\\t8\\r\\n  灵感\\t能力方向\\t6\\r\\n  灵感\\t模糊灵感\\t4\\r\\n  已整理\\t\\t4\\r\\n  灵感\\t产品雏形\\t4\\r\\n  收集中\\t\\t3\\r\\n  已整理\\t具体素材\\t2\\r\\n  已整理\\t产品雏形\\t1\", \"exit_code\": 0, \"error\": null, \"approval\": \"Command was flagged (script execution via -e/-c flag) and auto-approved by smart approval.\"}"
+  },
+  {
+   "id": 17661,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "assistant",
+   "tool_name": null,
+   "timestamp": 1794529691.1260517,
+   "len": 0,
+   "content": ""
+  },
+  {
+   "id": 17662,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "tool",
+   "tool_name": "write_file",
+   "timestamp": 1794529691.8443358,
+   "len": 229,
+   "content": "{\"bytes_written\": 292, \"dirs_created\": true, \"lint\": {\"status\": \"skipped\", \"message\": \"No linter for .sql files\"}, \"resolved_path\": \"C:\\\\Windows\\\\Temp\\\\ideas_sample.sql\", \"files_modified\": [\"C:\\\\Windows\\\\Temp\\\\ideas_sample.sql\"]}"
+  },
+  {
+   "id": 17663,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "assistant",
+   "tool_name": null,
+   "timestamp": 1794529695.7288818,
+   "len": 0,
+   "content": ""
+  },
+  {
+   "id": 17664,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "tool",
+   "tool_name": "terminal",
+   "timestamp": 1794529703.12896,
+   "len": 1574,
+   "content": "{\"output\": \"1 |  | 一人公司选题（参考：姜胡说「一个人就能开公司」）\\r\\n17 |  | Skill 管理/展示站（GitHub Pages 自动索引）\\r\\n18 |  | 海外 AI 大佬观点整理（系列）\\r\\n19 |  | 「中国AI即将进入大出海时代」（小红书笔记）\\r\\n20 |  | [素材]001 OpenAI新产品要干掉所有AI自动化软件\\r\\n21 |  | [素材]002 零基础搞懂AI的三种记忆\\r\\n22 |  | [素材]003 让大模型的输出效果好5倍\\r\\n23 |  | [素材]004 中文AI音乐进入新阶段\\r\\n24 |  | [素材]005 所有内容创作者不能错过的一期采访\\r\\n25 |  | [素材]006 6分钟了解GPT5的真实性能\\r\\n26 |  | [素材]007 别再翻Excel了\\r\\n27 |  | [素材]008 Anthropic官宣新模型Mythos\\r\\n28 |  | [素材]009 豆包工作实测_一条指令搭建学习系统_4K_mp4\\r\\n29 |  | [素材]010 7分钟学会搭建AI应用\\r\\n30 |  | [素材]011 AI生图新王NanoBananaPro\\r\\n31 |  | [素材]012 用AI完成视频创作全流程\\r\\n32 |  | [素材]013 AI复刻爆款短视频全流程\\r\\n33 |  | [素材]014 百度搭子实测\\r\\n34 |  | [素材]015 零基础10分钟做出1000美元高端动效网站\\r\\n35 |  | [素材]016 Codex全自动做商业大片\\r\\n36 |  | [素材]017 10种高级数据动画全开源\\r\\n37 |  | [素材]018 把OpenClaw聊天养成Skills\\r\\n38 |  | [素材]019 用手机控制电脑里的AI员工\\r\\n39 |  | [素材]020 3个OpenClaw小功能让你少走80%弯路\\r\\n40 |  | [素材]021 AI剪辑保姆教程一句话搞定视频后期\\r\\n41 |  | [素材]022 GPT5.5vsOpus4.7谁是最强AI模型\\r\\n42 |  | [素材]023 史上最强AI设计师ClaudeDesign\\r\\n43 |  | [素材]024 免费无限用的AI实测\\r\\n44 |  | [素材]025 OpenClaw多龙虾群聊与任务交接\\r\\n45 |  | [素材]026 谷歌开源Gemma4实测\\r\\n46 |  | [素材]027 4招把OpenClaw成本降10倍\\r\\n47 |  | [素材]028 完全免费AI视频模型实测\\r\\n48 |  | [素材]029 ClaudeCode源码泄露最全拆解\\r\\n49 |  | [素材]030 实测豆包工作真实能力\\r\\n50 |  | [素材]031 2025年度AI产品和工具大盘点\\r\\n51 |  | [素材]032 零基础搭建自动找工作AI智能体\\r\\n52 |  | [素材]033 永别了n8n！Claude新产品ManagedAgent\\r\\n53 |  | [素材]034 6个案例搞懂AI Agent和工作流\\r\\n54 |  | [素材]035 用50系笔记本部署MiniMaxH3\\r\\n55 |  | [素材]036 如何让大模型推荐我的网站和产品\", \"exit_code\": 0, \"error\": null, \"approval\": \"Command was flagge"
+  },
+  {
+   "id": 17665,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "assistant",
+   "tool_name": null,
+   "timestamp": 1794529713.5312724,
+   "len": 16,
+   "content": "**你说得对**，我看到问题了："
+  },
+  {
+   "id": 17666,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "tool",
+   "tool_name": "write_file",
+   "timestamp": 1794529714.2221417,
+   "len": 225,
+   "content": "{\"bytes_written\": 257, \"dirs_created\": true, \"lint\": {\"status\": \"skipped\", \"message\": \"No linter for .sql files\"}, \"resolved_path\": \"C:\\\\Windows\\\\Temp\\\\count_muzi.sql\", \"files_modified\": [\"C:\\\\Windows\\\\Temp\\\\count_muzi.sql\"]}"
+  },
+  {
+   "id": 17667,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "assistant",
+   "tool_name": null,
+   "timestamp": 1794529718.0310884,
+   "len": 0,
+   "content": ""
+  },
+  {
+   "id": 17668,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "tool",
+   "tool_name": "terminal",
+   "timestamp": 1794529721.409774,
+   "len": 209,
+   "content": "{\"output\": \"�����ʽ�� unaligned.\\r\\n��λ�ָ������� \\\"|\\\".\\r\\n0\\r\\n---\\n55\", \"exit_code\": 0, \"error\": null, \"approval\": \"Command was flagged (script execution via -e/-c flag) and auto-approved by smart approval.\"}"
+  },
+  {
+   "id": 17669,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "assistant",
+   "tool_name": null,
+   "timestamp": 1794529734.7044258,
+   "len": 38,
+   "content": "**确认了**：55 条木子素材（我错把它们当成 55 个灵感）。现在合并："
+  },
+  {
+   "id": 17670,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "tool",
+   "tool_name": "write_file",
+   "timestamp": 1794529735.498689,
+   "len": 221,
+   "content": "{\"bytes_written\": 249, \"dirs_created\": true, \"lint\": {\"status\": \"skipped\", \"message\": \"No linter for .sql files\"}, \"resolved_path\": \"C:\\\\Windows\\\\Temp\\\\muzi_ids.sql\", \"files_modified\": [\"C:\\\\Windows\\\\Temp\\\\muzi_ids.sql\"]}"
+  },
+  {
+   "id": 17671,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "assistant",
+   "tool_name": null,
+   "timestamp": 1794529739.2768228,
+   "len": 0,
+   "content": ""
+  },
+  {
+   "id": 17672,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "tool",
+   "tool_name": "terminal",
+   "timestamp": 1794529744.4389453,
+   "len": 156,
+   "content": "{\"output\": \"条数: 0\", \"exit_code\": 0, \"error\": null, \"approval\": \"Command was flagged (script execution via -e/-c flag) and auto-approved by smart approval.\"}"
+  },
+  {
+   "id": 17673,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "assistant",
+   "tool_name": null,
+   "timestamp": 1794529755.3954384,
+   "len": 0,
+   "content": ""
+  },
+  {
+   "id": 17674,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "tool",
+   "tool_name": "terminal",
+   "timestamp": 1794529757.5115142,
+   "len": 436,
+   "content": "{\"output\": \"-rw-r--r-- 1 Mechrevo 197121 0 11月 13 08:29 /c/Windows/Temp/muzi_ids.tsv\\n---\\n=== 用 python 查（避开 psql 编码）===\\n<string>:4: SyntaxWarning: invalid escape sequence '\\\\W'\\r\\n<string>:4: SyntaxWarning: invalid escape sequence '\\\\W'\\r\\nstdout: \\r\\nstderr: 错误:  无效的 \\\"UTF8\\\" 编码字节顺序: 0xd7 0xd3\", \"exit_code\": 0, \"error\": null, \"approval\": \"Command was flagged (script execution via -e/-c flag) and auto-approved by smart approval.\"}"
+  },
+  {
+   "id": 17675,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "assistant",
+   "tool_name": null,
+   "timestamp": 1794529765.8510342,
+   "len": 0,
+   "content": ""
+  },
+  {
+   "id": 17676,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "tool",
+   "tool_name": "terminal",
+   "timestamp": 1794529766.1778073,
+   "len": 418,
+   "content": "{\"output\": \"\\\\encoding UTF8\\n\\\\pset format unaligned\\n\\\\pset fieldsep '|'\\n\\\\pset tuples_only on\\n\\\\o 'C:/Windows/Temp/muzi_ids.tsv'\\nSELECT idea_id || '|' || replace(replace(left(idea, 90), chr(10),' '), chr(9),' ')\\nFROM ideas\\nWHERE idea LIKE '%木子%'\\nORDER BY id;\\n\\\\o\\n=== 全量导出（不用 LIKE 中文，用 python 检）===\\n写入 D:\\\\ProgramData\\\\boboblog\\\\ai-learn-hub\\\\app\\\\data\\\\ideas.ts，条数 117\\r\\n55\", \"exit_code\": 0, \"error\": null}"
+  },
+  {
+   "id": 17677,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "assistant",
+   "tool_name": null,
+   "timestamp": 1794529775.081839,
+   "len": 0,
+   "content": ""
+  },
+  {
+   "id": 17678,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "tool",
+   "tool_name": "terminal",
+   "timestamp": 1794529777.2303302,
+   "len": 168,
+   "content": "{\"output\": \"木子条数: 0\\r\\n已存 ids\", \"exit_code\": 0, \"error\": null, \"approval\": \"Command was flagged (script execution via -e/-c flag) and auto-approved by smart approval.\"}"
+  },
+  {
+   "id": 17679,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "assistant",
+   "tool_name": null,
+   "timestamp": 1794529784.7888994,
+   "len": 0,
+   "content": ""
+  },
+  {
+   "id": 17680,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "tool",
+   "tool_name": "terminal",
+   "timestamp": 1794529784.9639122,
+   "len": 363,
+   "content": "{\"output\": \"842:    next: \\\"本地文案：D:\\\\\\\\hermes\\\\\\\\文案提取\\\\\\\\木子不写代码\\\\\\\\02-文案整理稿\\\\\\\\051-*.md\\\",\\n856:    next: \\\"本地文案：D:\\\\\\\\hermes\\\\\\\\文案提取\\\\\\\\木子不写代码\\\\\\\\02-文案整理稿\\\\\\\\032-*.md\\\",\\n870:    next: \\\"本地文案：D:\\\\\\\\hermes\\\\\\\\文案提取\\\\\\\\木子不写代码\\\\\\\\02-文案整理稿\\\\\\\\033-*.md\\\",\\n884:    next: \\\"本地文案：D:\\\\\\\\hermes\\\\\\\\文案提取\\\\\\\\木子不写代码\\\\\\\\02-文案整理稿\\\\\\\\034-*.md\\\",\", \"exit_code\": 0, \"error\": null}"
+  },
+  {
+   "id": 17681,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "assistant",
+   "tool_name": null,
+   "timestamp": 1794529794.054843,
+   "len": 0,
+   "content": ""
+  },
+  {
+   "id": 17682,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "tool",
+   "tool_name": "terminal",
+   "timestamp": 1794529796.7033148,
+   "len": 320,
+   "content": "{\"output\": \"File \\\"<string>\\\", line 3\\r\\n    p = r'r'D' if False else r'D:\\\\ProgramData\\\\boboblog\\\\ai-learn-hub\\\\app\\\\data\\\\ideas.ts'\\r\\n            ^\\r\\nSyntaxError: invalid syntax\", \"exit_code\": 1, \"error\": null, \"approval\": \"Command was flagged (script execution via -e/-c flag) and auto-approved by smart approval.\"}"
+  },
+  {
+   "id": 17683,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "assistant",
+   "tool_name": null,
+   "timestamp": 1794529817.1712244,
+   "len": 0,
+   "content": ""
+  },
+  {
+   "id": 17684,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "tool",
+   "tool_name": "write_file",
+   "timestamp": 1794529818.0755281,
+   "len": 277,
+   "content": "{\"bytes_written\": 5345, \"dirs_created\": true, \"lint\": {\"status\": \"error\", \"output\": \"SyntaxError: invalid character '、' (U+3001) (line 76, column 23)\"}, \"resolved_path\": \"D:\\\\hermes\\\\scripts\\\\merge_muzi_ideas.py\", \"files_modified\": [\"D:\\\\hermes\\\\scripts\\\\merge_muzi_ideas.py\"]}"
+  },
+  {
+   "id": 17685,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "assistant",
+   "tool_name": null,
+   "timestamp": 1794529838.7725024,
+   "len": 0,
+   "content": ""
+  },
+  {
+   "id": 17686,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "tool",
+   "tool_name": "write_file",
+   "timestamp": 1794529839.5405939,
+   "len": 210,
+   "content": "{\"bytes_written\": 5245, \"dirs_created\": true, \"lint\": {\"status\": \"ok\", \"output\": \"\"}, \"resolved_path\": \"D:\\\\hermes\\\\scripts\\\\merge_muzi_ideas.py\", \"files_modified\": [\"D:\\\\hermes\\\\scripts\\\\merge_muzi_ideas.py\"]}"
+  },
+  {
+   "id": 17687,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "assistant",
+   "tool_name": null,
+   "timestamp": 1794529847.6690826,
+   "len": 0,
+   "content": ""
+  },
+  {
+   "id": 17688,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "tool",
+   "tool_name": "terminal",
+   "timestamp": 1794529855.5129418,
+   "len": 160,
+   "content": "{\"output\": \"木子条数: 55\\r\\n飞书删除: 0 success 55 条\\r\\nPG 删除: 0  DELETE 55\\r\\n\\r\\n新建飞书: 0 reczz28YxsOg48TB\\r\\nPG 新建: 0 \\r\\n完成：飞书删 55 条\", \"exit_code\": 0, \"error\": null}"
+  },
+  {
+   "id": 17689,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "assistant",
+   "tool_name": null,
+   "timestamp": 1794529864.3570554,
+   "len": 0,
+   "content": ""
+  },
+  {
+   "id": 17690,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "tool",
+   "tool_name": "terminal",
+   "timestamp": 1794529864.8050878,
+   "len": 119,
+   "content": "{\"output\": \"写入 D:\\\\ProgramData\\\\boboblog\\\\ai-learn-hub\\\\app\\\\data\\\\ideas.ts，条数 63\\r\\n1\", \"exit_code\": 0, \"error\": null}"
+  },
+  {
+   "id": 17691,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "assistant",
+   "tool_name": null,
+   "timestamp": 1794529876.027689,
+   "len": 516,
+   "content": "# ✅ 改好了（117 → 63 条）\n\n## 我犯的错\n\n```\n把木子的 55 条视频，逐条当成了 55 个灵感\n→ 灵感库虚高（117 条里有 55 条是木子素材）\n```\n\n## 现在\n\n```\n· 飞书删了 55 条（木子逐条素材）\n· PG 删了 55 条\n· 新建 1 条汇总灵感：\n```\n\n**新那条的内容**：\n\n```\n【对标/学习方法】木子不写代码（55 条视频已提炼）：学他的选题和风格，自己再创作\n· 不是搬他的内容，是学他选什么题、怎么开头、怎么讲\n· 已提炼 55 条文案（D:\\hermes\\文案提取\\木子不写代码\\02-文案整理稿\\）\n· 不再逐条入库\n· 下一步：①选题分布 ②开头钩子 ③结构 ④挑 3 条模仿着写自己的版本\n```\n\n## 结果\n\n```\n灵感库：117 → 63 条（真实数量）\n木子相关：55 条 → 1 条\n```\n\n## 我的反省\n\n```\n这是\"收集上瘾\"的典型：看到 55 条视频，逐条入库\n→ 应该：先提炼成\"方法\"，再入库 1 条\n（以后遇到\"批量素材\"，先问\"是素材还是方法\"）\n```\n\n---\n\n**刷新 /ideas 看看**（应该是 63 条了）👍"
+  },
+  {
+   "id": 17692,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "user",
+   "tool_name": null,
+   "timestamp": 1794531811.134368,
+   "len": 61,
+   "content": "你看下能否调用这个机器人，是我在腾讯企业微信创建的。aibqgtdUZ_tkbEJkXu7c16Qn7GW7Z9DXV4h"
+  },
+  {
+   "id": 17693,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "assistant",
+   "tool_name": null,
+   "timestamp": 1794531822.7415943,
+   "len": 0,
+   "content": ""
+  },
+  {
+   "id": 17694,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "tool",
+   "tool_name": "terminal",
+   "timestamp": 1794531823.669696,
+   "len": 244,
+   "content": "{\"output\": \"=== 测试企业微信群机器人 ===\\n{\\\"errcode\\\":93000,\\\"errmsg\\\":\\\"invalid webhook url, hint: [1794531823491623512213286], from ip: 58.60.33.21, more info at https://open.work.weixin.qq.com/devtool/query?e=93000\\\"}\", \"exit_code\": 0, \"error\": null}"
+  },
+  {
+   "id": 17695,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "assistant",
+   "tool_name": null,
+   "timestamp": 1794531836.5512536,
+   "len": 733,
+   "content": "# ❌ 调不通（key 不对）\n\n## 测试结果\n\n```\n{\"errcode\":93000,\"errmsg\":\"invalid webhook url\"}\n```\n\n## 原因（3 种可能）\n\n```\n① 这不是\"群机器人 webhook key\"\n   群机器人的 key 是 34 位（xxx-xxx-xxx-xxx-xxx 形式，带横杠）\n\n② 这是\"企业应用\"的 Secret\n   应用机器人要 corp_id + agent_id + secret 三样（不是单个 key）\n\n③ 或者 key 复制少了/多了字符\n```\n\n## 我需要你确认\n\n```\n问题：这个机器人是哪种？\n\nA. 群机器人（在群里加的\"机器人\"）\n   → 需要：群设置 → 智能群助手 → 添加机器人 → 复制 Webhook 地址\n   → 地址形如：https://qyapi.weixin.qq.com/cgi-bin/webhook/send?key=693a91f6-...\n\nB. 自建应用（企业微信管理后台创建的）\n   → 需要：企业ID（corp_id）+ 应用 AgentId + Secret\n   → 三个都给我，我才能调\n```\n\n## 我怎么判断\n\n```\n你给的 aibqgtdUZ_tkbEJkXu7c16Qn7GW7Z9DXV4h\n· 32 位，无横杠\n· 像\"Secret\"（不像 webhook key）\n→ 大概率是 B（自建应用的 Secret）\n```\n\n---\n\n**你告诉我是 A 还是 B**：\n- A → 把 Webhook 完整地址发我\n- B → 把 corp_id + agent_id + secret 发我\n\n👍"
+  },
+  {
+   "id": 17696,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "user",
+   "tool_name": null,
+   "timestamp": 1794531858.718665,
+   "len": 93,
+   "content": "Bot ID\naibqgtdUZ_tkbEJkXu7c16Qn7GW7Z9DXV4h\nSecret\nx3BUHHEz2EDt74cWupZw3bX3jOtMi0PYOwQtE4AYe2U"
+  },
+  {
+   "id": 17697,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "assistant",
+   "tool_name": null,
+   "timestamp": 1794531872.7206123,
+   "len": 0,
+   "content": ""
+  },
+  {
+   "id": 17698,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "tool",
+   "tool_name": "terminal",
+   "timestamp": 1794531873.3825543,
+   "len": 271,
+   "content": "{\"output\": \"=== 试当 corpsecret（需要 corpid）===\\n{\\\"errcode\\\":40013,\\\"errmsg\\\":\\\"invalid corpid, hint: [1794531873417502878057285], from ip: 58.60.33.21, more info at https://open.work.weixin.qq.com/devtool/query?e=40013\\\"}\\n=== 试机器人发消息接口 ===\", \"exit_code\": 0, \"error\": null}"
+  },
+  {
+   "id": 17699,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "assistant",
+   "tool_name": null,
+   "timestamp": 1794531890.3639152,
+   "len": 634,
+   "content": "# 这个接口我不认识（新版企业微信\"智能机器人\"）\n\n## 我试了两种（都不行）\n\n```\n① 当 corp_id 用 → 40013 invalid corpid（Bot ID 不是企业 ID）\n② 当 webhook key 用 → 93000 invalid webhook url（也不是群机器人 key）\n```\n\n## 我的判断\n\n```\n\"Bot ID + Secret\" 这个组合，是企业微信 2025+ 的\n「智能机器人（AI Bot）」新接口\n→ 我没见过它的 API 文档（不敢乱试）\n```\n\n## 我需要你给一样东西\n\n```\n企业微信后台 → 这个机器人 → 有没有\"API 文档\"/\"接口说明\"？\n（截图或链接都行）\n\n或者：\n这个机器人是怎么创建的？（管理后台 → 应用管理 → 智能机器人？）\n```\n\n## 备选方案（如果它不支持 API）\n\n```\n① 用群机器人（最简单）\n   企业微信群 → 群设置 → 智能群助手 → 添加机器人 → 复制 Webhook 地址\n   （那个 key 是 693a91f6-xxx-xxx 形式，带横杠）\n   → 我立刻能调\n\n② 用自建应用\n   管理后台 → 应用管理 → 自建 → 拿 corp_id + agent_id + secret\n   → 能调（但要走\"应用消息\"接口，不是机器人）\n```\n\n---\n\n**你把机器人的创建方式/文档截图给我**，我就能判断能不能接 👍"
+  },
+  {
+   "id": 17700,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "user",
+   "tool_name": null,
+   "timestamp": 1794531976.583091,
+   "len": 115,
+   "content": "2.2.2在本地终端部署OpenClaw并关联机器人\n1、安装企微插件：打开本地终端，打开终端，依次执行如下命令\n```PLAIN_TEXT\nnpx -y @wecom/wecom-openclaw-cli install\n```"
+  },
+  {
+   "id": 17701,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "assistant",
+   "tool_name": null,
+   "timestamp": 1794531986.8311982,
+   "len": 0,
+   "content": ""
+  },
+  {
+   "id": 17702,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "tool",
+   "tool_name": "terminal",
+   "timestamp": 1794532026.3453677,
+   "len": 1265,
+   "content": "{\"output\": \"强制安装模式，正在清理已有安装...\\n正在禁用冲突插件并清理配置...\\nOpenClaw： 2026.7.1 插件支持的最高版本： latest\\n正在安装官方 WeCom 插件...\\n正在从 https://registry.npmjs.org/ 安装插件 @wecom/wecom-openclaw-plugin@latest...\\nInstalling @wecom/wecom-openclaw-plugin@latest into C:\\\\Users\\\\Mechrevo\\\\.openclaw\\\\npm\\\\projects\\\\wecom-wecom-openclaw-plugin-18f843d908…\\nLinked peerDependency \\\"openclaw\\\" -> C:\\\\Users\\\\Mechrevo\\\\AppData\\\\Roaming\\\\npm\\\\node_modules\\\\openclaw\\nInstalled plugin: wecom-openclaw-plugin\\nRestart the gateway to load plugins.\\n正在配置 channels...\\n? 请选择企微机器人接入方式: (Use arrow keys)\\n> 扫码接入（推荐） \\n  手动输入 Bot ID 和 Secret node:internal/readline/interface:564\\r\\n      throw new ERR_USE_AFTER_CLOSE('readline');\\r\\n      ^\\r\\n\\r\\nError [ERR_USE_AFTER_CLOSE]: readline was closed\\r\\n    at Interface.pause (node:internal/readline/interface:564:13)\\r\\n    at PromptUI.close (C:\\\\Users\\\\Mechrevo\\\\AppData\\\\Local\\\\npm-cache\\\\_npx\\\\044bc304f8644aff\\\\node_modules\\\\inquirer\\\\lib\\\\ui\\\\baseUI.js:56:13)\\r\\n    at PromptUI.onForceClose (C:\\\\Users\\\\Mechrevo\\\\AppData\\\\Local\\\\npm-cache\\\\_npx\\\\044bc304f8644aff\\\\node_modules\\\\inquirer\\\\lib\\\\ui\\\\baseUI.js:34:10)\\r\\n    at process.emit (node:events:509:28) {\\r\\n  code: 'ERR_USE_AFTER_CLOSE'\\r\\n}\\r\\n\\r\\nNode.js v24.15.0\", \"exit_code\": 0, \"error\": null}"
+  },
+  {
+   "id": 17703,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "assistant",
+   "tool_name": null,
+   "timestamp": 1794532036.1710107,
+   "len": 27,
+   "content": "插件装上了（交互选择需要 TTY）。用 PTY 重跑："
+  },
+  {
+   "id": 17704,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "tool",
+   "tool_name": "terminal",
+   "timestamp": 1794532057.2595358,
+   "len": 1315,
+   "content": "{\"output\": \"开始安装...\\n强制安装模式，正在清理已有安装...\\n正在禁用冲突插件并清理配置...\\nOpenClaw： 2026.7.1 插件支持的最高版本： latest\\n正在安装官方 WeCom 插件...\\n正在从 https://registry.npmjs.org/ 安装插件 @wecom/wecom-openclaw-plugin@latest...\\nInstalling @wecom/wecom-openclaw-plugin@latest into C:\\\\Users\\\\Mechrevo\\\\.openclaw\\\\npm\\\\projects\\\\wecom-wecom-openclaw-plugin-18f843d908__openclaw-generation__g-56df8e86d546a81e…\\nLinked peerDependency \\\"openclaw\\\" -> C:\\\\Users\\\\Mechrevo\\\\AppData\\\\Roaming\\\\npm\\\\node_modules\\\\openclaw\\nInstalled plugin: wecom-openclaw-plugin\\nRestart the gateway to load plugins.\\n正在配置 channels...\\n? 请选择企微机器人接入方式: (Use arrow keys)\\n> 扫码接入（推荐） \\n  手动输入 Bot ID 和 Secret node:internal/readline/interface:564\\r\\n      throw new ERR_USE_AFTER_CLOSE('readline');\\r\\n      ^\\r\\n\\r\\nError [ERR_USE_AFTER_CLOSE]: readline was closed\\r\\n    at Interface.pause (node:internal/readline/interface:564:13)\\r\\n    at PromptUI.close (C:\\\\Users\\\\Mechrevo\\\\AppData\\\\Local\\\\npm-cache\\\\_npx\\\\044bc304f8644aff\\\\node_modules\\\\inquirer\\\\lib\\\\ui\\\\baseUI.js:56:13)\\r\\n    at PromptUI.onForceClose (C:\\\\Users\\\\Mechrevo\\\\AppData\\\\Local\\\\npm-cache\\\\_npx\\\\044bc304f8644aff\\\\node_modules\\\\inquirer\\\\lib\\\\ui\\\\baseUI.js:34:10)\\r\\n    at process.emit (node:events:509:28) {\\r\\n  code: 'ERR_USE_AFTER_CLOSE'\\r\\n}\\r\\n\\r\\nNode.js v24.15.0\", \"exit_code\": 1, \"error\": null}"
+  },
+  {
+   "id": 17705,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "assistant",
+   "tool_name": null,
+   "timestamp": 1794532066.5611641,
+   "len": 0,
+   "content": ""
+  },
+  {
+   "id": 17706,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "tool",
+   "tool_name": "terminal",
+   "timestamp": 1794532066.8849373,
+   "len": 1130,
+   "content": "{\"output\": \"total 139\\ndrwxr-xr-x 1 Mechrevo 197121    0 11月 13 09:07 .\\ndrwxr-xr-x 1 Mechrevo 197121    0 11月  7 13:31 ..\\ndrwxr-xr-x 1 Mechrevo 197121    0  8月  2 15:29 agents\\n-rw-r--r-- 1 Mechrevo 197121 1722  8月  8 17:35 check.ps1\\ndrwxr-xr-x 1 Mechrevo 197121    0  8月  2 16:46 credentials\\ndrwxr-xr-x 1 Mechrevo 197121    0  8月  2 15:06 crestodian\\n-rw-r--r-- 1 Mechrevo 197121  187 11月 13 02:02 exec-approvals.json\\ndrwxr-xr-x 1 Mechrevo 197121    0  8月  2 15:57 extensions\\n-rw-r--r-- 1 Mechrevo 197121  536  8月  2 15:28 gateway.cmd\\n-rw-r--r-- 1 Mechrevo 197121  125  8月  2 15:28 gateway.vbs\\ndrwxr-xr-x 1 Mechrevo 197121    0  8月  2 15:06 identity\\n=== 配置文件 ===\\n/c/Users/Mechrevo/.openclaw/credentials/feishu-pairing.json\\n/c/Users/Mechrevo/.openclaw/exec-approvals.json\\n/c/Users/Mechrevo/.openclaw/identity/device.json\\n/c/Users/Mechrevo/.openclaw/openclaw-weixin/accounts.json\\n/c/Users/Mechrevo/.openclaw/openclaw.json\\n/c/Users/Mechrevo/.openclaw/skill-workshop/proposals.json\\n/c/Users/Mechrevo/.openclaw/tui/last-session.json\\n/c/Users/Mechrevo/.openclaw/workspace/aihot_cn.json\", \"exit_code\": 0, \"error\": null}"
+  },
+  {
+   "id": 17707,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "assistant",
+   "tool_name": null,
+   "timestamp": 1794532074.5348551,
+   "len": 0,
+   "content": ""
+  },
+  {
+   "id": 17708,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "tool",
+   "tool_name": "read_file",
+   "timestamp": 1794532075.1787977,
+   "len": 3711,
+   "content": "{\"content\": \"1|{\\n2|  \\\"models\\\": {\\n3|    \\\"mode\\\": \\\"merge\\\",\\n4|    \\\"providers\\\": {\\n5|      \\\"deepseek\\\": {\\n6|        \\\"baseUrl\\\": \\\"https://api.deepseek.com/v1\\\",\\n7|        \\\"apiKey\\\": \\\"«redacted:sk-…»\\\",\\n8|        \\\"api\\\": \\\"openai-completions\\\",\\n9|        \\\"models\\\": [\\n10|          {\\n11|            \\\"id\\\": \\\"deepseek-v4-pro\\\",\\n12|            \\\"name\\\": \\\"DeepSeek V4 Pro\\\",\\n13|            \\\"cost\\\": {\\n14|              \\\"input\\\": 0.435,\\n15|              \\\"output\\\": 0.87,\\n16|              \\\"cacheRead\\\": 0.003625\\n17|            },\\n18|            \\\"contextWindow\\\": 1000000\\n19|          },\\n20|          {\\n21|            \\\"id\\\": \\\"deepseek-v4-flash\\\",\\n22|            \\\"name\\\": \\\"DeepSeek V4 Flash\\\",\\n23|            \\\"cost\\\": {\\n24|              \\\"input\\\": 0.14,\\n25|              \\\"output\\\": 0.28\\n26|            },\\n27|            \\\"contextWindow\\\": 1000000\\n28|          }\\n29|        ]\\n30|      }\\n31|    }\\n32|  },\\n33|  \\\"agents\\\": {\\n34|    \\\"defaults\\\": {\\n35|      \\\"models\\\": {\\n36|        \\\"deepseek/deepseek-v4-flash\\\": {\\n37|          \\\"alias\\\": \\\"Flash\\\"\\n38|        }\\n39|      },\\n40|      \\\"model\\\": {\\n41|        \\\"primary\\\": \\\"deepseek/deepseek-v4-flash\\\",\\n42|        \\\"fallbacks\\\": []\\n43|      },\\n44|      \\\"memorySearch\\\": {\\n45|        \\\"provider\\\": \\\"ollama\\\",\\n46|        \\\"model\\\": \\\"nomic-embed-text\\\"\\n47|      },\\n48|      \\\"heartbeat\\\": {\\n49|        \\\"every\\\": \\\"30m\\\",\\n50|        \\\"target\\\": \\\"last\\\",\\n51|        \\\"lightContext\\\": true,\\n5"
+  },
+  {
+   "id": 17709,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "assistant",
+   "tool_name": null,
+   "timestamp": 1794532086.7533522,
+   "len": 0,
+   "content": ""
+  },
+  {
+   "id": 17710,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "tool",
+   "tool_name": "terminal",
+   "timestamp": 1794532087.0925517,
+   "len": 875,
+   "content": "{\"output\": \"openclaw-deepseek-provider-2481ed984b\\nopenclaw-feishu-dc69f44688\\ntencent-weixin-openclaw-weixin-7783ac86ba\\nwecom-wecom-openclaw-plugin-18f843d908\\nwecom-wecom-openclaw-plugin-18f843d908__openclaw-generation__g-56df8e86d546a81e\\n=== 找 README ===\\n/c/Users/Mechrevo/.openclaw/npm/projects/tencent-weixin-openclaw-weixin-7783ac86ba/node_modules/qrcode-terminal/README.md\\n/c/Users/Mechrevo/.openclaw/npm/projects/tencent-weixin-openclaw-weixin-7783ac86ba/node_modules/zod/README.md\\n/c/Users/Mechrevo/.openclaw/npm/projects/wecom-wecom-openclaw-plugin-18f843d908/node_modules/anynum/README.md\\n/c/Users/Mechrevo/.openclaw/npm/projects/wecom-wecom-openclaw-plugin-18f843d908/node_modules/asynckit/README.md\\n/c/Users/Mechrevo/.openclaw/npm/projects/wecom-wecom-openclaw-plugin-18f843d908/node_modules/axios/README.md\\n=== 插件包位置 ===\", \"exit_code\": 0, \"error\": null}"
+  },
+  {
+   "id": 17711,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "assistant",
+   "tool_name": null,
+   "timestamp": 1794532096.6389332,
+   "len": 0,
+   "content": ""
+  },
+  {
+   "id": 17712,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "tool",
+   "tool_name": "terminal",
+   "timestamp": 1794532096.8327906,
+   "len": 1137,
+   "content": "{\"output\": \"aibot-node-sdk\\ncli\\ncli-win32-x64\\nwecom-openclaw-plugin\\n=== 找 schema/config ===\\n/c/Users/Mechrevo/.openclaw/npm/projects/wecom-wecom-openclaw-plugin-18f843d908/node_modules/@wecom/aibot-node-sdk/package.json\\n/c/Users/Mechrevo/.openclaw/npm/projects/wecom-wecom-openclaw-plugin-18f843d908/node_modules/@wecom/aibot-node-sdk/README.md\\n/c/Users/Mechrevo/.openclaw/npm/projects/wecom-wecom-openclaw-plugin-18f843d908/node_modules/@wecom/cli/package.json\\n/c/Users/Mechrevo/.openclaw/npm/projects/wecom-wecom-openclaw-plugin-18f843d908/node_modules/@wecom/cli/README.md\\n/c/Users/Mechrevo/.openclaw/npm/projects/wecom-wecom-openclaw-plugin-18f843d908/node_modules/@wecom/cli-win32-x64/package.json\\n/c/Users/Mechrevo/.openclaw/npm/projects/wecom-wecom-openclaw-plugin-18f843d908/node_modules/@wecom/cli-win32-x64/README.md\\n/c/Users/Mechrevo/.openclaw/npm/projects/wecom-wecom-openclaw-plugin-18f843d908/node_modules/@wecom/wecom-openclaw-plugin/package.json\\n/c/Users/Mechrevo/.openclaw/npm/projects/wecom-wecom-openclaw-plugin-18f843d908/node_modules/@wecom/wecom-openclaw-plugin/README.md\", \"exit_code\": 0, \"error\": null}"
+  },
+  {
+   "id": 17713,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "assistant",
+   "tool_name": null,
+   "timestamp": 1794532104.5255878,
+   "len": 0,
+   "content": ""
+  },
+  {
+   "id": 17714,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "tool",
+   "tool_name": "read_file",
+   "timestamp": 1794532105.1073196,
+   "len": 5312,
+   "content": "{\"content\": \"1|English | [中文版](./README.zh.md)\\n2|\\n3|> 💡 **快速上手指引 & 交流群**\\n4|>\\n5|> 📖 [点击查看完整接入指引文档](https://doc.weixin.qq.com/doc/w3_AFYA1wY6ACoCNRxfnyGRJQaSa6jjJ?scode=AJEAIQdfAAo0RJmzxLAFYA1wY6ACo) — 包含配置步骤、产品介绍、常见问题解答等。\\n6|>\\n7|> 💬 扫码加入企业微信交流群：\\n8|>\\n9|> <img src=\\\"https://wwcdn.weixin.qq.com/node/wework/images/202603241759.3fb01c32cc.png\\\" alt=\\\"扫码入群交流\\\" width=\\\"200\\\" />\\n10|\\n11|# 特别说明\\n12|> ****2026.3.22 版本 OpenClaw 兼容说明****\\n13|> \\n14|> 如果你的 OpenClaw 是 2026.3.22 及以上的版本，请升级插件到 2026.3.24 及以上版本。\\n15|> \\n16|> 如果你的 OpenClaw 是 2026.3.22 以下的版本，请保持插件版本在 2026.3.20 版本。\\n17|> \\n18|> 你可以使用以下命令快速安装： `npx -y @wecom/wecom-openclaw-cli install --force`\\n19|\\n20|# 🤖 WeCom OpenClaw Plugin\\n21|\\n22|**WeCom channel and business capability plugin for [OpenClaw](https://github.com/openclaw)** — by the Tencent WeCom team.\\n23|\\n24|> A channel and business capability plugin powered by WeCom. Supports **Bot mode** (WebSocket long-polling or HTTP webhook with JSON callbacks), **Agent mode** (HTTP webhook with XML encrypted callbacks), direct messages, group chats, streaming replies, proactive messaging, and built-in `wecom-cli` business operations.\\n25|\\n26|---\\n27|\\n28|📖 [WeCom AI Bot Official Documentation](https://open.work.weixin.qq.com/help?doc_id=21657)\\n29|\\n30|\\n31|## ✨ Features\\n32|\\n33|- 🔗 **Dual-mode**: Bot (WebSocket / Webhook) and Agent (HTTP webhook) can run independently or together\\n34|- 💬 Supports both direct messages (DM) and group chat\\n35|- 📤 Proactive messaging to specifi"
+  },
+  {
+   "id": 17715,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "assistant",
+   "tool_name": null,
+   "timestamp": 1794532113.540292,
+   "len": 0,
+   "content": ""
+  },
+  {
+   "id": 17716,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "tool",
+   "tool_name": "terminal",
+   "timestamp": 1794532113.7147946,
+   "len": 1674,
+   "content": "{\"output\": \"119:openclaw config set channels.wecom.botId <YOUR_BOT_ID>\\n120:openclaw config set channels.wecom.secret <YOUR_BOT_SECRET>\\n121:openclaw config set channels.wecom.enabled true\\n146:> - `websocket` (default) — WebSocket long-polling, requires `botId` + `secret`\\n155:| `channels.wecom.enabled` | Enable the channel | `true` / `false` | `false` |\\n156:| `channels.wecom.connectionMode` | Bot connection mode | `websocket` / `webhook` | `websocket` |\\n157:| `channels.wecom.name` | Account display name | — | `企业微信` |\\n163:| `channels.wecom.botId` | WeCom bot ID | — | — |\\n164:| `channels.wecom.secret` | WeCom bot secret | — | — |\\n165:| `channels.wecom.websocketUrl` | WebSocket endpoint | — | `wss://openws.work.weixin.qq.com` |\\n166:| `channels.wecom.sendThinkingMessage` | Send \\\"thinking\\\" placeholder | `true` / `false` | `true` |\\n172:| `channels.wecom.token` | Webhook verification token | — | — |\\n173:| `channels.wecom.encodingAESKey` | AES encryption key (43 chars Base64) | — | — |\\n174:| `channels.wecom.receiveId` | Receiver ID (for decryption verification) | — | — |\\n175:| `channels.wecom.welcomeText` | Welcome message on enter_chat event | — | — |\\n176:| `channels.wecom.streamPlaceholderContent` | Stream placeholder content | — | — |\\n182:| `channels.wecom.dmPolicy` | DM access policy | `pairing` / `open` / `allowlist` / `disabled` | `open` |\\n183:| `channels.wecom.allowFrom` | DM allowlist (user IDs) | — | `[]` |\\n184:| `channels.wecom.groupPolicy` | Group chat a"
+  },
+  {
+   "id": 17717,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "assistant",
+   "tool_name": null,
+   "timestamp": 1794532122.3654518,
+   "len": 21,
+   "content": "✅ 找到配置方法了（README 里有）："
+  },
+  {
+   "id": 17718,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "tool",
+   "tool_name": "terminal",
+   "timestamp": 1794532150.87115,
+   "len": 229,
+   "content": "{\"output\": \"Updated channels.wecom.botId. Restart the gateway to apply.\\nUpdated channels.wecom.secret. Restart the gateway to apply.\\nUpdated channels.wecom.enabled. Restart the gateway to apply.\", \"exit_code\": 0, \"error\": null}"
+  },
+  {
+   "id": 17719,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "assistant",
+   "tool_name": null,
+   "timestamp": 1794532158.5014162,
+   "len": 25,
+   "content": "✅ 配置写好了。现在重启 OpenClaw 网关："
+  },
+  {
+   "id": 17720,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "tool",
+   "tool_name": "terminal",
+   "timestamp": 1794532190.0105572,
+   "len": 87,
+   "content": "{\"output\": \"Restarted Scheduled Task: OpenClaw Gateway\", \"exit_code\": 0, \"error\": null}"
+  },
+  {
+   "id": 17721,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "assistant",
+   "tool_name": null,
+   "timestamp": 1794532197.2052352,
+   "len": 0,
+   "content": ""
+  },
+  {
+   "id": 17722,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "tool",
+   "tool_name": "terminal",
+   "timestamp": 1794532226.1010065,
+   "len": 453,
+   "content": "{\"output\": \"Chat channels:\\n- Feishu default: installed, configured, enabled\\n- openclaw-weixin default: installed, configured, enabled\\n- openclaw-weixin c041c6692911-im-bot: installed, configured, enabled\\n- WeCom default (企业微信): installed, configured, enabled\\n\\nModel provider usage moved out of `channels list` — see `openclaw status` or `openclaw models list`.\\nDocs: https://docs.openclaw.ai/gateway/configuration\", \"exit_code\": 0, \"error\": null}"
+  },
+  {
+   "id": 17723,
+   "session_id": "20260810_171619_9b2506ba",
+   "role": "assistant",
+   "tool_name": null,
+   "timestamp": 1794532236.0034363,
+   "len": 604,
+   "content": "# ✅ 企微机器人接上了\n\n## 做了什么\n\n```\n① 装了官方插件（@wecom/wecom-openclaw-plugin）\n② 配置了 botId + secret + enabled\n③ 重启 OpenClaw 网关\n④ 验证：WeCom default（企业微信）：installed, configured, enabled ✅\n```\n\n## 现在的状态\n\n```\nChat channels:\n- Feishu: installed, configured, enabled\n- openclaw-weixin: installed, configured, enabled\n- WeCom（企业微信）: installed, configured, enabled ✅ ← 新接的\n```\n\n## 你现在可以试\n\n```\n① 在企业微信里，找到那个机器人\n② 发一条消息给它（比如\"你好\"）\n③ 它应该会回复（走 OpenClaw 那个 AI）\n```\n\n## 注意\n\n```\n· 这是接在 OpenClaw（龙虾/大帽），不是直接接我（斗篷/Hermes）\n· 两个 AI 是独立的（记忆/技能不共享）\n· 企微 bot 用的是 OpenClaw 的 deepseek-v4-flash\n```\n\n---\n\n**在企微里发消息试试**，能回就是通了 👍\n\n（如果不回，告诉我，我查日志）"
+  }
+ ],
+ "msgErr": "Error: no such column: total_tokens",
+ "runs": [
+  {
+   "seq": 106,
+   "job_id": "0d3d9208-82de-4e2f-9280-0991c82134b4",
+   "status": "error",
+   "run_at_ms": 1794506400027,
+   "duration_ms": 136143,
+   "total_tokens": 2906830,
+   "delivered": null,
+   "delivery_status": "not-requested",
+   "err": "⚠️ 🛠️ Exec failed: node scripts/_t77_counts.js -> run select-object 1 (in D:ProgramDataboboblogai-learn-hub)"
+  },
+  {
+   "seq": 81,
+   "job_id": "7ec983d0-3026-4ca7-bfde-2c6e4130b811",
+   "status": "ok",
+   "run_at_ms": 1794529800040,
+   "duration_ms": 73322,
+   "total_tokens": 447368,
+   "delivered": 1,
+   "delivery_status": "delivered",
+   "err": ""
+  },
+  {
+   "seq": 79,
+   "job_id": "f874d97f-5489-45fb-89d4-cad38fbdb9f1",
+   "status": "ok",
+   "run_at_ms": 1794531600033,
+   "duration_ms": 80282,
+   "total_tokens": 244755,
+   "delivered": 1,
+   "delivery_status": "delivered",
+   "err": ""
+  },
+  {
+   "seq": 11,
+   "job_id": "182e1dfb-a4ac-4722-9916-ae30bfedabf5",
+   "status": "ok",
+   "run_at_ms": 1794571200032,
+   "duration_ms": 19142,
+   "total_tokens": 108216,
+   "delivered": 1,
+   "delivery_status": "delivered",
+   "err": ""
+  }
+ ],
+ "jobs": [
+  {
+   "job_id": "0d3d9208-82de-4e2f-9280-0991c82134b4",
+   "name": "成长日记每日",
+   "enabled": 1,
+   "consecutive_errors": 6,
+   "last_run_status": "error",
+   "last_run_at_ms": 1794506400027
+  },
+  {
+   "job_id": "7ec983d0-3026-4ca7-bfde-2c6e4130b811",
+   "name": "AI通用速报",
+   "enabled": 1,
+   "consecutive_errors": 0,
+   "last_run_status": "ok",
+   "last_run_at_ms": 1794529800040
+  },
+  {
+   "job_id": "f874d97f-5489-45fb-89d4-cad38fbdb9f1",
+   "name": "AI教育专报",
+   "enabled": 1,
+   "consecutive_errors": 0,
+   "last_run_status": "ok",
+   "last_run_at_ms": 1794531600033
+  },
+  {
+   "job_id": "182e1dfb-a4ac-4722-9916-ae30bfedabf5",
+   "name": "weekly-anxiety-review-fri",
+   "enabled": 1,
+   "consecutive_errors": 0,
+   "last_run_status": "ok",
+   "last_run_at_ms": 1794571200032
+  },
+  {
+   "job_id": "c7ddeb7e-e298-44f4-940c-ef04ec1206fc",
+   "name": "weekly-anxiety-review-mon",
+   "enabled": 1,
+   "consecutive_errors": 0,
+   "last_run_status": "ok",
+   "last_run_at_ms": 1794182400038
+  }
+ ]
+}

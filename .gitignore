@@ -45,3 +45,6 @@ server.log
 
 # 本地截图
 shots/
+
+# 大体积教程素材（176MB，不进 git）
+/public/workbuddy-guide/

@@ -1,0 +1,108 @@
+{
+  "libraryVersion": "2026.11.0",
+  "updatedAt": "2026-11-09",
+  "generatedAt": "2026-11-09T09:26:08.338Z",
+  "count": 5,
+  "styles": [
+    {
+      "id": "muzi",
+      "aliases": [
+        "木子"
+      ],
+      "version": "1.0.0",
+      "status": "published",
+      "name": "木子",
+      "tagline": "温柔、克制，像朋友在旁边说话",
+      "order": 10,
+      "tags": [
+        "治愈",
+        "第二人称",
+        "短句",
+        "先共情"
+      ],
+      "updatedAt": "2026-11-09",
+      "replacedBy": null,
+      "hideInPicker": false
+    },
+    {
+      "id": "luo-zhenyu",
+      "aliases": [
+        "罗振宇"
+      ],
+      "version": "1.0.0",
+      "status": "published",
+      "name": "罗振宇",
+      "tagline": "概念先行，类比开道，时间感强",
+      "order": 20,
+      "tags": [
+        "概念",
+        "类比",
+        "时间尺度",
+        "判断"
+      ],
+      "updatedAt": "2026-11-09",
+      "replacedBy": null,
+      "hideInPicker": false
+    },
+    {
+      "id": "lu-xun",
+      "aliases": [
+        "鲁迅"
+      ],
+      "version": "1.0.0",
+      "status": "published",
+      "name": "鲁迅",
+      "tagline": "冷峻、反讽，句子短而硬",
+      "order": 30,
+      "tags": [
+        "冷眼",
+        "反讽",
+        "留白",
+        "文白夹杂"
+      ],
+      "updatedAt": "2026-11-09",
+      "replacedBy": null,
+      "hideInPicker": false
+    },
+    {
+      "id": "wang-xiaobo",
+      "aliases": [
+        "王小波"
+      ],
+      "version": "1.0.0",
+      "status": "published",
+      "name": "王小波",
+      "tagline": "幽默、自嘲，用逻辑拆解常识",
+      "order": 40,
+      "tags": [
+        "自嘲",
+        "推演",
+        "松弛",
+        "荒诞"
+      ],
+      "updatedAt": "2026-11-09",
+      "replacedBy": null,
+      "hideInPicker": false
+    },
+    {
+      "id": "luo-xiang",
+      "aliases": [
+        "罗翔"
+      ],
+      "version": "1.0.0",
+      "status": "published",
+      "name": "罗翔",
+      "tagline": "设问、概念区分、保持谦抑",
+      "order": 50,
+      "tags": [
+        "设问",
+        "边界",
+        "谦抑",
+        "概念区分"
+      ],
+      "updatedAt": "2026-11-09",
+      "replacedBy": null,
+      "hideInPicker": false
+    }
+  ]
+}

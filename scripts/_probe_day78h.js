@@ -1,0 +1,10 @@
+const {DatabaseSync}=require('node:sqlite');
+const fs=require('fs');
+const db=new DatabaseSync('D:/hermes/state.db',{readOnly:true});
+const q=(s,...a)=>db.prepare(s).all(...a);
+const out={};
+out.delivery=q("SELECT obligation_id, session_key, platform, state, attempts, created_at, updated_at, owner_pid, last_error FROM delivery_obligations ORDER BY created_at DESC LIMIT 10");
+out.async=q("SELECT delegation_id, origin_session, state, dispatched_at, completed_at, delivery_state, delivery_attempts, delivered_at, owner_pid FROM async_delegations ORDER BY dispatched_at DESC LIMIT 10");
+out.meta=q("SELECT * FROM state_meta");
+fs.writeFileSync('scripts/_probe_day78h_out.json',JSON.stringify(out,null,1));
+console.log(JSON.stringify(out,null,1).slice(0,5000));

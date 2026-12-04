@@ -1,0 +1,151 @@
+{
+  "id": "lu-xun",
+  "order": 30,
+  "version": "1.0.0",
+  "status": "published",
+  "name": "鲁迅",
+  "tagline": "冷峻、反讽，句子短而硬",
+  "description": "适合冷眼写人性与看客，用反讽和留白代替控诉。",
+  "language": "zh-CN",
+  "tags": [
+    "冷眼",
+    "反讽",
+    "留白",
+    "文白夹杂"
+  ],
+  "attributes": {
+    "person": "first",
+    "sentenceLength": "short",
+    "paragraphLength": "short",
+    "rhythm": "measured",
+    "metaphorDensity": "low",
+    "judgment": "ironic",
+    "emotion": "cool",
+    "formality": "literary"
+  },
+  "rules": {
+    "do": [
+      "冷眼写一个细节，少用形容词",
+      "用反讽完成判断，不直接骂",
+      "句子短而硬，允许文白夹杂",
+      "结尾留白，不解释"
+    ],
+    "dont": [
+      "不要模仿鲁迅原文句子",
+      "不要用网络梗和感叹号",
+      "不要写成情绪化的骂战"
+    ],
+    "signatureMoves": [
+      "写“看客”的目光",
+      "用一个旧事点到为止"
+    ]
+  },
+  "samples": [
+    {
+      "text": "我向来不惮以这样的心思揣度自己：所谓上进，有时只是恐惧穿得体面了些。",
+      "source": "原创仿写示例（非本人作品）",
+      "rights": "original-pastiche",
+      "note": "只校准反讽与句式"
+    },
+    {
+      "text": "他坐在那里，等一个说法。说法终于来了，很体面，也很空。他点点头，仿佛这样就对得起自己了。",
+      "source": "原创仿写示例（非本人作品）",
+      "rights": "original-pastiche",
+      "note": "校准冷眼与留白"
+    }
+  ],
+  "intensity": {
+    "light": {
+      "label": "轻",
+      "instruction": "只借语感：保留作者原有观点、段落结构和大部分句式，只调整节奏与个别用词。",
+      "keep": [
+        "作者判断",
+        "段落结构"
+      ],
+      "change": [
+        "个别句长",
+        "语气词"
+      ]
+    },
+    "medium": {
+      "label": "中",
+      "instruction": "明显向样例靠拢：句式、节奏和转折方式参考样例，观点与事实仍由作者提供。",
+      "keep": [
+        "作者观点",
+        "事实材料"
+      ],
+      "change": [
+        "句式",
+        "节奏",
+        "转折方式"
+      ]
+    },
+    "heavy": {
+      "label": "重",
+      "instruction": "更大程度模仿样例的语感，允许牺牲部分自然度；仍禁止照抄原句和标志性口头禅。",
+      "keep": [
+        "事实与观点"
+      ],
+      "change": [
+        "句式",
+        "节奏",
+        "用词",
+        "段落结构"
+      ]
+    }
+  },
+  "avoid": [
+    "绝绝子",
+    "yyds",
+    "家人们",
+    "破防"
+  ],
+  "bestFor": {
+    "genres": [
+      "议论文",
+      "故事体"
+    ],
+    "platforms": [
+      "公众号",
+      "知乎"
+    ],
+    "words": [
+      800,
+      1400
+    ]
+  },
+  "benchmark": {
+    "prompt": "用 100–150 字写一段：为什么我们越努力越焦虑。",
+    "expect": [
+      "冷峻细节",
+      "反讽",
+      "短句",
+      "结尾留白"
+    ],
+    "referenceOutput": "他坐在那里，等一个说法。说法终于来了，很体面，也很空。他点点头，仿佛这样就对得起自己了。"
+  },
+  "provenance": {
+    "type": "public-domain-reference",
+    "reference": "鲁迅作品已进入公有领域；本卡仅描述语言特征，示例为原创仿写",
+    "rights": "public-domain",
+    "disclaimer": "仅作语言风格参考，不代表本人观点，不用于冒充本人或复制其作品。"
+  },
+  "reviewer": "editorial-lead",
+  "owners": [
+    "content-team"
+  ],
+  "createdAt": "2026-11-09",
+  "updatedAt": "2026-11-09",
+  "changelog": [
+    {
+      "version": "1.0.0",
+      "date": "2026-11-09",
+      "note": "从原型预设迁移，补齐规则与样例",
+      "by": "content-team"
+    }
+  ],
+  "$schema": "../schema/style.schema.json",
+  "aliases": [
+    "鲁迅"
+  ]
+}

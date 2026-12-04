@@ -1,0 +1,5 @@
+﻿utf8 fine
+has 澶у附: true  has 浠婂ぉ: true
+line39 has unescaped quote: true
+L39 head: "        \"**浠婂ぉ鐨勬暀璁笉鍦ㄦ妧鏈噷锛屽湪鑺傚閲屻€?* "
+PARSE FAIL Bad control character in string literal in JSON at position 8179 (line 39 column 254)

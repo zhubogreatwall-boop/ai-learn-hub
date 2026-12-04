@@ -1,0 +1,174 @@
+{
+ "candidateFiles": [
+  {
+   "p": "C:\\Users\\Mechrevo\\.openclaw\\credentials\\feishu-pairing.json",
+   "size": 279,
+   "mtime": "2026-08-02T08:46:13.763Z"
+  },
+  {
+   "p": "C:\\Users\\Mechrevo\\.openclaw\\exec-approvals.json",
+   "size": 187,
+   "mtime": "2026-10-24T18:00:57.082Z"
+  },
+  {
+   "p": "C:\\Users\\Mechrevo\\.openclaw\\identity\\device.json",
+   "size": 416,
+   "mtime": "2026-08-02T07:06:30.572Z"
+  },
+  {
+   "p": "C:\\Users\\Mechrevo\\.openclaw\\openclaw-weixin\\accounts.json",
+   "size": 27,
+   "mtime": "2026-08-09T07:48:13.284Z"
+  },
+  {
+   "p": "C:\\Users\\Mechrevo\\.openclaw\\openclaw.json",
+   "size": 2741,
+   "mtime": "2026-08-09T07:48:14.186Z"
+  },
+  {
+   "p": "C:\\Users\\Mechrevo\\.openclaw\\skill-workshop\\proposals.json",
+   "size": 113,
+   "mtime": "2026-08-02T07:34:26.019Z"
+  },
+  {
+   "p": "C:\\Users\\Mechrevo\\.openclaw\\state\\openclaw.sqlite",
+   "size": 7524352,
+   "mtime": "2026-10-24T17:51:28.901Z"
+  },
+  {
+   "p": "C:\\Users\\Mechrevo\\.openclaw\\tui\\last-session.json",
+   "size": 122,
+   "mtime": "2026-08-02T07:02:57.941Z"
+  },
+  {
+   "p": "C:\\Users\\Mechrevo\\.openclaw\\workspace\\aihot_cn.json",
+   "size": 1188,
+   "mtime": "2026-08-12T00:50:07.220Z"
+  },
+  {
+   "p": "C:\\Users\\Mechrevo\\.openclaw\\workspace\\aihot_fde.json",
+   "size": 5063,
+   "mtime": "2026-08-23T00:40:16.355Z"
+  },
+  {
+   "p": "C:\\Users\\Mechrevo\\.openclaw\\workspace\\aihot_raw.json",
+   "size": 6188,
+   "mtime": "2026-08-25T00:32:41.908Z"
+  },
+  {
+   "p": "C:\\Users\\Mechrevo\\.openclaw\\workspace\\aihot_temp.json",
+   "size": 12964,
+   "mtime": "2026-08-26T00:32:46.221Z"
+  },
+  {
+   "p": "C:\\Users\\Mechrevo\\.openclaw\\workspace\\aihot_tmp.json",
+   "size": 10110,
+   "mtime": "2026-08-20T00:33:02.974Z"
+  },
+  {
+   "p": "C:\\Users\\Mechrevo\\.openclaw\\workspace\\aihot_utf8.json",
+   "size": 2922,
+   "mtime": "2026-08-16T00:33:17.574Z"
+  },
+  {
+   "p": "C:\\Users\\Mechrevo\\.openclaw\\workspace\\aiho_fde.json",
+   "size": 6383,
+   "mtime": "2026-08-17T00:41:06.245Z"
+  },
+  {
+   "p": "C:\\Users\\Mechrevo\\.openclaw\\workspace\\ai_daily.json",
+   "size": 13280,
+   "mtime": "2026-08-28T00:32:50.629Z"
+  },
+  {
+   "p": "C:\\Users\\Mechrevo\\.openclaw\\workspace\\fde_aihot2.json",
+   "size": 200,
+   "mtime": "2026-08-10T00:44:33.603Z"
+  },
+  {
+   "p": "C:\\Users\\Mechrevo\\.openclaw\\workspace\\fde_aihot_cn.json",
+   "size": 206,
+   "mtime": "2026-08-27T00:40:25.732Z"
+  },
+  {
+   "p": "C:\\Users\\Mechrevo\\.openclaw\\workspace\\fde_aihot_de.json",
+   "size": 204,
+   "mtime": "2026-08-27T00:40:32.410Z"
+  },
+  {
+   "p": "C:\\Users\\Mechrevo\\.openclaw\\workspace\\fde_aihot_deploy.json",
+   "size": 200,
+   "mtime": "2026-08-27T00:40:25.656Z"
+  },
+  {
+   "p": "C:\\Users\\Mechrevo\\.openclaw\\workspace\\fde_aihot_fde.json",
+   "size": 188,
+   "mtime": "2026-08-27T00:40:25.659Z"
+  },
+  {
+   "p": "C:\\Users\\Mechrevo\\.openclaw\\workspace\\fde_aihot_qf.json",
+   "size": 197,
+   "mtime": "2026-08-27T00:40:32.432Z"
+  },
+  {
+   "p": "C:\\Users\\Mechrevo\\.openclaw\\workspace\\openclaw-workspace-state.json",
+   "size": 120,
+   "mtime": "2026-08-02T08:56:34.920Z"
+  },
+  {
+   "p": "C:\\Users\\Mechrevo\\.openclaw\\workspace\\schema_dump.json",
+   "size": 2532814,
+   "mtime": "2026-08-03T01:45:29.179Z"
+  },
+  {
+   "p": "C:\\Users\\Mechrevo\\.openclaw\\workspace\\tmp_aihot.json",
+   "size": 12094,
+   "mtime": "2026-08-29T00:32:25.364Z"
+  },
+  {
+   "p": "C:\\Users\\Mechrevo\\.openclaw\\workspace\\tmp_fde.json",
+   "size": 5063,
+   "mtime": "2026-08-25T00:40:24.192Z"
+  },
+  {
+   "p": "C:\\Users\\Mechrevo\\.openclaw\\workspace\\tmp_fde2.json",
+   "size": 1227,
+   "mtime": "2026-08-25T00:40:24.354Z"
+  },
+  {
+   "p": "C:\\Users\\Mechrevo\\.openclaw\\workspace\\tmp_fde_aihot.json",
+   "size": 1503,
+   "mtime": "2026-08-29T00:40:14.259Z"
+  },
+  {
+   "p": "C:\\Users\\Mechrevo\\.openclaw\\workspace\\tmp_fde_aihot2.json",
+   "size": 200,
+   "mtime": "2026-08-29T00:40:14.519Z"
+  },
+  {
+   "p": "C:\\Users\\Mechrevo\\.openclaw\\workspace\\_day67.json",
+   "size": 13389,
+   "mtime": "2026-10-17T18:02:38.174Z"
+  },
+  {
+   "p": "C:\\Users\\Mechrevo\\.openclaw\\workspace\\_day70.json",
+   "size": 15779,
+   "mtime": "2026-10-20T18:03:34.719Z"
+  },
+  {
+   "p": "D:\\hermes\\state\\gateway.lifecycle.json",
+   "size": 118,
+   "mtime": "2026-08-16T12:39:22.279Z"
+  },
+  {
+   "p": "D:\\hermes\\cron\\executions.db",
+   "size": 53248,
+   "mtime": "2026-10-23T19:12:12.733Z"
+  },
+  {
+   "p": "D:\\hermes\\cron\\jobs.json",
+   "size": 4588,
+   "mtime": "2026-10-23T19:03:27.139Z"
+  }
+ ]
+}

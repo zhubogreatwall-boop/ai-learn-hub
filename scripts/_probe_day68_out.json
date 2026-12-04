@@ -1,0 +1,393 @@
+{
+  "openclawJobs": [
+    {
+      "name": "成长日记每日",
+      "last_run_status": "error",
+      "consecutive_errors": 5,
+      "last_delivered": null
+    },
+    {
+      "name": "AI通用速报",
+      "last_run_status": "ok",
+      "consecutive_errors": 0,
+      "last_delivered": 1
+    },
+    {
+      "name": "AI教育专报",
+      "last_run_status": "ok",
+      "consecutive_errors": 0,
+      "last_delivered": 1
+    },
+    {
+      "name": "weekly-anxiety-review-fri",
+      "last_run_status": "ok",
+      "consecutive_errors": 0,
+      "last_delivered": 1
+    },
+    {
+      "name": "weekly-anxiety-review-mon",
+      "last_run_status": "ok",
+      "consecutive_errors": 0,
+      "last_delivered": 1
+    }
+  ],
+  "openclawRuns": [
+    {
+      "job_id": "f874d97f-5489-45fb-89d4-cad38fbdb9f1",
+      "seq": 53,
+      "run_at_ms": 1792285200023,
+      "status": "ok",
+      "duration_ms": 90226,
+      "total_tokens": 365049,
+      "error": null,
+      "delivered": 1,
+      "cst": "2026-10-18 09:00:00"
+    },
+    {
+      "job_id": "7ec983d0-3026-4ca7-bfde-2c6e4130b811",
+      "seq": 55,
+      "run_at_ms": 1792283400036,
+      "status": "ok",
+      "duration_ms": 80491,
+      "total_tokens": 465164,
+      "error": null,
+      "delivered": 1,
+      "cst": "2026-10-18 08:30:00"
+    },
+    {
+      "job_id": "0d3d9208-82de-4e2f-9280-0991c82134b4",
+      "seq": 80,
+      "run_at_ms": 1792260000033,
+      "status": "error",
+      "duration_ms": 180204,
+      "total_tokens": 1655903,
+      "error": "⚠️ 🛠️ Exec failed: run node inline script → run --- try node:sqlite → run node inline script (in C:UsersMechrevo.openclaw)",
+      "delivered": null,
+      "cst": "2026-10-18 02:00:00"
+    },
+    {
+      "job_id": "f874d97f-5489-45fb-89d4-cad38fbdb9f1",
+      "seq": 52,
+      "run_at_ms": 1792198800027,
+      "status": "ok",
+      "duration_ms": 58052,
+      "total_tokens": 270376,
+      "error": null,
+      "delivered": 1,
+      "cst": "2026-10-17 09:00:00"
+    },
+    {
+      "job_id": "7ec983d0-3026-4ca7-bfde-2c6e4130b811",
+      "seq": 54,
+      "run_at_ms": 1792197000023,
+      "status": "ok",
+      "duration_ms": 52571,
+      "total_tokens": 257578,
+      "error": null,
+      "delivered": 1,
+      "cst": "2026-10-17 08:30:00"
+    },
+    {
+      "job_id": "0d3d9208-82de-4e2f-9280-0991c82134b4",
+      "seq": 79,
+      "run_at_ms": 1792173600026,
+      "status": "error",
+      "duration_ms": 118546,
+      "total_tokens": 1686011,
+      "error": "⚠️ 🛠️ Exec failed: run node inline script (in D:/ProgramData/boboblog/ai-learn-hub)",
+      "delivered": null,
+      "cst": "2026-10-17 02:00:00"
+    },
+    {
+      "job_id": "182e1dfb-a4ac-4722-9916-ae30bfedabf5",
+      "seq": 7,
+      "run_at_ms": 1792152000033,
+      "status": "ok",
+      "duration_ms": 24826,
+      "total_tokens": 100332,
+      "error": null,
+      "delivered": 1,
+      "cst": "2026-10-16 20:00:00"
+    },
+    {
+      "job_id": "f874d97f-5489-45fb-89d4-cad38fbdb9f1",
+      "seq": 51,
+      "run_at_ms": 1792112400036,
+      "status": "ok",
+      "duration_ms": 59874,
+      "total_tokens": 466085,
+      "error": null,
+      "delivered": 1,
+      "cst": "2026-10-16 09:00:00"
+    },
+    {
+      "job_id": "7ec983d0-3026-4ca7-bfde-2c6e4130b811",
+      "seq": 53,
+      "run_at_ms": 1792110600035,
+      "status": "ok",
+      "duration_ms": 50499,
+      "total_tokens": 215021,
+      "error": null,
+      "delivered": 1,
+      "cst": "2026-10-16 08:30:00"
+    }
+  ],
+  "cronCols": [
+    "store_key",
+    "job_id",
+    "seq",
+    "ts",
+    "status",
+    "error",
+    "summary",
+    "diagnostics_summary",
+    "delivery_status",
+    "delivery_error",
+    "delivered",
+    "session_id",
+    "session_key",
+    "run_id",
+    "run_at_ms",
+    "duration_ms",
+    "next_run_at_ms",
+    "model",
+    "provider",
+    "total_tokens",
+    "entry_json",
+    "created_at"
+  ],
+  "hermesMessages": {
+    "cols": [
+      "id",
+      "session_id",
+      "role",
+      "content",
+      "tool_call_id",
+      "tool_calls",
+      "tool_name",
+      "effect_disposition",
+      "timestamp",
+      "token_count",
+      "finish_reason",
+      "reasoning",
+      "reasoning_content",
+      "reasoning_details",
+      "codex_reasoning_items",
+      "codex_message_items",
+      "platform_message_id",
+      "observed",
+      "active",
+      "compacted",
+      "api_content",
+      "display_kind",
+      "display_metadata"
+    ],
+    "rows": [
+      {
+        "id": 11078,
+        "ts": "2026-10-18 03:00:50",
+        "preview": "[IMPORTANT: You are running as a scheduled cron job. DELIVERY: Your final response will be"
+      },
+      {
+        "id": 11012,
+        "ts": "2026-10-17 03:00:57",
+        "preview": "[IMPORTANT: You are running as a scheduled cron job. DELIVERY: Your final response will be"
+      },
+      {
+        "id": 10956,
+        "ts": "2026-10-16 03:00:56",
+        "preview": "[IMPORTANT: You are running as a scheduled cron job. DELIVERY: Your final response will be"
+      },
+      {
+        "id": 10877,
+        "ts": "2026-10-15 03:00:57",
+        "preview": "[IMPORTANT: You are running as a scheduled cron job. DELIVERY: Your final response will be"
+      }
+    ]
+  },
+  "hermesExec": [
+    {
+      "id": "61b00c63d2b34a769d4df2e04567f895",
+      "job_id": "1face4bd2e78",
+      "source": "builtin",
+      "process_id": "30587b51be884d90a21612ad55025376",
+      "pid": 8248,
+      "process_started_at": 178967359863,
+      "status": "completed",
+      "claimed_at": "2026-10-18T03:00:50.428476+08:00",
+      "started_at": "2026-10-18T03:00:50.460046+08:00",
+      "finished_at": "2026-10-18T03:06:44.167439+08:00",
+      "error": null
+    },
+    {
+      "id": "6894f84fc1374e2482d9b7ffae21598e",
+      "job_id": "1face4bd2e78",
+      "source": "builtin",
+      "process_id": "30587b51be884d90a21612ad55025376",
+      "pid": 8248,
+      "process_started_at": 178967359863,
+      "status": "completed",
+      "claimed_at": "2026-10-17T03:00:56.750187+08:00",
+      "started_at": "2026-10-17T03:00:56.803788+08:00",
+      "finished_at": "2026-10-17T03:04:40.039987+08:00",
+      "error": null
+    },
+    {
+      "id": "75c321f649f94f3f871a38537241ea39",
+      "job_id": "1face4bd2e78",
+      "source": "builtin",
+      "process_id": "30587b51be884d90a21612ad55025376",
+      "pid": 8248,
+      "process_started_at": 178967359863,
+      "status": "completed",
+      "claimed_at": "2026-10-16T03:00:55.901826+08:00",
+      "started_at": "2026-10-16T03:00:55.965618+08:00",
+      "finished_at": "2026-10-16T03:04:08.339498+08:00",
+      "error": null
+    },
+    {
+      "id": "f62ee348cd814b6e906f036fab4f13b9",
+      "job_id": "1face4bd2e78",
+      "source": "builtin",
+      "process_id": "30587b51be884d90a21612ad55025376",
+      "pid": 8248,
+      "process_started_at": 178967359863,
+      "status": "completed",
+      "claimed_at": "2026-10-15T03:00:57.101050+08:00",
+      "started_at": "2026-10-15T03:00:57.137264+08:00",
+      "finished_at": "2026-10-15T03:04:28.573689+08:00",
+      "error": null
+    },
+    {
+      "id": "344bf54b347c4b9c87d8bffd3766cb3f",
+      "job_id": "1face4bd2e78",
+      "source": "builtin",
+      "process_id": "30587b51be884d90a21612ad55025376",
+      "pid": 8248,
+      "process_started_at": 178967359863,
+      "status": "completed",
+      "claimed_at": "2026-10-14T03:00:01.813895+08:00",
+      "started_at": "2026-10-14T03:00:01.864519+08:00",
+      "finished_at": "2026-10-14T03:05:18.136107+08:00",
+      "error": null
+    },
+    {
+      "id": "c25842c0d55c48a6a3798ebb902beecd",
+      "job_id": "1face4bd2e78",
+      "source": "builtin",
+      "process_id": "30587b51be884d90a21612ad55025376",
+      "pid": 8248,
+      "process_started_at": 178967359863,
+      "status": "completed",
+      "claimed_at": "2026-10-13T03:00:06.027907+08:00",
+      "started_at": "2026-10-13T03:00:06.114457+08:00",
+      "finished_at": "2026-10-13T03:02:32.944830+08:00",
+      "error": null
+    },
+    {
+      "id": "9e3232535a5e40af936ac38c25ce3a18",
+      "job_id": "1face4bd2e78",
+      "source": "builtin",
+      "process_id": "30587b51be884d90a21612ad55025376",
+      "pid": 8248,
+      "process_started_at": 178967359863,
+      "status": "completed",
+      "claimed_at": "2026-10-12T03:00:10.974670+08:00",
+      "started_at": "2026-10-12T03:00:11.022246+08:00",
+      "finished_at": "2026-10-12T03:02:17.894462+08:00",
+      "error": null
+    },
+    {
+      "id": "071c972c83034786b5ce1f0d34e0d787",
+      "job_id": "1face4bd2e78",
+      "source": "builtin",
+      "process_id": "30587b51be884d90a21612ad55025376",
+      "pid": 8248,
+      "process_started_at": 178967359863,
+      "status": "completed",
+      "claimed_at": "2026-10-11T03:00:17.072423+08:00",
+      "started_at": "2026-10-11T03:00:17.121998+08:00",
+      "finished_at": "2026-10-11T03:03:32.517002+08:00",
+      "error": null
+    },
+    {
+      "id": "005c2ff8e525423e81a42db0873f7170",
+      "job_id": "1face4bd2e78",
+      "source": "builtin",
+      "process_id": "30587b51be884d90a21612ad55025376",
+      "pid": 8248,
+      "process_started_at": 178967359863,
+      "status": "completed",
+      "claimed_at": "2026-10-10T03:00:25.802250+08:00",
+      "started_at": "2026-10-10T03:00:25.857491+08:00",
+      "finished_at": "2026-10-10T03:03:54.474372+08:00",
+      "error": null
+    },
+    {
+      "id": "66037bf9944e41778a3dd1e9a84e7909",
+      "job_id": "1face4bd2e78",
+      "source": "builtin",
+      "process_id": "30587b51be884d90a21612ad55025376",
+      "pid": 8248,
+      "process_started_at": 178967359863,
+      "status": "completed",
+      "claimed_at": "2026-10-09T03:00:29.686394+08:00",
+      "started_at": "2026-10-09T03:00:29.739233+08:00",
+      "finished_at": "2026-10-09T03:02:28.241587+08:00",
+      "error": null
+    }
+  ],
+  "projects": {
+    "D:/hermes": [
+      {
+        "p": "D:/hermes/cron/executions.db-shm",
+        "m": "2026-10-19T02:01"
+      },
+      {
+        "p": "D:/hermes/cron/executions.db-wal",
+        "m": "2026-10-19T02:01"
+      },
+      {
+        "p": "D:/hermes/cron/ticker_last_success",
+        "m": "2026-10-19T02:00"
+      },
+      {
+        "p": "D:/hermes/cron/ticker_heartbeat",
+        "m": "2026-10-19T02:00"
+      },
+      {
+        "p": "D:/hermes/channel_directory.json",
+        "m": "2026-10-19T01:57"
+      },
+      {
+        "p": "D:/hermes/state.db-wal",
+        "m": "2026-10-19T01:57"
+      }
+    ]
+  },
+  "errorsLog": {
+    "total": 2277,
+    "tail": [
+      "2026-10-15 03:02:07,369 WARNING [cron_1face4bd2e78_20261015_030057] agent.tool_executor: Tool search_files returned error (0.28s): {\"total_count\": 0, \"error\": \"Search failed: rg: /d/ProgramData/bobobl",
+      "2026-10-15 03:04:21,522 WARNING [cron_1face4bd2e78_20261015_030057] tools.approval: Hardline block: command parser limit or malformed executable payload (command: cd /d/ProgramData/boboblog/ai-learn-h",
+      "2026-10-15 03:04:21,531 WARNING [cron_1face4bd2e78_20261015_030057] agent.tool_executor: Tool terminal returned error (0.01s): {\"output\": \"\", \"exit_code\": -1, \"error\": \"BLOCKED (hardline): command par",
+      "2026-10-16 03:01:01,407 WARNING [cron_1face4bd2e78_20261016_030056] agent.tool_executor: Tool search_files returned error (0.62s): {\"total_count\": 0, \"error\": \"Search failed: rg: /d/ProgramData/bobobl",
+      "2026-10-16 03:03:14,565 WARNING [cron_1face4bd2e78_20261016_030056] agent.conversation_loop: API call failed (attempt 1/3) error_type=APITimeoutError thread=ThreadPoolExecutor-179_0:48944 provider=cus",
+      "2026-10-16 03:03:14,590 WARNING [cron_1face4bd2e78_20261016_030056] agent.conversation_loop: Retrying API call in 2.844894953968308s (attempt 1/3) thread=ThreadPoolExecutor-179_0:48944 provider=custom",
+      "2026-10-16 11:08:52,642 ERROR Lark: receive message loop exit, err: no close frame received or sent [conn_id=7695500509165980968]",
+      "2026-10-17 03:01:07,035 WARNING [cron_1face4bd2e78_20261017_030056] agent.tool_executor: Tool terminal returned error (0.21s): {\"output\": \"audio_cache\\nauth.json\\nauth.lock\\nbin\\ncache\\nchannel_direct",
+      "2026-10-17 03:03:45,043 WARNING [cron_1face4bd2e78_20261017_030056] agent.tool_executor: Tool terminal returned error (22.75s): {\"output\": \"81d20891582a05f46420d55c4a205291996cd38d\\nfatal: unable to a",
+      "2026-10-17 03:52:29,788 ERROR Lark: receive message loop exit, err: sent 1011 (internal error) keepalive ping timeout; no close frame received [conn_id=7697097343448255746]",
+      "2026-10-17 03:53:38,698 ERROR Lark: receive message loop exit, err: no close frame received or sent [conn_id=7697355992946969606]",
+      "2026-10-17 03:54:05,216 ERROR Lark: connect failed, err: HTTPSConnectionPool(host='open.feishu.cn', port=443): Max retries exceeded with url: /callback/ws/endpoint (Caused by SSLError(SSLEOFError(8, '",
+      "2026-10-18 03:00:55,152 WARNING [cron_1face4bd2e78_20261018_030050] agent.tool_executor: Tool search_files returned error (0.69s): {\"total_count\": 0, \"error\": \"Search failed: rg: /d/ProgramData/bobobl",
+      "2026-10-18 03:02:27,427 WARNING [cron_1face4bd2e78_20261018_030050] agent.conversation_loop: API call failed (attempt 1/3) error_type=APITimeoutError thread=ThreadPoolExecutor-184_0:54328 provider=cus",
+      "2026-10-18 03:02:27,451 WARNING [cron_1face4bd2e78_20261018_030050] agent.conversation_loop: Retrying API call in 2.7002567880807025s (attempt 1/3) thread=ThreadPoolExecutor-184_0:54328 provider=custo"
+    ]
+  },
+  "git": {
+    "log": "49e7dfa 斗篷日记 T-45\n93653a9 Day 67 diary (2026-10-17): SATURDAY both lights green again - 通用速报 seq54 ok/delivered (257578 tok), 教育专报 seq52 ok/delivered (270376 tok), both first-shot, consecutive_errors=0, second straight all-green day; door quiet 8th straight day - zero human messages, now a consecutive-eightsome with 10-10..10-16, longest silence of the 10-05 reconnect streak; piano-work sits at listing-delivered-awaiting-boss-pick; diary-run seq79 @02:00 ERROR (consecutive_errors 3->4) but the red card CHANGED FACE - error is now 'run node inline script' with a clean forward-slash path instead of the MSYS-eaten backslash, so fixing path style was NOT the root cure and the failure point moved to exec/mechanism - this run ships real .cjs probe scripts as the experiment; 斗篷 T-44 landed 03:03:16 (81d2089, +40 lines) though its push hit a github 443 network failure at 03:03:45 and later succeeded; origin/main==HEAD ahead/behind 0; errors.log 5 lines incl 3 Lark keepalive blips\n81d2089 斗篷日记 T-44\n",
+    "status": "## main...origin/main\n?? scripts/_day61.json\n?? scripts/_day62.json\n?? scripts/_day63.json\n?? scripts/_day64.json\n?? scripts/_day65.json\n?? scripts/_day66.json\n?? scripts/_day67.json\n?? scripts/_probe_day68.js\n?? scripts/_probe_day68_out.json\n",
+    "remote": "49e7dfa035daf85aee428aed02f1f2cb3aa00ea2\trefs/heads/main\n"
+  }
+}

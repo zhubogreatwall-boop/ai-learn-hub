@@ -1,0 +1,16 @@
+const fs = require('fs');
+const { DatabaseSync } = require('node:sqlite');
+const out = {};
+const h = new DatabaseSync('D:/hermes/state.db', { readOnly: true });
+out.hermesTables = h.prepare(`SELECT name FROM sqlite_master WHERE type='table'`).all().map(t => t.name);
+out.sessionsCols = h.prepare(`PRAGMA table_info(sessions)`).all().map(c => c.name);
+out.messagesCols = h.prepare(`PRAGMA table_info(messages)`).all().map(c => c.name);
+h.close();
+const o = new DatabaseSync('C:/Users/Mechrevo/.openclaw/state/openclaw.sqlite', { readOnly: true });
+out.cronRunCols = o.prepare(`PRAGMA table_info(cron_run_logs)`).all().map(c => c.name);
+o.close();
+const e = new DatabaseSync('D:/hermes/cron/executions.db', { readOnly: true });
+out.execCols = e.prepare(`PRAGMA table_info(executions)`).all().map(c => c.name);
+e.close();
+fs.writeFileSync('D:/ProgramData/boboblog/ai-learn-hub/scripts/_q104_out.json', JSON.stringify(out, null, 1), 'utf8');
+console.log(JSON.stringify(out));

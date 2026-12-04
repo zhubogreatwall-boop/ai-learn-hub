@@ -1,0 +1,207 @@
+{
+ "delivery": [
+  {
+   "obligation_id": "5d9d000a8ee018a7702a0a05",
+   "session_key": "agent:main:feishu:dm:oc_49762675b5d266c45cc3743c258f61d0",
+   "platform": "feishu",
+   "state": "delivered",
+   "attempts": 0,
+   "created_at": 1792454071.5657842,
+   "updated_at": 1792454072.1974192,
+   "owner_pid": 8248,
+   "last_error": null
+  },
+  {
+   "obligation_id": "ad7681b15cee9fb76653ccfb",
+   "session_key": "agent:main:feishu:dm:oc_49762675b5d266c45cc3743c258f61d0",
+   "platform": "feishu",
+   "state": "delivered",
+   "attempts": 0,
+   "created_at": 1792427400.991484,
+   "updated_at": 1792427401.5801125,
+   "owner_pid": 8248,
+   "last_error": null
+  },
+  {
+   "obligation_id": "679900d116e5246868cabdc8",
+   "session_key": "agent:main:feishu:dm:oc_49762675b5d266c45cc3743c258f61d0",
+   "platform": "feishu",
+   "state": "delivered",
+   "attempts": 0,
+   "created_at": 1792427175.9925075,
+   "updated_at": 1792427176.6682794,
+   "owner_pid": 8248,
+   "last_error": null
+  },
+  {
+   "obligation_id": "a4c3d2dbe0ba71755bb1016d",
+   "session_key": "agent:main:feishu:dm:oc_49762675b5d266c45cc3743c258f61d0",
+   "platform": "feishu",
+   "state": "delivered",
+   "attempts": 0,
+   "created_at": 1792425573.2702212,
+   "updated_at": 1792425573.9178786,
+   "owner_pid": 8248,
+   "last_error": null
+  },
+  {
+   "obligation_id": "bfb27152aeb60c864627d9a5",
+   "session_key": "agent:main:feishu:dm:oc_49762675b5d266c45cc3743c258f61d0",
+   "platform": "feishu",
+   "state": "delivered",
+   "attempts": 0,
+   "created_at": 1792425470.3790133,
+   "updated_at": 1792425471.0318558,
+   "owner_pid": 8248,
+   "last_error": null
+  },
+  {
+   "obligation_id": "50ab9a309cff61280206f31d",
+   "session_key": "agent:main:feishu:dm:oc_49762675b5d266c45cc3743c258f61d0",
+   "platform": "feishu",
+   "state": "delivered",
+   "attempts": 0,
+   "created_at": 1792425431.2511725,
+   "updated_at": 1792425431.8688123,
+   "owner_pid": 8248,
+   "last_error": null
+  },
+  {
+   "obligation_id": "afb74b51a2a3657d359f00e0",
+   "session_key": "agent:main:feishu:dm:oc_49762675b5d266c45cc3743c258f61d0",
+   "platform": "feishu",
+   "state": "delivered",
+   "attempts": 0,
+   "created_at": 1792422166.615043,
+   "updated_at": 1792422167.2710464,
+   "owner_pid": 8248,
+   "last_error": null
+  },
+  {
+   "obligation_id": "5f2b31bb23cafd57da05a91a",
+   "session_key": "agent:main:feishu:dm:oc_49762675b5d266c45cc3743c258f61d0",
+   "platform": "feishu",
+   "state": "delivered",
+   "attempts": 0,
+   "created_at": 1792398642.9159994,
+   "updated_at": 1792398643.85152,
+   "owner_pid": 8248,
+   "last_error": null
+  },
+  {
+   "obligation_id": "31ad564ad2fb7b6e0b790af9",
+   "session_key": "agent:main:feishu:dm:oc_49762675b5d266c45cc3743c258f61d0",
+   "platform": "feishu",
+   "state": "delivered",
+   "attempts": 0,
+   "created_at": 1792397971.421473,
+   "updated_at": 1792397972.2685735,
+   "owner_pid": 8248,
+   "last_error": null
+  },
+  {
+   "obligation_id": "935e30e43a9f6a5b0f2aaa4c",
+   "session_key": "agent:main:feishu:dm:oc_49762675b5d266c45cc3743c258f61d0",
+   "platform": "feishu",
+   "state": "delivered",
+   "attempts": 0,
+   "created_at": 1792397885.998808,
+   "updated_at": 1792397886.8419533,
+   "owner_pid": 8248,
+   "last_error": null
+  }
+ ],
+ "async": [
+  {
+   "delegation_id": "deleg_adfdb6a4",
+   "origin_session": "agent:main:feishu:dm:oc_49762675b5d266c45cc3743c258f61d0",
+   "state": "completed",
+   "dispatched_at": 1791389946.6531954,
+   "completed_at": 1791390924.9188735,
+   "delivery_state": "delivered",
+   "delivery_attempts": 1,
+   "delivered_at": 1791390926.7087302,
+   "owner_pid": 8248
+  },
+  {
+   "delegation_id": "deleg_acfb0d54",
+   "origin_session": "agent:main:feishu:dm:oc_49762675b5d266c45cc3743c258f61d0",
+   "state": "completed",
+   "dispatched_at": 1791389676.0412292,
+   "completed_at": 1791389938.3358846,
+   "delivery_state": "delivered",
+   "delivery_attempts": 1,
+   "delivered_at": 1791389939.2976086,
+   "owner_pid": 8248
+  },
+  {
+   "delegation_id": "deleg_7fdbeab3",
+   "origin_session": "agent:main:feishu:dm:oc_49762675b5d266c45cc3743c258f61d0",
+   "state": "completed",
+   "dispatched_at": 1791389489.1657898,
+   "completed_at": 1791389665.472529,
+   "delivery_state": "delivered",
+   "delivery_attempts": 1,
+   "delivered_at": 1791389665.938093,
+   "owner_pid": 8248
+  },
+  {
+   "delegation_id": "deleg_8cd6c842",
+   "origin_session": "agent:main:feishu:dm:oc_49762675b5d266c45cc3743c258f61d0",
+   "state": "completed",
+   "dispatched_at": 1791388698.8374987,
+   "completed_at": 1791389478.6776278,
+   "delivery_state": "delivered",
+   "delivery_attempts": 1,
+   "delivered_at": 1791389478.9011946,
+   "owner_pid": 8248
+  },
+  {
+   "delegation_id": "deleg_662f5f35",
+   "origin_session": "agent:main:feishu:dm:oc_49762675b5d266c45cc3743c258f61d0",
+   "state": "completed",
+   "dispatched_at": 1791388522.171941,
+   "completed_at": 1791388688.9145133,
+   "delivery_state": "delivered",
+   "delivery_attempts": 1,
+   "delivered_at": 1791388690.5595584,
+   "owner_pid": 8248
+  },
+  {
+   "delegation_id": "deleg_40c2d808",
+   "origin_session": "agent:main:feishu:dm:oc_49762675b5d266c45cc3743c258f61d0",
+   "state": "completed",
+   "dispatched_at": 1791388338.9532468,
+   "completed_at": 1791388511.3930428,
+   "delivery_state": "delivered",
+   "delivery_attempts": 1,
+   "delivered_at": 1791388511.5710957,
+   "owner_pid": 8248
+  },
+  {
+   "delegation_id": "deleg_41492d62",
+   "origin_session": "agent:main:feishu:dm:oc_49762675b5d266c45cc3743c258f61d0",
+   "state": "completed",
+   "dispatched_at": 1791384618.069691,
+   "completed_at": 1791384652.3756511,
+   "delivery_state": "delivered",
+   "delivery_attempts": 1,
+   "delivered_at": 1791384653.1716323,
+   "owner_pid": 8248
+  }
+ ],
+ "meta": [
+  {
+   "key": "ghost_session_prune_v1",
+   "value": "1"
+  },
+  {
+   "key": "orphaned_compression_finalize_v1",
+   "value": "1"
+  },
+  {
+   "key": "fts_optimize_available",
+   "value": "1"
+  }
+ ]
+}

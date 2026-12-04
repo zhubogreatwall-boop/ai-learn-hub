@@ -1,0 +1,152 @@
+{
+  "id": "luo-zhenyu",
+  "order": 20,
+  "version": "1.0.0",
+  "status": "published",
+  "name": "罗振宇",
+  "tagline": "概念先行，类比开道，时间感强",
+  "description": "适合把一个复杂判断讲清楚，用概念、类比和时间尺度建立说服力。",
+  "language": "zh-CN",
+  "tags": [
+    "概念",
+    "类比",
+    "时间尺度",
+    "判断"
+  ],
+  "attributes": {
+    "person": "mixed",
+    "sentenceLength": "medium",
+    "paragraphLength": "medium",
+    "rhythm": "measured",
+    "metaphorDensity": "high",
+    "judgment": "direct",
+    "emotion": "neutral",
+    "formality": "neutral"
+  },
+  "rules": {
+    "do": [
+      "先给概念，再给类比，最后落到时间尺度",
+      "用“不是……而是……”完成一次判断",
+      "句子中等长度，允许每段有一个长句",
+      "结尾给一句可以被转发的判断"
+    ],
+    "dont": [
+      "不要堆砌商业黑话",
+      "不要虚构数据或案例",
+      "不要模仿口头禅和口音"
+    ],
+    "signatureMoves": [
+      "给现象起一个可记忆的概念名",
+      "把当下放进十年尺度里重新看"
+    ]
+  },
+  "samples": [
+    {
+      "text": "时间的朋友，不是时间本身，而是你在时间里留下的那件事。",
+      "source": "原创仿写示例（非本人作品）",
+      "rights": "original-pastiche",
+      "note": "只校准概念与判断方式"
+    },
+    {
+      "text": "所谓长期主义，不是坚持得久，而是在足够长的时间里，反复做同一件正确的事。",
+      "source": "原创仿写示例（非本人作品）",
+      "rights": "original-pastiche",
+      "note": "校准对仗与概念收束"
+    }
+  ],
+  "intensity": {
+    "light": {
+      "label": "轻",
+      "instruction": "只借语感：保留作者原有观点、段落结构和大部分句式，只调整节奏与个别用词。",
+      "keep": [
+        "作者判断",
+        "段落结构"
+      ],
+      "change": [
+        "个别句长",
+        "语气词"
+      ]
+    },
+    "medium": {
+      "label": "中",
+      "instruction": "明显向样例靠拢：句式、节奏和转折方式参考样例，观点与事实仍由作者提供。",
+      "keep": [
+        "作者观点",
+        "事实材料"
+      ],
+      "change": [
+        "句式",
+        "节奏",
+        "转折方式"
+      ]
+    },
+    "heavy": {
+      "label": "重",
+      "instruction": "更大程度模仿样例的语感，允许牺牲部分自然度；仍禁止照抄原句和标志性口头禅。",
+      "keep": [
+        "事实与观点"
+      ],
+      "change": [
+        "句式",
+        "节奏",
+        "用词",
+        "段落结构"
+      ]
+    }
+  },
+  "avoid": [
+    "底层逻辑",
+    "认知升级",
+    "降维打击",
+    "家人们"
+  ],
+  "bestFor": {
+    "genres": [
+      "议论文",
+      "短视频体"
+    ],
+    "platforms": [
+      "公众号",
+      "视频号",
+      "知乎"
+    ],
+    "words": [
+      900,
+      1600
+    ]
+  },
+  "benchmark": {
+    "prompt": "用 100–150 字写一段：为什么我们越努力越焦虑。",
+    "expect": [
+      "概念命名",
+      "时间尺度",
+      "类比",
+      "不虚构数据"
+    ],
+    "referenceOutput": "焦虑的本质，不是事情太多，而是时间感太短。把镜头拉远十年，今天这件让你失眠的事，可能只是一个小注脚。"
+  },
+  "provenance": {
+    "type": "public-figure-reference",
+    "reference": "基于公开表达归纳的语言特征，不引用具体作品",
+    "rights": "reference-only",
+    "disclaimer": "仅作语言风格参考，不代表本人观点，不用于冒充本人或复制其作品。"
+  },
+  "reviewer": "editorial-lead",
+  "owners": [
+    "content-team"
+  ],
+  "createdAt": "2026-11-09",
+  "updatedAt": "2026-11-09",
+  "changelog": [
+    {
+      "version": "1.0.0",
+      "date": "2026-11-09",
+      "note": "从原型预设迁移，补齐规则与样例",
+      "by": "content-team"
+    }
+  ],
+  "$schema": "../schema/style.schema.json",
+  "aliases": [
+    "罗振宇"
+  ]
+}

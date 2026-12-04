@@ -1,0 +1,12 @@
+const fs = require('fs');
+const { DatabaseSync } = require('node:sqlite');
+const db = new DatabaseSync('C:/Users/Mechrevo/.openclaw/state/openclaw.sqlite', { readOnly: true });
+const s = new Date('2026-10-22T00:00:00+08:00').getTime();
+const e = new Date('2026-10-23T00:00:00+08:00').getTime();
+const out = {};
+out.runs = db.prepare(`SELECT job_id, seq, status, run_at_ms, duration_ms, total_tokens, delivered, delivery_status, substr(coalesce(error,''),1,400) err FROM cron_run_logs WHERE run_at_ms >= ? AND run_at_ms < ? ORDER BY run_at_ms`).all(s, e);
+out.jobs = db.prepare(`SELECT job_id, name, enabled, consecutive_errors, last_run_status, last_error, next_run_at_ms, last_run_at_ms, last_duration_ms FROM cron_jobs`).all();
+out.recent = db.prepare(`SELECT job_id, seq, status, run_at_ms, duration_ms, total_tokens, delivered, substr(coalesce(error,''),1,250) err FROM cron_run_logs ORDER BY run_at_ms DESC LIMIT 16`).all();
+db.close();
+fs.writeFileSync('D:/ProgramData/boboblog/ai-learn-hub/scripts/_q103_out.json', JSON.stringify(out, null, 1), 'utf8');
+console.log('ok');

@@ -1,0 +1,11 @@
+const fs = require('fs');
+const { DatabaseSync } = require('node:sqlite');
+const db = new DatabaseSync('D:/hermes/state.db', { readOnly: true });
+const tables = db.prepare("SELECT name FROM sqlite_master WHERE type='table'").all().map(t => t.name);
+console.log('tables', tables.join(','));
+let s = fs.readFileSync('app/data/ideas.ts', 'utf8');
+const recs = s.match(/id: "rec/g);
+console.log('ideas.ts bytes', s.length, 'rec ids', recs ? recs.length : 0);
+const tags = {};
+for (const m of s.matchAll(/tag: "([^"]+)"/g)) tags[m[1]] = (tags[m[1]] || 0) + 1;
+console.log('tags', JSON.stringify(tags));

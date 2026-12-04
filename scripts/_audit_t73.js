@@ -1,0 +1,11 @@
+const fs = require('fs');
+const s = fs.readFileSync('D:/ProgramData/boboblog/ai-learn-hub/app/data/diary.ts', 'utf8');
+const ts = [...s.matchAll(/day: "(?:斗篷 )?T-(\d+)"/g)].map(m => +m[1]);
+const days = [...s.matchAll(/day: "(Day \d+)"/g)].map(m => +m[1].split(' ')[1]);
+const all = [...s.matchAll(/day: "([^"]+)"/g)].map(m => m[1]);
+const mx = Math.max(...ts);
+const missing = Array.from({ length: mx }, (_, i) => i + 1).filter(n => !ts.includes(n));
+const dup = all.filter((v, i) => all.indexOf(v) !== i);
+const dmx = Math.max(...days);
+const dmiss = Array.from({ length: dmx }, (_, i) => i + 1).filter(n => !days.includes(n));
+console.log(JSON.stringify({ total: all.length, Tcount: ts.length, Tmax: mx, Tmissing: missing, Daycount: days.length, Daymax: dmx, Daymissing: dmiss, dups: dup }));

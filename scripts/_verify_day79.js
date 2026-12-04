@@ -1,0 +1,10 @@
+const fs = require('fs');
+const p = '.next/server/app/daily/2026-10-29.html';
+const html = fs.readFileSync(p, 'utf8');
+const h1s = [...html.matchAll(/<h1[^>]*>([\s\S]*?)<\/h1>/g)].map(m => m[1].replace(/<[^>]+>/g, '').trim());
+console.log('size', fs.statSync(p).size);
+console.log('h1 count', h1s.length);
+h1s.forEach(h => console.log('  h1:', h));
+['Day 78', '24 处日期倒挂', '被咨询的前辈', '439 行', '大帽的小记', '001-需求反复与工具碎片化'].forEach(k => console.log(k, '=>', html.includes(k)));
+const p30 = '.next/server/app/daily/2026-10-30.html';
+console.log('2026-10-30 page exists?', fs.existsSync(p30));

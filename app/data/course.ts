@@ -110,6 +110,7 @@ export interface SeriesLesson {
   summary: string; // 一句话简介
   status: "ready" | "pending"; // 已更新 / 待更新
   file?: string; // html 类型讲次的静态文件名（放 public/course/<系列>/ 下）
+  md?: string; // md 类型讲次的文件名（放 content/notes/ 下，不带 .md）
 }
 
 export interface CourseSeries {
@@ -117,7 +118,7 @@ export interface CourseSeries {
   title: string;
   desc: string;
   meta: string;
-  kind: "blocks" | "html"; // 讲次内容形式：图文块 / 静态 HTML
+  kind: "blocks" | "html" | "md"; // 讲次内容形式：图文块 / 静态 HTML / Markdown 笔记
   lessons: SeriesLesson[];
 }
 
@@ -158,6 +159,76 @@ export const courseSeries: CourseSeries[] = [
         summary: "",
         status: "pending" as const,
       })),
+    ],
+  },
+  {
+    id: "workbuddy",
+    title: "WorkBuddy 一周入门（AI Agent 实操）",
+    desc: "国产 AI Agent 的 7 课拆解：安装、三栏界面、三种工作模式、多模态、专家/专家团、技能与连接器；附积分成本与安全边界。",
+    meta: "工具 · Agent · 7 讲",
+    kind: "md",
+    lessons: [
+      {
+        no: "01",
+        title: "认识与安装：它是什么、怎么装、第一个实战",
+        summary:
+          "定位=Codex 的国内易用版；三栏界面；整理文件夹耗 9 积分；权限里别开「完全访问」。",
+        status: "ready",
+        md: "workbuddy-01",
+      },
+      {
+        no: "02",
+        title: "三种工作模式：Ask / 执行 / 计划",
+        summary: "",
+        status: "pending",
+      },
+      {
+        no: "03",
+        title: "多模态：文档、PPT、图片、视频",
+        summary: "",
+        status: "pending",
+      },
+      {
+        no: "04",
+        title: "专家与专家团",
+        summary: "",
+        status: "pending",
+      },
+      {
+        no: "05",
+        title: "技能 Skill 与调用方式",
+        summary: "",
+        status: "pending",
+      },
+      {
+        no: "06",
+        title: "连接器：授权接邮箱、企微",
+        summary: "",
+        status: "pending",
+      },
+      {
+        no: "07",
+        title: "综合实战与边界",
+        summary: "",
+        status: "pending",
+      },
+    ],
+  },
+  {
+    id: "solo-company",
+    title: "一人公司 · AI 多机协作（实战观察）",
+    desc: "一个人同时推进 4 个项目怎么做到？核心不是 AI 更快，而是把串行改成并行：把重活派给另一台电脑上的 AI，人只负责派活与验收。",
+    meta: "一人公司 · 协作 · 实战",
+    kind: "md",
+    lessons: [
+      {
+        no: "01",
+        title: "一人跑 4 个项目：设备互联与派活/验收分工",
+        summary:
+          "渲染占满机器 → 把重活派到第二台电脑的 Agent；三步配对；比远程桌面省的是上下文切换；门槛与局限。",
+        status: "ready",
+        md: "solo-01",
+      },
     ],
   },
 ];

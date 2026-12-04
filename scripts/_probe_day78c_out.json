@@ -1,0 +1,104 @@
+{
+ "window": {
+  "start": 1792857600,
+  "end": 1792944000
+ },
+ "by_role": [
+  {
+   "role": "assistant",
+   "c": 25
+  },
+  {
+   "role": "tool",
+   "c": 28
+  },
+  {
+   "role": "user",
+   "c": 1
+  }
+ ],
+ "sessions": [
+  {
+   "id": "cron_1face4bd2e78_20261025_030045",
+   "started_at": 1792868449.5995054,
+   "ended_at": 1792868645.6146362,
+   "end_reason": "cron_complete",
+   "message_count": 54,
+   "tool_call_count": 28,
+   "input_tokens": 35409,
+   "output_tokens": 17360,
+   "cache_read_tokens": 791168,
+   "reasoning_tokens": 9869,
+   "api_call_count": 25
+  }
+ ],
+ "user_msgs": [
+  {
+   "id": 11691,
+   "session_id": "cron_1face4bd2e78_20261025_030045",
+   "timestamp": 1792868449.613489,
+   "c": "[IMPORTANT: You are running as a scheduled cron job. DELIVERY: Your final response will be automatically delivered to the user — do NOT use send_message or try to deliver the output yourself. Just pro",
+   "platform_message_id": null,
+   "observed": 0
+  }
+ ],
+ "first_last": [
+  {
+   "mn": 1792868449.613489,
+   "mx": 1792868645.6021261,
+   "c": 54
+  }
+ ],
+ "last_human": [
+  {
+   "id": 11417,
+   "session_id": "20260810_171619_9b2506ba",
+   "timestamp": 1792454026.57193,
+   "c": "你知道rea么，最近比较火，逆向工程"
+  },
+  {
+   "id": 11319,
+   "session_id": "20260810_171619_9b2506ba",
+   "timestamp": 1792427227.576066,
+   "c": "C"
+  },
+  {
+   "id": 11309,
+   "session_id": "20260810_171619_9b2506ba",
+   "timestamp": 1792427127.986053,
+   "c": "可以试下"
+  }
+ ],
+ "last_human_any": [
+  {
+   "id": 11691,
+   "session_id": "cron_1face4bd2e78_20261025_030045",
+   "timestamp": 1792868449.613489,
+   "c": "[IMPORTANT: You are running as a scheduled cron job. DELIVERY: Your final response will be automatically delivered to the user — do NOT use send_message or try "
+  },
+  {
+   "id": 11614,
+   "session_id": "cron_1face4bd2e78_20261024_030016",
+   "timestamp": 1792782016.5072541,
+   "c": "[IMPORTANT: You are running as a scheduled cron job. DELIVERY: Your final response will be automatically delivered to the user — do NOT use send_message or try "
+  },
+  {
+   "id": 11542,
+   "session_id": "cron_1face4bd2e78_20261023_030021",
+   "timestamp": 1792695622.0663064,
+   "c": "[IMPORTANT: You are running as a scheduled cron job. DELIVERY: Your final response will be automatically delivered to the user — do NOT use send_message or try "
+  },
+  {
+   "id": 11487,
+   "session_id": "cron_1face4bd2e78_20261022_030028",
+   "timestamp": 1792609229.1449277,
+   "c": "[IMPORTANT: You are running as a scheduled cron job. DELIVERY: Your final response will be automatically delivered to the user — do NOT use send_message or try "
+  },
+  {
+   "id": 11427,
+   "session_id": "cron_1face4bd2e78_20261021_030034",
+   "timestamp": 1792522835.6022387,
+   "c": "[IMPORTANT: You are running as a scheduled cron job. DELIVERY: Your final response will be automatically delivered to the user — do NOT use send_message or try "
+  }
+ ]
+}

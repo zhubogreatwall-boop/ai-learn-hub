@@ -1,0 +1,1290 @@
+{
+ "groups": [
+  {
+   "id": "ning",
+   "name": "宁 国 府",
+   "x": 36,
+   "y": 64,
+   "w": 244,
+   "h": 440
+  },
+  {
+   "id": "rong1",
+   "name": "荣国府 · 长房",
+   "x": 304,
+   "y": 64,
+   "w": 244,
+   "h": 440
+  },
+  {
+   "id": "rong2",
+   "name": "荣国府 · 二房",
+   "x": 572,
+   "y": 64,
+   "w": 340,
+   "h": 360
+  },
+  {
+   "id": "yinqin",
+   "name": "姻 亲 · 四 家 族",
+   "x": 936,
+   "y": 64,
+   "w": 344,
+   "h": 440
+  },
+  {
+   "id": "nu",
+   "name": "丫 鬟 仆 役",
+   "x": 36,
+   "y": 544,
+   "w": 716,
+   "h": 230
+  },
+  {
+   "id": "fangwai",
+   "name": "方 外 · 亲 友",
+   "x": 776,
+   "y": 544,
+   "w": 628,
+   "h": 230
+  }
+ ],
+ "nodes": [
+  {
+   "id": "s_yan",
+   "name": "贾演",
+   "g": "ning",
+   "x": 64,
+   "y": 110,
+   "sc": 1,
+   "call": "国公爷",
+   "ex": "",
+   "inf": 1,
+   "rel": "族高祖",
+   "why": "宁国府始祖，与荣府贾源为兄弟"
+  },
+  {
+   "id": "s_daihua",
+   "name": "贾代化",
+   "g": "ning",
+   "x": 64,
+   "y": 164,
+   "sc": 1,
+   "call": "太爷",
+   "ex": "",
+   "inf": 1,
+   "rel": "族曾祖",
+   "why": "贾演之子，贾敬之父"
+  },
+  {
+   "id": "s_jing",
+   "name": "贾敬",
+   "g": "ning",
+   "x": 64,
+   "y": 218,
+   "sc": 1,
+   "call": "敬大老爷",
+   "ex": "",
+   "inf": 1,
+   "rel": "堂伯",
+   "why": "贾代化之子，与贾政为堂兄弟"
+  },
+  {
+   "id": "jiazhen",
+   "name": "贾珍",
+   "g": "ning",
+   "x": 64,
+   "y": 272,
+   "call": "珍大哥",
+   "ex": "第64回「若珍大哥那边有要紧的客来」",
+   "inf": 0,
+   "rel": "堂兄",
+   "why": "宁国府贾敬之子"
+  },
+  {
+   "id": "jiarong",
+   "name": "贾蓉",
+   "g": "ning",
+   "x": 64,
+   "y": 326,
+   "call": "蓉儿",
+   "ex": "",
+   "inf": 1,
+   "rel": "堂侄",
+   "why": "贾珍与尤氏之子"
+  },
+  {
+   "id": "youshi",
+   "name": "尤氏",
+   "g": "ning",
+   "x": 160,
+   "y": 272,
+   "call": "珍大嫂子",
+   "ex": "第8回「珍大嫂子的好鹅掌鸭信」",
+   "inf": 0,
+   "rel": "堂嫂",
+   "why": "贾珍之妻"
+  },
+  {
+   "id": "keqing",
+   "name": "秦可卿",
+   "g": "ning",
+   "x": 160,
+   "y": 326,
+   "call": "蓉儿媳妇",
+   "ex": "",
+   "inf": 1,
+   "rel": "堂侄媳",
+   "why": "贾蓉之妻"
+  },
+  {
+   "id": "jiaqiang",
+   "name": "贾蔷",
+   "g": "ning",
+   "x": 64,
+   "y": 380,
+   "call": "蔷哥儿",
+   "ex": "",
+   "inf": 1,
+   "rel": "族兄弟",
+   "why": "宁府正派玄孙"
+  },
+  {
+   "id": "xichun",
+   "name": "贾惜春",
+   "g": "ning",
+   "x": 160,
+   "y": 380,
+   "call": "四妹妹",
+   "ex": "第86回「我告诉三妹妹和四妹妹去」",
+   "inf": 0,
+   "rel": "堂妹",
+   "why": "宁国府贾敬之女，自幼养在荣府"
+  },
+  {
+   "id": "s_yuan",
+   "name": "贾源",
+   "g": "rong1",
+   "x": 332,
+   "y": 110,
+   "sc": 1,
+   "call": "国公爷",
+   "ex": "",
+   "inf": 1,
+   "rel": "高祖",
+   "why": "荣国府始祖，贾代善之父"
+  },
+  {
+   "id": "s_daishan",
+   "name": "贾代善",
+   "g": "rong1",
+   "x": 332,
+   "y": 164,
+   "sc": 1,
+   "call": "太爷",
+   "ex": "",
+   "inf": 1,
+   "rel": "曾祖",
+   "why": "贾源之子，贾赦贾政之父"
+  },
+  {
+   "id": "s_jiamu",
+   "name": "贾母",
+   "g": "rong1",
+   "x": 428,
+   "y": 164,
+   "sc": 1,
+   "call": "老太太",
+   "ex": "第3回「好祖宗，我就在碧纱橱外的床上很妥当」",
+   "inf": 0,
+   "rel": "祖母",
+   "why": "贾代善之妻，贾政之母"
+  },
+  {
+   "id": "jiashe",
+   "name": "贾赦",
+   "g": "rong1",
+   "x": 332,
+   "y": 218,
+   "call": "大老爷",
+   "ex": "",
+   "inf": 1,
+   "rel": "伯父",
+   "why": "贾政之兄"
+  },
+  {
+   "id": "xingfuren",
+   "name": "邢夫人",
+   "g": "rong1",
+   "x": 428,
+   "y": 218,
+   "call": "大太太",
+   "ex": "",
+   "inf": 1,
+   "rel": "伯母",
+   "why": "贾赦之妻"
+  },
+  {
+   "id": "jialian",
+   "name": "贾琏",
+   "g": "rong1",
+   "x": 332,
+   "y": 272,
+   "call": "琏二哥",
+   "ex": "第66回「我又听见茗烟说，琏二哥哥着实问你」",
+   "inf": 0,
+   "rel": "堂兄",
+   "why": "伯父贾赦之子"
+  },
+  {
+   "id": "xifeng",
+   "name": "王熙凤",
+   "g": "rong1",
+   "x": 428,
+   "y": 272,
+   "call": "凤姐姐",
+   "ex": "",
+   "inf": 1,
+   "rel": "舅表姐·堂嫂",
+   "why": "王夫人兄弟之女，又嫁与堂兄贾琏"
+  },
+  {
+   "id": "qiaojie",
+   "name": "巧姐",
+   "g": "rong1",
+   "x": 332,
+   "y": 326,
+   "call": "侄女",
+   "ex": "",
+   "inf": 1,
+   "rel": "堂侄女",
+   "why": "贾琏与凤姐之女"
+  },
+  {
+   "id": "yingchun",
+   "name": "贾迎春",
+   "g": "rong1",
+   "x": 428,
+   "y": 326,
+   "call": "二姐姐",
+   "ex": "第28回「难道二姐姐也跟着我撒谎不成」",
+   "inf": 0,
+   "rel": "堂姐",
+   "why": "伯父贾赦之女"
+  },
+  {
+   "id": "jiarui",
+   "name": "贾瑞",
+   "g": "rong1",
+   "x": 332,
+   "y": 380,
+   "call": "瑞大哥",
+   "ex": "",
+   "inf": 1,
+   "rel": "族兄",
+   "why": "贾代儒之孙，远支同族"
+  },
+  {
+   "id": "jiayun",
+   "name": "贾芸",
+   "g": "rong1",
+   "x": 428,
+   "y": 380,
+   "call": "芸儿",
+   "ex": "第24回（宝玉戏认作儿子）",
+   "inf": 0,
+   "rel": "族侄",
+   "why": "后廊五嫂子之子，宝玉曾戏认作儿子"
+  },
+  {
+   "id": "jiazheng",
+   "name": "贾政",
+   "g": "rong2",
+   "x": 600,
+   "y": 110,
+   "call": "老爷",
+   "ex": "第27回「可巧遇见了老爷」",
+   "inf": 0,
+   "rel": "父亲",
+   "why": "荣国府二老爷"
+  },
+  {
+   "id": "wangfuren",
+   "name": "王夫人",
+   "g": "rong2",
+   "x": 696,
+   "y": 110,
+   "call": "太太",
+   "ex": "第28回「太太不知道这原故」",
+   "inf": 0,
+   "rel": "母亲",
+   "why": "贾政正妻"
+  },
+  {
+   "id": "zhaoyiniang",
+   "name": "赵姨娘",
+   "g": "rong2",
+   "x": 792,
+   "y": 110,
+   "call": "姨娘",
+   "ex": "",
+   "inf": 1,
+   "rel": "庶母",
+   "why": "贾政之妾，探春贾环生母"
+  },
+  {
+   "id": "s_zhu",
+   "name": "贾珠",
+   "g": "rong2",
+   "x": 600,
+   "y": 164,
+   "sc": 1,
+   "call": "大哥哥",
+   "ex": "",
+   "inf": 1,
+   "rel": "亲兄",
+   "why": "贾政王夫人长子，早亡"
+  },
+  {
+   "id": "liwan",
+   "name": "李纨",
+   "g": "rong2",
+   "x": 696,
+   "y": 164,
+   "call": "大嫂子",
+   "ex": "第27回「我前儿还在大嫂子跟前问你呢」",
+   "inf": 0,
+   "rel": "嫂子",
+   "why": "贾珠之妻，贾兰之母"
+  },
+  {
+   "id": "jialan",
+   "name": "贾兰",
+   "g": "rong2",
+   "x": 600,
+   "y": 218,
+   "call": "兰儿",
+   "ex": "第88回「叫环儿和兰儿对对子」",
+   "inf": 0,
+   "rel": "亲侄",
+   "why": "贾珠与李纨之子"
+  },
+  {
+   "id": "baoyu",
+   "name": "贾宝玉",
+   "g": "rong2",
+   "x": 696,
+   "y": 218,
+   "call": "我",
+   "ex": "",
+   "inf": 0,
+   "rel": "我",
+   "why": "——"
+  },
+  {
+   "id": "yuanchun",
+   "name": "贾元春",
+   "g": "rong2",
+   "x": 792,
+   "y": 218,
+   "call": "大姐姐",
+   "ex": "",
+   "inf": 1,
+   "rel": "亲姐",
+   "why": "贾政王夫人长女，入宫为妃"
+  },
+  {
+   "id": "tanchun",
+   "name": "贾探春",
+   "g": "rong2",
+   "x": 600,
+   "y": 272,
+   "call": "三妹妹",
+   "ex": "第27回「我那里敢提三妹妹三个字」",
+   "inf": 0,
+   "rel": "异母妹",
+   "why": "贾政与赵姨娘之女"
+  },
+  {
+   "id": "jiahuan",
+   "name": "贾环",
+   "g": "rong2",
+   "x": 696,
+   "y": 272,
+   "call": "环儿",
+   "ex": "第88回「叫环儿和兰儿对对子」",
+   "inf": 0,
+   "rel": "异母弟",
+   "why": "贾政与赵姨娘之子"
+  },
+  {
+   "id": "xueyima",
+   "name": "薛姨妈",
+   "g": "yinqin",
+   "x": 964,
+   "y": 110,
+   "call": "姨妈",
+   "ex": "第8回「如今在姨妈这里多吃一口」",
+   "inf": 0,
+   "rel": "姨母",
+   "why": "母亲王夫人之姊"
+  },
+  {
+   "id": "xuepan",
+   "name": "薛蟠",
+   "g": "yinqin",
+   "x": 964,
+   "y": 164,
+   "call": "大哥哥",
+   "ex": "第7回「大哥哥今日不在家么？」",
+   "inf": 0,
+   "rel": "姨表哥",
+   "why": "姨母薛姨妈之子"
+  },
+  {
+   "id": "baochai",
+   "name": "薛宝钗",
+   "g": "yinqin",
+   "x": 1060,
+   "y": 164,
+   "call": "宝姐姐",
+   "ex": "第7回「宝姐姐在家作什么呢」",
+   "inf": 0,
+   "rel": "姨表姐",
+   "why": "姨母薛姨妈之女"
+  },
+  {
+   "id": "baoqin",
+   "name": "薛宝琴",
+   "g": "yinqin",
+   "x": 1156,
+   "y": 164,
+   "call": "琴妹妹",
+   "ex": "",
+   "inf": 1,
+   "rel": "姨表妹",
+   "why": "薛姨妈侄女，薛蟠堂妹"
+  },
+  {
+   "id": "xiangyun",
+   "name": "史湘云",
+   "g": "yinqin",
+   "x": 964,
+   "y": 218,
+   "call": "云妹妹",
+   "ex": "第31回「云妹妹来了」",
+   "inf": 0,
+   "rel": "表妹",
+   "why": "祖母贾母娘家侄孙女"
+  },
+  {
+   "id": "xiuyan",
+   "name": "邢岫烟",
+   "g": "yinqin",
+   "x": 1060,
+   "y": 218,
+   "call": "岫烟姐姐",
+   "ex": "",
+   "inf": 1,
+   "rel": "伯母侄女",
+   "why": "伯母邢夫人的侄女"
+  },
+  {
+   "id": "youerjie",
+   "name": "尤二姐",
+   "g": "yinqin",
+   "x": 964,
+   "y": 272,
+   "call": "二姐",
+   "ex": "",
+   "inf": 1,
+   "rel": "堂嫂之妹",
+   "why": "尤氏继母之女"
+  },
+  {
+   "id": "yousanjie",
+   "name": "尤三姐",
+   "g": "yinqin",
+   "x": 1060,
+   "y": 272,
+   "call": "三姐姐",
+   "ex": "",
+   "inf": 1,
+   "rel": "堂嫂之妹",
+   "why": "尤氏继母之女"
+  },
+  {
+   "id": "liwen",
+   "name": "李纹",
+   "g": "yinqin",
+   "x": 1156,
+   "y": 272,
+   "call": "李家妹妹",
+   "ex": "",
+   "inf": 1,
+   "rel": "嫂子之妹",
+   "why": "李纨的堂妹"
+  },
+  {
+   "id": "liqi",
+   "name": "李绮",
+   "g": "yinqin",
+   "x": 964,
+   "y": 326,
+   "call": "李家妹妹",
+   "ex": "",
+   "inf": 1,
+   "rel": "嫂子之妹",
+   "why": "李纨的堂妹"
+  },
+  {
+   "id": "miaoyu",
+   "name": "妙玉",
+   "g": "yinqin",
+   "x": 1060,
+   "y": 326,
+   "call": "妙玉",
+   "ex": "第50回",
+   "inf": 0,
+   "rel": "无亲·庵尼",
+   "why": "栊翠庵尼，客居贾府"
+  },
+  {
+   "id": "daiyu",
+   "name": "林黛玉",
+   "g": "yinqin",
+   "x": 1060,
+   "y": 380,
+   "call": "妹妹",
+   "ex": "第3回「妹妹可曾读书？」第8回「林妹妹吃茶」",
+   "inf": 0,
+   "rel": "姑表妹",
+   "why": "姑母贾敏与林如海之女"
+  },
+  {
+   "id": "xiren",
+   "name": "袭人",
+   "g": "nu",
+   "x": 64,
+   "y": 586,
+   "call": "袭人",
+   "ex": "直呼",
+   "inf": 0,
+   "rel": "丫鬟",
+   "why": "宝玉房中大丫鬟，原名花珍珠"
+  },
+  {
+   "id": "qingwen",
+   "name": "晴雯",
+   "g": "nu",
+   "x": 160,
+   "y": 586,
+   "call": "晴雯",
+   "ex": "直呼",
+   "inf": 0,
+   "rel": "丫鬟",
+   "why": "宝玉房中丫鬟"
+  },
+  {
+   "id": "sheyue",
+   "name": "麝月",
+   "g": "nu",
+   "x": 256,
+   "y": 586,
+   "call": "麝月",
+   "ex": "直呼",
+   "inf": 0,
+   "rel": "丫鬟",
+   "why": "宝玉房中丫鬟"
+  },
+  {
+   "id": "qiuwen",
+   "name": "秋纹",
+   "g": "nu",
+   "x": 352,
+   "y": 586,
+   "call": "秋纹",
+   "ex": "直呼",
+   "inf": 0,
+   "rel": "丫鬟",
+   "why": "宝玉房中丫鬟"
+  },
+  {
+   "id": "fangguan",
+   "name": "芳官",
+   "g": "nu",
+   "x": 448,
+   "y": 586,
+   "call": "芳官",
+   "ex": "直呼",
+   "inf": 0,
+   "rel": "丫鬟",
+   "why": "戏班解散后入怡红院"
+  },
+  {
+   "id": "xiaohong",
+   "name": "小红",
+   "g": "nu",
+   "x": 544,
+   "y": 586,
+   "call": "小红",
+   "ex": "直呼",
+   "inf": 0,
+   "rel": "丫鬟",
+   "why": "怡红院丫鬟，后随凤姐"
+  },
+  {
+   "id": "lingguan",
+   "name": "龄官",
+   "g": "nu",
+   "x": 640,
+   "y": 586,
+   "call": "龄官",
+   "ex": "直呼",
+   "inf": 0,
+   "rel": "戏班伶人",
+   "why": "梨香院十二官之一，与贾蔷相好"
+  },
+  {
+   "id": "zijuan",
+   "name": "紫鹃",
+   "g": "nu",
+   "x": 64,
+   "y": 640,
+   "call": "紫鹃",
+   "ex": "第26回「紫鹃，把你们的好茶倒碗我吃」",
+   "inf": 0,
+   "rel": "黛玉丫鬟",
+   "why": "黛玉房中大丫鬟"
+  },
+  {
+   "id": "xueyan",
+   "name": "雪雁",
+   "g": "nu",
+   "x": 160,
+   "y": 640,
+   "call": "雪雁",
+   "ex": "直呼",
+   "inf": 0,
+   "rel": "黛玉丫鬟",
+   "why": "自苏州随黛玉入府"
+  },
+  {
+   "id": "yinger",
+   "name": "莺儿",
+   "g": "nu",
+   "x": 256,
+   "y": 640,
+   "call": "莺儿",
+   "ex": "直呼",
+   "inf": 0,
+   "rel": "宝钗丫鬟",
+   "why": "宝钗贴身丫鬟，原名黄金莺"
+  },
+  {
+   "id": "pinger",
+   "name": "平儿",
+   "g": "nu",
+   "x": 352,
+   "y": 640,
+   "call": "平儿",
+   "ex": "直呼",
+   "inf": 0,
+   "rel": "堂嫂之婢",
+   "why": "凤姐陪房，贾琏之妾"
+  },
+  {
+   "id": "yuanyang",
+   "name": "鸳鸯",
+   "g": "nu",
+   "x": 448,
+   "y": 640,
+   "call": "鸳鸯姐姐",
+   "ex": "",
+   "inf": 1,
+   "rel": "祖母丫鬟",
+   "why": "贾母房中大丫鬟"
+  },
+  {
+   "id": "jinchuan",
+   "name": "金钏",
+   "g": "nu",
+   "x": 544,
+   "y": 640,
+   "call": "金钏儿",
+   "ex": "直呼",
+   "inf": 0,
+   "rel": "母亲丫鬟",
+   "why": "王夫人房中丫鬟，玉钏之姊"
+  },
+  {
+   "id": "yuchuan",
+   "name": "玉钏",
+   "g": "nu",
+   "x": 640,
+   "y": 640,
+   "call": "玉钏儿",
+   "ex": "直呼",
+   "inf": 0,
+   "rel": "母亲丫鬟",
+   "why": "王夫人房中丫鬟，金钏之妹"
+  },
+  {
+   "id": "siqi",
+   "name": "司棋",
+   "g": "nu",
+   "x": 64,
+   "y": 694,
+   "call": "司棋",
+   "ex": "直呼",
+   "inf": 0,
+   "rel": "堂姐丫鬟",
+   "why": "迎春房中丫鬟"
+  },
+  {
+   "id": "shishu",
+   "name": "侍书",
+   "g": "nu",
+   "x": 160,
+   "y": 694,
+   "call": "侍书",
+   "ex": "直呼",
+   "inf": 0,
+   "rel": "异母妹丫鬟",
+   "why": "探春房中丫鬟"
+  },
+  {
+   "id": "ruhua",
+   "name": "入画",
+   "g": "nu",
+   "x": 256,
+   "y": 694,
+   "call": "入画",
+   "ex": "直呼",
+   "inf": 0,
+   "rel": "堂妹丫鬟",
+   "why": "惜春房中丫鬟"
+  },
+  {
+   "id": "xiangling",
+   "name": "香菱",
+   "g": "nu",
+   "x": 352,
+   "y": 694,
+   "call": "香菱",
+   "ex": "直呼",
+   "inf": 0,
+   "rel": "姨表兄之妾",
+   "why": "原名甄英莲，甄士隐之女"
+  },
+  {
+   "id": "jinghuan",
+   "name": "警幻仙姑",
+   "g": "fangwai",
+   "x": 804,
+   "y": 586,
+   "call": "仙姑",
+   "ex": "",
+   "inf": 1,
+   "rel": "梦中仙姑",
+   "why": "太虚幻境司主"
+  },
+  {
+   "id": "kongkong",
+   "name": "空空道人",
+   "g": "fangwai",
+   "x": 900,
+   "y": 586,
+   "call": "道人",
+   "ex": "",
+   "inf": 1,
+   "rel": "僧道",
+   "why": "抄录《石头记》的空空道人"
+  },
+  {
+   "id": "laitou",
+   "name": "癞头和尚",
+   "g": "fangwai",
+   "x": 996,
+   "y": 586,
+   "call": "和尚",
+   "ex": "",
+   "inf": 1,
+   "rel": "僧道",
+   "why": "渺渺真人幻相，度化甄士隐"
+  },
+  {
+   "id": "bozu",
+   "name": "跛足道人",
+   "g": "fangwai",
+   "x": 1092,
+   "y": 586,
+   "call": "道人",
+   "ex": "",
+   "inf": 1,
+   "rel": "僧道",
+   "why": "茫茫大士幻相，携石下凡"
+  },
+  {
+   "id": "zhenshiyin",
+   "name": "甄士隐",
+   "g": "fangwai",
+   "x": 1188,
+   "y": 586,
+   "call": "老先生",
+   "ex": "",
+   "inf": 1,
+   "rel": "无亲",
+   "why": "甄英莲之父，贾雨村旧交"
+  },
+  {
+   "id": "jiayucun",
+   "name": "贾雨村",
+   "g": "fangwai",
+   "x": 1284,
+   "y": 586,
+   "call": "贾先生",
+   "ex": "",
+   "inf": 1,
+   "rel": "族兄",
+   "why": "同宗，贾政认作宗侄"
+  },
+  {
+   "id": "qinzhong",
+   "name": "秦钟",
+   "g": "fangwai",
+   "x": 804,
+   "y": 640,
+   "call": "秦钟",
+   "ex": "直称",
+   "inf": 0,
+   "rel": "侄媳之弟",
+   "why": "秦可卿之弟，宝玉同窗"
+  },
+  {
+   "id": "jiangyuhan",
+   "name": "蒋玉菡",
+   "g": "fangwai",
+   "x": 900,
+   "y": 640,
+   "call": "琪官",
+   "ex": "第28回「有一个叫琪官的」",
+   "inf": 0,
+   "rel": "友人",
+   "why": "名伶琪官，与宝玉交换汗巾"
+  },
+  {
+   "id": "liuxianglian",
+   "name": "柳湘莲",
+   "g": "fangwai",
+   "x": 996,
+   "y": 640,
+   "call": "柳二哥",
+   "ex": "",
+   "inf": 1,
+   "rel": "友人",
+   "why": "世家子弟，与尤三姐订约"
+  },
+  {
+   "id": "liulaolao",
+   "name": "刘姥姥",
+   "g": "fangwai",
+   "x": 1092,
+   "y": 640,
+   "call": "姥姥",
+   "ex": "",
+   "inf": 1,
+   "rel": "王家远亲",
+   "why": "女婿狗儿祖上与王夫人之父连宗"
+  },
+  {
+   "id": "baner",
+   "name": "板儿",
+   "g": "fangwai",
+   "x": 1188,
+   "y": 640,
+   "call": "板儿",
+   "ex": "",
+   "inf": 1,
+   "rel": "远亲之孙",
+   "why": "刘姥姥外孙"
+  },
+  {
+   "id": "jiaoda",
+   "name": "焦大",
+   "g": "fangwai",
+   "x": 804,
+   "y": 694,
+   "call": "焦大",
+   "ex": "",
+   "inf": 1,
+   "rel": "宁府老仆",
+   "why": "随宁国公出过三四回兵"
+  },
+  {
+   "id": "laida",
+   "name": "赖大",
+   "g": "fangwai",
+   "x": 900,
+   "y": 694,
+   "call": "赖大",
+   "ex": "",
+   "inf": 1,
+   "rel": "荣府管家",
+   "why": "赖嬷嬷之子"
+  }
+ ],
+ "edges": [
+  [
+   "s_yan",
+   "s_daihua",
+   "blood"
+  ],
+  [
+   "s_daihua",
+   "s_jing",
+   "blood"
+  ],
+  [
+   "s_jing",
+   "jiazhen",
+   "blood"
+  ],
+  [
+   "jiazhen",
+   "jiarong",
+   "blood"
+  ],
+  [
+   "s_jing",
+   "xichun",
+   "blood"
+  ],
+  [
+   "s_yuan",
+   "s_daishan",
+   "blood"
+  ],
+  [
+   "s_daishan",
+   "jiashe",
+   "blood"
+  ],
+  [
+   "s_daishan",
+   "jiazheng",
+   "blood"
+  ],
+  [
+   "jiashe",
+   "jialian",
+   "blood"
+  ],
+  [
+   "jiashe",
+   "yingchun",
+   "blood"
+  ],
+  [
+   "jialian",
+   "qiaojie",
+   "blood"
+  ],
+  [
+   "jiazheng",
+   "s_zhu",
+   "blood"
+  ],
+  [
+   "jiazheng",
+   "baoyu",
+   "blood"
+  ],
+  [
+   "jiazheng",
+   "yuanchun",
+   "blood"
+  ],
+  [
+   "jiazheng",
+   "tanchun",
+   "blood"
+  ],
+  [
+   "jiazheng",
+   "jiahuan",
+   "blood"
+  ],
+  [
+   "s_zhu",
+   "jialan",
+   "blood"
+  ],
+  [
+   "xueyima",
+   "xuepan",
+   "blood"
+  ],
+  [
+   "xueyima",
+   "baochai",
+   "blood"
+  ],
+  [
+   "s_daishan",
+   "s_jiamu",
+   "marriage"
+  ],
+  [
+   "jiazhen",
+   "youshi",
+   "marriage"
+  ],
+  [
+   "jiarong",
+   "keqing",
+   "marriage"
+  ],
+  [
+   "jiashe",
+   "xingfuren",
+   "marriage"
+  ],
+  [
+   "jialian",
+   "xifeng",
+   "marriage"
+  ],
+  [
+   "jiazheng",
+   "wangfuren",
+   "marriage"
+  ],
+  [
+   "jiazheng",
+   "zhaoyiniang",
+   "marriage"
+  ],
+  [
+   "s_zhu",
+   "liwan",
+   "marriage"
+  ],
+  [
+   "baoyu",
+   "xiren",
+   "serv"
+  ],
+  [
+   "baoyu",
+   "qingwen",
+   "serv"
+  ],
+  [
+   "baoyu",
+   "sheyue",
+   "serv"
+  ],
+  [
+   "baoyu",
+   "qiuwen",
+   "serv"
+  ],
+  [
+   "baoyu",
+   "fangguan",
+   "serv"
+  ],
+  [
+   "baoyu",
+   "xiaohong",
+   "serv"
+  ],
+  [
+   "daiyu",
+   "zijuan",
+   "serv"
+  ],
+  [
+   "daiyu",
+   "xueyan",
+   "serv"
+  ],
+  [
+   "baochai",
+   "yinger",
+   "serv"
+  ],
+  [
+   "xifeng",
+   "pinger",
+   "serv"
+  ],
+  [
+   "s_jiamu",
+   "yuanyang",
+   "serv"
+  ],
+  [
+   "wangfuren",
+   "jinchuan",
+   "serv"
+  ],
+  [
+   "wangfuren",
+   "yuchuan",
+   "serv"
+  ],
+  [
+   "tanchun",
+   "shishu",
+   "serv"
+  ],
+  [
+   "yingchun",
+   "siqi",
+   "serv"
+  ],
+  [
+   "xichun",
+   "ruhua",
+   "serv"
+  ],
+  [
+   "xuepan",
+   "xiangling",
+   "serv"
+  ],
+  [
+   "jiazhen",
+   "jiaoda",
+   "serv"
+  ],
+  [
+   "jiazheng",
+   "laida",
+   "serv"
+  ],
+  [
+   "s_jiamu",
+   "daiyu",
+   "kin"
+  ],
+  [
+   "s_jiamu",
+   "xiangyun",
+   "kin"
+  ],
+  [
+   "xingfuren",
+   "xiuyan",
+   "kin"
+  ],
+  [
+   "liwan",
+   "liwen",
+   "kin"
+  ],
+  [
+   "liwan",
+   "liqi",
+   "kin"
+  ],
+  [
+   "youshi",
+   "youerjie",
+   "kin"
+  ],
+  [
+   "youshi",
+   "yousanjie",
+   "kin"
+  ],
+  [
+   "yousanjie",
+   "liuxianglian",
+   "kin"
+  ],
+  [
+   "baoyu",
+   "qinzhong",
+   "kin"
+  ],
+  [
+   "baoyu",
+   "jiangyuhan",
+   "kin"
+  ],
+  [
+   "xiren",
+   "jiangyuhan",
+   "kin"
+  ],
+  [
+   "liulaolao",
+   "baner",
+   "kin"
+  ],
+  [
+   "xifeng",
+   "liulaolao",
+   "kin"
+  ],
+  [
+   "jinghuan",
+   "keqing",
+   "kin"
+  ],
+  [
+   "jiayucun",
+   "jiazheng",
+   "kin"
+  ],
+  [
+   "zhenshiyin",
+   "jiayucun",
+   "kin"
+  ],
+  [
+   "jiazhen",
+   "jiaqiang",
+   "kin"
+  ],
+  [
+   "jiazhen",
+   "jiarui",
+   "kin"
+  ],
+  [
+   "xueyima",
+   "wangfuren",
+   "kin"
+  ],
+  [
+   "xifeng",
+   "wangfuren",
+   "kin"
+  ],
+  [
+   "baoyu",
+   "jiayun",
+   "kin"
+  ],
+  [
+   "jiaqiang",
+   "lingguan",
+   "kin"
+  ],
+  [
+   "keqing",
+   "qinzhong",
+   "kin"
+  ]
+ ],
+ "edgeNames": {
+  "blood": "血亲",
+  "marriage": "婚姻",
+  "serv": "主仆",
+  "kin": "关联"
+ }
+}

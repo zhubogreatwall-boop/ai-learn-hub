@@ -1,0 +1,11 @@
+const {DatabaseSync}=require('node:sqlite');
+const fs=require('fs');
+const db=new DatabaseSync('D:/hermes/cron/executions.db',{readOnly:true});
+const cols=db.prepare("PRAGMA table_info(executions)").all();
+const q=(s,...a)=>db.prepare(s).all(...a);
+const out={cols:cols.map(c=>c.name+':'+c.type)};
+const s=Math.floor(new Date('2026-10-25T00:00:00+08:00').getTime()/1000);
+const rows=q("SELECT * FROM executions WHERE claimed_at>=? ORDER BY claimed_at",s).map(r=>{const o={};for(const k in r){o[k]=r[k];}return o;});
+out.rows=rows;
+fs.writeFileSync('scripts/_probe_day78e_out.json',JSON.stringify(out,null,1));
+console.log(JSON.stringify(out,null,1));

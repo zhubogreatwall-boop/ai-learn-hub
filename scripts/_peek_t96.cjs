@@ -1,0 +1,10 @@
+const fs = require('fs');
+const s = fs.readFileSync('D:/ProgramData/boboblog/ai-learn-hub/app/data/diary.ts', 'utf8');
+const days = [...s.matchAll(/day: "([^"]*)"/g)].slice(0, 3).map(x => x[1]);
+const titles = [...s.matchAll(/title: "([^"]*)"/g)].slice(0, 3).map(x => x[1]);
+const heads = [...s.matchAll(/heading: "([^"]*)"/g)].slice(0, 24).map(x => x[1]);
+console.log(days.join('\n'));
+console.log('---');
+console.log(titles.join('\n'));
+console.log('---');
+console.log(heads.join('\n'));

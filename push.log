@@ -1,0 +1,49 @@
+remote: error: GH013: Repository rule violations found for refs/heads/main.        
+remote: 
+remote: - GITHUB PUSH PROTECTION        
+remote:   —————————————————————————————————————————        
+remote:     Resolve the following violations before pushing again        
+remote: 
+remote:     - Push cannot contain secrets        
+remote: 
+remote:             
+remote:      (?) Learn how to resolve a blocked push        
+remote:      https://docs.github.com/code-security/secret-scanning/working-with-secret-scanning-and-push-protection/working-with-push-protection-from-the-command-line#resolving-a-blocked-push        
+remote:             
+remote:             
+remote:       —— VolcEngine Ark API Key ————————————————————————————        
+remote:        locations:        
+remote:          - commit: 1d18ba5f6b60d4df7354fea7ec22b3d11b708a46        
+remote:            path: scripts/_probe_day84_out.json:1553        
+remote:             
+remote:        (?) To push, remove secret from commit(s) or follow this URL to allow the secret.        
+remote:        https://github.com/zhubogreatwall-boop/ai-learn-hub/security/secret-scanning/unblock-secret/3N0HdXWERrDlLtA1o0kYJ1a5mRq        
+remote:             
+remote: 
+remote: 
+To https://github.com/zhubogreatwall-boop/ai-learn-hub.git
+ ! [remote rejected] HEAD -> main (error: GH013: Repository rule violations found for refs/heads/main.
+
+- GITHUB PUSH PROTECTION
+  —————————————————————————————————————————
+    Resolve the following violations before pushing again
+
+    - Push cannot contain secrets
+
+    
+     (?) Learn how to resolve a blocked push
+     https://docs.github.com/code-security/secret-scanning/working-with-secret-scanning-and-push-protection/working-with-push-protection-from-the-command-line#resolving-a-blocked-push
+    
+    
+      —— VolcEngine Ark API Key ————————————————————————————
+       locations:
+         - commit: 1d18ba5f6b60d4df7354fea7ec22b3d11b708a46
+           path: scripts/_probe_day84_out.json:1553
+    
+       (?) To push, remove secret from commit(s) or follow this URL to allow the secret.
+       https://github.com/zhubogreatwall-boop/ai-learn-hub/security/secret-scanning/unblock-secret/3N0HdXWERrDlLtA1o0kYJ1a5mRq
+    
+
+
+)
+error: failed to push some refs to 'https://github.com/zhubogreatwall-boop/ai-learn-hub.git'

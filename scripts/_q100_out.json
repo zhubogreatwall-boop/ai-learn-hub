@@ -1,0 +1,236 @@
+{
+ "runs": [
+  {
+   "job_id": "0d3d9208-82de-4e2f-9280-0991c82134b4",
+   "seq": 83,
+   "status": "error",
+   "run_at_ms": 1792519200036,
+   "duration_ms": 255047,
+   "total_tokens": 5564091,
+   "delivered": null,
+   "delivery_status": "not-requested",
+   "err": "⚠️ 🛠️ Exec failed: switch git branch → run node inline script (in D:ProgramDataboboblogai-learn-hub)"
+  },
+  {
+   "job_id": "7ec983d0-3026-4ca7-bfde-2c6e4130b811",
+   "seq": 58,
+   "status": "ok",
+   "run_at_ms": 1792542600038,
+   "duration_ms": 65251,
+   "total_tokens": 245712,
+   "delivered": 1,
+   "delivery_status": "delivered",
+   "err": ""
+  },
+  {
+   "job_id": "f874d97f-5489-45fb-89d4-cad38fbdb9f1",
+   "seq": 56,
+   "status": "ok",
+   "run_at_ms": 1792544400024,
+   "duration_ms": 89304,
+   "total_tokens": 342480,
+   "delivered": 1,
+   "delivery_status": "delivered",
+   "err": ""
+  }
+ ],
+ "recent": [
+  {
+   "job_id": "0d3d9208-82de-4e2f-9280-0991c82134b4",
+   "seq": 84,
+   "status": "error",
+   "run_at_ms": 1792605600037,
+   "duration_ms": 192383,
+   "total_tokens": 2430563,
+   "delivered": null,
+   "err": "⚠️ 🛠️ Exec failed: cd D:\\ProgramData\\boboblog\\ai-learn-hub; $p='scripts\\_day71…oin('/')); console.log(j.sections[3].blocks[2].slice(-60));\" (in D:ProgramDataboboblogai-learn-hub)"
+  },
+  {
+   "job_id": "f874d97f-5489-45fb-89d4-cad38fbdb9f1",
+   "seq": 56,
+   "status": "ok",
+   "run_at_ms": 1792544400024,
+   "duration_ms": 89304,
+   "total_tokens": 342480,
+   "delivered": 1,
+   "err": ""
+  },
+  {
+   "job_id": "7ec983d0-3026-4ca7-bfde-2c6e4130b811",
+   "seq": 58,
+   "status": "ok",
+   "run_at_ms": 1792542600038,
+   "duration_ms": 65251,
+   "total_tokens": 245712,
+   "delivered": 1,
+   "err": ""
+  },
+  {
+   "job_id": "0d3d9208-82de-4e2f-9280-0991c82134b4",
+   "seq": 83,
+   "status": "error",
+   "run_at_ms": 1792519200036,
+   "duration_ms": 255047,
+   "total_tokens": 5564091,
+   "delivered": null,
+   "err": "⚠️ 🛠️ Exec failed: switch git branch → run node inline script (in D:ProgramDataboboblogai-learn-hub)"
+  },
+  {
+   "job_id": "f874d97f-5489-45fb-89d4-cad38fbdb9f1",
+   "seq": 55,
+   "status": "ok",
+   "run_at_ms": 1792458000028,
+   "duration_ms": 63654,
+   "total_tokens": 557373,
+   "delivered": 1,
+   "err": ""
+  },
+  {
+   "job_id": "7ec983d0-3026-4ca7-bfde-2c6e4130b811",
+   "seq": 57,
+   "status": "ok",
+   "run_at_ms": 1792456200040,
+   "duration_ms": 84228,
+   "total_tokens": 376285,
+   "delivered": 1,
+   "err": ""
+  },
+  {
+   "job_id": "0d3d9208-82de-4e2f-9280-0991c82134b4",
+   "seq": 82,
+   "status": "error",
+   "run_at_ms": 1792432800034,
+   "duration_ms": 93171,
+   "total_tokens": 1284714,
+   "delivered": null,
+   "err": "⚠️ 🛠️ Exec failed: run openclaw.sqlite,{readonly:true});\nconsole.log(json.stringify(db.prepare(select -> run set-content scripts_q81.js → run node script scripts_q81.js (in D:ProgramDataboboblogai-lea"
+  },
+  {
+   "job_id": "f874d97f-5489-45fb-89d4-cad38fbdb9f1",
+   "seq": 54,
+   "status": "ok",
+   "run_at_ms": 1792371600029,
+   "duration_ms": 58332,
+   "total_tokens": 256609,
+   "delivered": 1,
+   "err": ""
+  },
+  {
+   "job_id": "7ec983d0-3026-4ca7-bfde-2c6e4130b811",
+   "seq": 56,
+   "status": "ok",
+   "run_at_ms": 1792369800014,
+   "duration_ms": 74461,
+   "total_tokens": 356136,
+   "delivered": 1,
+   "err": ""
+  },
+  {
+   "job_id": "c7ddeb7e-e298-44f4-940c-ef04ec1206fc",
+   "seq": 7,
+   "status": "ok",
+   "run_at_ms": 1792368000017,
+   "duration_ms": 19897,
+   "total_tokens": 66315,
+   "delivered": 1,
+   "err": ""
+  },
+  {
+   "job_id": "0d3d9208-82de-4e2f-9280-0991c82134b4",
+   "seq": 81,
+   "status": "error",
+   "run_at_ms": 1792346400031,
+   "duration_ms": 133068,
+   "total_tokens": 1403423,
+   "delivered": null,
+   "err": "⚠️ 🛠️ Exec failed: run node inline script (in D:ProgramDataboboblogai-learn-hub)"
+  },
+  {
+   "job_id": "f874d97f-5489-45fb-89d4-cad38fbdb9f1",
+   "seq": 53,
+   "status": "ok",
+   "run_at_ms": 1792285200023,
+   "duration_ms": 90226,
+   "total_tokens": 365049,
+   "delivered": 1,
+   "err": ""
+  },
+  {
+   "job_id": "7ec983d0-3026-4ca7-bfde-2c6e4130b811",
+   "seq": 55,
+   "status": "ok",
+   "run_at_ms": 1792283400036,
+   "duration_ms": 80491,
+   "total_tokens": 465164,
+   "delivered": 1,
+   "err": ""
+  },
+  {
+   "job_id": "0d3d9208-82de-4e2f-9280-0991c82134b4",
+   "seq": 80,
+   "status": "error",
+   "run_at_ms": 1792260000033,
+   "duration_ms": 180204,
+   "total_tokens": 1655903,
+   "delivered": null,
+   "err": "⚠️ 🛠️ Exec failed: run node inline script → run --- try node:sqlite → run node inline script (in C:UsersMechrevo.openclaw)"
+  }
+ ],
+ "jobs": [
+  {
+   "job_id": "0d3d9208-82de-4e2f-9280-0991c82134b4",
+   "display_name": "成长日记每日",
+   "name": "成长日记每日",
+   "enabled": 1,
+   "last_run_status": "error",
+   "consecutive_errors": 9,
+   "last_run_at_ms": 1792605600037,
+   "last_delivered": null,
+   "le": "⚠️ 🛠️ Exec failed: cd D:\\ProgramData\\boboblog\\ai-learn-hub; $p='scripts\\_day71…oin('/')); console.log(j.sections[3].blocks[2].slice(-60));\" (in D:Prog"
+  },
+  {
+   "job_id": "7ec983d0-3026-4ca7-bfde-2c6e4130b811",
+   "display_name": "AI通用速报",
+   "name": "AI通用速报",
+   "enabled": 1,
+   "last_run_status": "ok",
+   "consecutive_errors": 0,
+   "last_run_at_ms": 1792542600038,
+   "last_delivered": 1,
+   "le": ""
+  },
+  {
+   "job_id": "f874d97f-5489-45fb-89d4-cad38fbdb9f1",
+   "display_name": "AI教育专报",
+   "name": "AI教育专报",
+   "enabled": 1,
+   "last_run_status": "ok",
+   "consecutive_errors": 0,
+   "last_run_at_ms": 1792544400024,
+   "last_delivered": 1,
+   "le": ""
+  },
+  {
+   "job_id": "182e1dfb-a4ac-4722-9916-ae30bfedabf5",
+   "display_name": "五个计划-周五回顾",
+   "name": "weekly-anxiety-review-fri",
+   "enabled": 1,
+   "last_run_status": "ok",
+   "consecutive_errors": 0,
+   "last_run_at_ms": 1792152000033,
+   "last_delivered": 1,
+   "le": ""
+  },
+  {
+   "job_id": "c7ddeb7e-e298-44f4-940c-ef04ec1206fc",
+   "display_name": "五个计划-周一回顾",
+   "name": "weekly-anxiety-review-mon",
+   "enabled": 1,
+   "last_run_status": "ok",
+   "consecutive_errors": 0,
+   "last_run_at_ms": 1792368000017,
+   "last_delivered": 1,
+   "le": ""
+  }
+ ]
+}

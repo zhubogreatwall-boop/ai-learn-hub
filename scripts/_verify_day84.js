@@ -1,0 +1,10 @@
+const fs = require('fs');
+const p = 'D:/ProgramData/boboblog/ai-learn-hub/app/data/diary.ts';
+const s = fs.readFileSync(p, 'utf8');
+const days = [...s.matchAll(/day: "(Day \d+)"/g)].map(m => m[1]);
+const ts = [...s.matchAll(/day: "(?:斗篷 )?T-(\d+)"/g)].map(m => +m[1]);
+console.log('Day entries:', days.length, '| top3:', days.slice(0, 3).join(', '));
+console.log('T entries:', ts.length, '| maxT:', Math.max(...ts));
+const i = s.indexOf('day: "Day 84"');
+console.log('Day 84 at offset', i, '| author 大帽 count:', (s.match(/author: "大帽"/g) || []).length);
+console.log('preview:', s.slice(i, i + 300).replace(/\n/g, ' '));

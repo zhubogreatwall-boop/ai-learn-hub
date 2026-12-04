@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Czerny 599 Practice</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+    background: #111418; color: #e6e9ef; display: flex; flex-direction: column; height: 100vh;
+  }
+  header {
+    padding: 10px 18px; background: #1a1f26; border-bottom: 1px solid #2a313b;
+    display: flex; align-items: center; gap: 16px; flex-wrap: wrap;
+  }
+  h1 { font-size: 15px; margin: 0; font-weight: 600; letter-spacing: .3px; }
+  h1 span { color: #6b7684; font-weight: 400; }
+  .controls { display: flex; gap: 8px; align-items: center; margin-left: auto; flex-wrap: wrap; }
+  button {
+    background: #2a313b; color: #e6e9ef; border: 1px solid #3a4452; padding: 6px 14px;
+    border-radius: 6px; cursor: pointer; font-size: 13px; transition: .15s;
+  }
+  button:hover:not(:disabled) { background: #353e4a; border-color: #4a5666; }
+  button:disabled { opacity: .4; cursor: not-allowed; }
+  button.primary { background: #1f6feb; border-color: #388bfd; }
+  button.primary:hover { background: #2b7dfa; }
+  button.danger { background: #7d2c2c; border-color: #a33333; }
+  select {
+    background: #2a313b; color: #e6e9ef; border: 1px solid #3a4452;
+    padding: 6px 10px; border-radius: 6px; font-size: 13px;
+  }
+  .bpm { display: flex; align-items: center; gap: 6px; font-size: 12px; color: #9aa5b4; }
+  .bpm input { width: 96px; accent-color: #1f6feb; }
+  .bpm span { min-width: 26px; font-variant-numeric: tabular-nums; color: #e6e9ef; font-weight: 600; }
+  #scoreMeta { font-size: 12px; color: #6b7684; }
+  #scoreMeta b { color: #9aa5b4; font-weight: 600; }
+  #status {
+    padding: 6px 12px; border-radius: 6px; font-size: 12px; font-weight: 500;
+    background: #2a313b; color: #9aa5b4; white-space: nowrap;
+  }
+  #status.ok { background: #153d2b; color: #4ade80; }
+  #status.err { background: #4a1f1f; color: #f87171; }
+  #status.busy { background: #3d3415; color: #fbbf24; }
+  main { flex: 1; overflow: auto; padding: 20px; }
+  #score { background: #fff; border-radius: 8px; padding: 16px; min-height: 200px; }
+  #score svg { max-width: 100%; height: auto; }
+  footer {
+    padding: 8px 18px; background: #1a1f26; border-top: 1px solid #2a313b;
+    font-size: 12px; color: #6b7684; display: flex; gap: 20px; align-items: center; flex-wrap: wrap;
+  }
+  footer b { color: #9aa5b4; font-weight: 600; }
+  .stat { display: flex; gap: 6px; align-items: baseline; }
+  .stat .val { font-variant-numeric: tabular-nums; color: #e6e9ef; font-weight: 600; font-size: 13px; }
+  #hint { color: #6b7684; font-size: 12px; }
+  .legend { display: flex; gap: 12px; font-size: 11px; }
+  .legend i { display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin-right: 4px; }
+  .l-ok i { background: #22c55e; }
+  .l-bad i { background: #ef4444; }
+  .l-cur i { background: #3b82f6; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Czerny 599 <span>/ 练习器</span></h1>
+  <div class="controls">
+    <select id="scoreSel">
+      <option value="scores/czerny-599-no1.musicxml">No.1 (demo)</option>
+    </select>
+    <button id="btnMetro">节拍器</button>
+    <label class="bpm">♩<input id="bpm" type="range" min="40" max="160" step="2" value="80"><span id="bpmVal">80</span></label>
+    <select id="beatSel">
+      <option value="4">4/4</option>
+      <option value="3">3/4</option>
+      <option value="2">2/4</option>
+      <option value="6">6/8</option>
+    </select>
+    <span id="scoreMeta"></span>
+    <button id="btnPlay">示范播放</button>
+    <button id="btnMidi">连接 MIDI 键盘</button>
+    <button id="btnStart" class="primary" disabled>开始</button>
+    <button id="btnStop" class="danger" disabled>停止</button>
+    <button id="btnReset">重置</button>
+  </div>
+  <div id="status">未连接键盘</div>
+</header>
+
+<main>
+  <div id="score"></div>
+</main>
+
+<footer>
+  <div class="stat"><b>进度</b><span class="val" id="stProg">0 / 0</span></div>
+  <div class="stat"><b>正确</b><span class="val" id="stOk">0</span></div>
+  <div class="stat"><b>错误</b><span class="val" id="stBad">0</span></div>
+  <div class="stat"><b>准确率</b><span class="val" id="stAcc">—</span></div>
+  <div class="legend">
+    <span class="l-ok"><i></i>正确</span>
+    <span class="l-bad"><i></i>错误</span>
+    <span class="l-cur"><i></i>当前</span>
+  </div>
+  <div id="hint">没连琴也能用：点「节拍器」跟节拍 · 点「示范播放」听旋律 · 用键盘 A–K 试判音</div>
+</footer>
+
+<script src="osmd.min.js"></script>
+<script>
+/* ---------------------------------------------------------------------------
+ * 状态
+ * ------------------------------------------------------------------------- */
+const state = {
+  osmd: null,
+  midiAccess: null,
+  notes: [],        // { midi, staff, measure, timestamp, el, status }
+  cursor: 0,        // 当前应该弹的音索引
+  running: false,
+  stats: { ok: 0, bad: 0 },
+};
+
+const $ = id => document.getElementById(id);
+
+function setStatus(text, cls) {
+  const el = $('status');
+  el.textContent = text;
+  el.className = cls || '';
+}
+
+/* ---------------------------------------------------------------------------
+ * 1. 加载并渲染乐谱
+ * ------------------------------------------------------------------------- */
+async function loadScore(path) {
+  setStatus('加载乐谱…', 'busy');
+  const container = $('score');
+  container.innerHTML = '';
+  state.notes = [];
+  state.cursor = 0;
+  state.stats = { ok: 0, bad: 0 };
+  updateStats();
+
+  const osmd = new opensheetmusicdisplay.OpenSheetMusicDisplay(container, {
+    autoResize: true,
+    drawTitle: false,
+    drawComposer: false,
+    drawCredits: false,
+    drawPartNames: false,
+    drawMeasureNumbers: true,
+    drawingParameters: 'compact',
+    backend: 'svg',
+  });
+  state.osmd = osmd;
+
+  try {
+    await osmd.load(path);
+    osmd.render();
+  } catch (e) {
+    console.error(e);
+    setStatus('乐谱加载失败: ' + e.message, 'err');
+    return;
+  }
+
+  collectNotes();
+  $('btnStart').disabled = false;   // 没连琴也能点开始（用电脑键盘试判音）
+  applyScoreMeta();
+  setStatus(state.midiAccess ? '已就绪，点「开始」' : '乐谱已加载 · 未连接键盘',
+            state.midiAccess ? 'ok' : '');
+}
+
+/* ---------------------------------------------------------------------------
+ * 2. 按「渲染顺序」提取音符，并绑定到 SVG notehead
+ *    OSMD 2.x 的 measureList 是 stave 优先（RH 全部 → LH 全部），
+ *    和 DOM 里 .vf-notehead 的出现顺序一致，所以不能按时间重排。
+ * ------------------------------------------------------------------------- */
+function readFraction(ts) {
+  if (!ts) return 0;
+  if (typeof ts.realValue === 'number') return ts.realValue;   // OSMD 2.x
+  if (typeof ts.RealValue === 'number') return ts.RealValue;   // 旧版
+  return 0;
+}
+
+function collectNotes() {
+  const gs = state.osmd && state.osmd.GraphicSheet;
+  if (!gs) { console.warn('无 GraphicSheet'); return; }
+
+  const measureList = gs.measureList || gs.MeasureList || [];
+  const flat = [];
+
+  // measureList 的 staff 维度是「按 time-slice 交错」的（RH,LH,RH,LH…），
+  // 而 DOM 渲染顺序是「stave 优先」（RH 全部 → LH 全部）。
+  // 因此外层循环 staff、内层循环 measure，才能和 DOM 对齐。
+  const staffCount = Math.max(1, gs.numberOfStaves || gs.NumberOfStaves || 2);
+
+  for (let staffIdx = 0; staffIdx < staffCount; staffIdx++) {
+    for (const measure of measureList) {
+      if (!measure) continue;
+      const sm = measure[staffIdx];
+      if (!sm || !sm.staffEntries) continue;
+      const measureNr = sm.measureNumber || sm.MeasureNumber || 0;
+
+      for (const se of sm.staffEntries) {
+        if (!se || !se.graphicalVoiceEntries) continue;
+        const tsAbs = se.getAbsoluteTimestamp
+          ? readFraction(se.getAbsoluteTimestamp())
+          : readFraction(se.relInMeasureTimestamp);
+
+        for (const ve of se.graphicalVoiceEntries) {
+          if (!ve.notes) continue;
+          for (const ng of ve.notes) {
+            const srcNote = ng.sourceNote;
+            if (!srcNote) continue;
+            if (srcNote.isRestFlag) continue;            // 跳过休止符
+            const midi = srcNote.halfTone;               // 直接就是 MIDI 编号
+            if (typeof midi !== 'number') continue;
+            const durFrac = srcNote.length && typeof srcNote.length.realValue === 'number'
+              ? srcNote.length.realValue : 0.25;         // 以全音符为单位（1/4 = 四分音符）
+            flat.push({
+              midi,
+              staff: staffIdx,
+              measure: measureNr,
+              timestamp: tsAbs,
+              dur: durFrac,
+              el: null,
+              status: null,
+            });
+          }
+        }
+      }
+    }
+  }
+
+  // 绑定 SVG：渲染顺序 = 上面的遍历顺序
+  const heads = document.querySelectorAll('#score svg .vf-notehead');
+  if (heads.length === flat.length) {
+    flat.forEach((n, i) => { n.el = heads[i]; });
+  } else {
+    console.warn(`notehead 数量 (${heads.length}) 与音符数 (${flat.length}) 不一致，跳过视觉绑定`);
+  }
+
+  state.notes = flat;
+  updateStats();
+  console.log(`提取音符 ${flat.length} 个，已绑定 ${flat.filter(n => n.el).length} 个 SVG 元素`);
+}
+
+/* ---------------------------------------------------------------------------
+ * 3. MIDI 连接
+ * ------------------------------------------------------------------------- */
+async function connectMidi() {
+  if (!navigator.requestMIDIAccess) {
+    setStatus('此浏览器不支持 Web MIDI', 'err');
+    return;
+  }
+  setStatus('请求 MIDI 权限…', 'busy');
+  try {
+    const access = await navigator.requestMIDIAccess({ sysex: false });
+    state.midiAccess = access;
+
+    const attach = () => {
+      const inputs = [...access.inputs.values()];
+      if (!inputs.length) {
+        setStatus('未发现 MIDI 设备', 'err');
+        return;
+      }
+      inputs.forEach(input => { input.onmidimessage = onMidiMessage; });
+      setStatus('已连接: ' + inputs.map(i => i.name).join(', '), 'ok');
+      $('btnStart').disabled = state.notes.length === 0;
+    };
+
+    attach();
+    access.onstatechange = e => {
+      console.log('MIDI 状态变化:', e.port.name, e.port.state);
+      attach();
+    };
+  } catch (e) {
+    console.error(e);
+    setStatus('MIDI 连接失败: ' + e.message, 'err');
+  }
+}
+
+/* ---------------------------------------------------------------------------
+ * 4. MIDI 消息处理 + 音准判断
+ * ------------------------------------------------------------------------- */
+function onMidiMessage(msg) {
+  const [status, note, velocity] = msg.data;
+  const type = status & 0xf0;
+  if (type !== 0x90 || velocity === 0) return;   // 只处理 note on
+  handleNoteInput(note, velocity);
+}
+
+const MATCH_WINDOW = 3;   // 在当前位置往后 3 个音内找匹配（容忍小失误）
+
+function handleNoteInput(midiNote, velocity) {
+  if (!state.running) return;
+  if (state.cursor >= state.notes.length) return;
+
+  let found = -1;
+  for (let i = 0; i < MATCH_WINDOW; i++) {
+    const idx = state.cursor + i;
+    if (idx >= state.notes.length) break;
+    if (state.notes[idx].midi === midiNote) { found = idx; break; }
+  }
+
+  if (found === -1) {
+    state.stats.bad++;
+    flashError();
+    updateStats();
+    return;
+  }
+
+  // 跳过的中间音算错
+  const skipped = found - state.cursor;
+  if (skipped > 0) {
+    for (let i = state.cursor; i < found; i++) {
+      markNote(i, 'bad', 0);
+      state.stats.bad++;
+    }
+  }
+
+  markNote(found, 'ok', velocity);
+  state.stats.ok++;
+  state.cursor = found + 1;
+  updateStats();
+
+  if (state.cursor >= state.notes.length) finish();
+}
+
+/* ---------------------------------------------------------------------------
+ * 5. 视觉反馈
+ * ------------------------------------------------------------------------- */
+function markNote(index, status, velocity) {
+  const n = state.notes[index];
+  if (!n) return;
+  n.status = status;
+  if (!n.el) return;
+  // 力度分档：轻 → 深绿，中 → 绿，重 → 亮绿
+  const color = status === 'ok'
+    ? (velocity < 45 ? '#15803d' : velocity > 100 ? '#4ade80' : '#22c55e')
+    : '#ef4444';
+  try {
+    n.el.style.fill = color;
+    n.el.style.stroke = color;
+  } catch (e) { /* ignore */ }
+}
+
+function flashError() {
+  document.body.style.transition = 'background .08s';
+  document.body.style.background = '#2a1414';
+  setTimeout(() => { document.body.style.background = '#111418'; }, 110);
+}
+
+/* ---------------------------------------------------------------------------
+ * 6. 统计 & 控制
+ * ------------------------------------------------------------------------- */
+function updateStats() {
+  const total = state.notes.length;
+  $('stProg').textContent = `${state.cursor} / ${total}`;
+  $('stOk').textContent = state.stats.ok;
+  $('stBad').textContent = state.stats.bad;
+  const done = state.stats.ok + state.stats.bad;
+  $('stAcc').textContent = done ? Math.round(state.stats.ok / done * 100) + '%' : '—';
+}
+
+function start() {
+  if (!state.notes.length) { setStatus('乐谱还没加载', 'err'); return; }
+  reset();
+  state.running = true;
+  $('btnStart').disabled = true;
+  $('btnStop').disabled = false;
+  setStatus('弹奏中…', 'busy');
+  $('hint').textContent = '弹吧，对的音变绿，错的音变红';
+}
+
+function stop() {
+  stopMetro();
+  stopPlay();
+  state.running = false;
+  $('btnStart').disabled = false;
+  $('btnStop').disabled = true;
+  setStatus('已停止', '');
+}
+
+function reset() {
+  state.running = false;
+  state.cursor = 0;
+  state.stats = { ok: 0, bad: 0 };
+  for (const n of state.notes) {
+    if (n.el) { n.el.style.fill = ''; n.el.style.stroke = ''; }
+    n.status = null;
+  }
+  updateStats();
+  $('btnStart').disabled = false;
+  $('btnStop').disabled = true;
+  $('hint').textContent = '按「开始」重新练一遍';
+}
+
+function finish() {
+  state.running = false;
+  $('btnStart').disabled = false;
+  $('btnStop').disabled = true;
+  const done = state.stats.ok + state.stats.bad;
+  const acc = done ? Math.round(state.stats.ok / done * 100) : 100;
+  setStatus(`完成！准确率 ${acc}%`, 'ok');
+  $('hint').textContent = `完成 · 正确 ${state.stats.ok} · 错误 ${state.stats.bad} · 准确率 ${acc}%`;
+}
+
+/* ---------------------------------------------------------------------------
+ * 6.5 从乐谱读出拍号与速度：节拍器默认跟随谱面
+ * ------------------------------------------------------------------------- */
+function applyScoreMeta() {
+  const sheet = state.osmd && state.osmd.Sheet;
+  if (!sheet) return;
+
+  let num = null, den = null;
+  try {
+    const m0 = sheet.SourceMeasures && sheet.SourceMeasures[0];
+    const ts = m0 && (m0.TimeSignature || m0.ActiveTimeSignature);
+    if (ts && ts.Numerator) { num = ts.Numerator; den = ts.Denominator; }
+  } catch (e) { /* ignore */ }
+
+  if (num && den) {
+    audio.beatsPerBar = num;
+    const label = num + '/' + den;
+    const sel = $('beatSel');
+    let opt = [...sel.options].find(o => o.textContent.trim() === label);
+    if (!opt) {
+      opt = document.createElement('option');
+      opt.textContent = label;
+      opt.value = String(num);
+      sel.appendChild(opt);
+    }
+    sel.value = opt.value;
+  }
+
+  let bpm = null;
+  try {
+    const t = sheet.DefaultStartTempoInBpm;
+    if (t && t > 0) bpm = Math.round(t);
+  } catch (e) { /* ignore */ }
+  if (bpm) {
+    audio.bpm = bpm;
+    $('bpm').value = String(bpm);
+    $('bpmVal').textContent = bpm;
+  }
+
+  const parts = [];
+  if (num && den) parts.push('拍号 <b>' + num + '/' + den + '</b>（谱面）');
+  parts.push('♩=<b>' + audio.bpm + '</b>' + (bpm ? '（谱面）' : '（谱面未标·默认）'));
+  $('scoreMeta').innerHTML = parts.join(' · ');
+}
+
+/* ---------------------------------------------------------------------------
+ * 7. 音频：节拍器 + 示范播放（没有 MIDI 琴也能用）
+ * ------------------------------------------------------------------------- */
+const audio = {
+  ctx: null, metroOn: false, timer: null, nextClick: 0, beat: 0,
+  bpm: 80, beatsPerBar: 4,
+  playOn: false, playTimers: [], playNodes: [],
+};
+
+function ensureAudio() {
+  if (!audio.ctx) audio.ctx = new (window.AudioContext || window.webkitAudioContext)();
+  if (audio.ctx.state === 'suspended') audio.ctx.resume();
+  return audio.ctx;
+}
+
+function clickTick(accent) {
+  const ctx = ensureAudio();
+  const t = ctx.currentTime;
+  const o = ctx.createOscillator(), g = ctx.createGain();
+  o.type = 'square';
+  o.frequency.value = accent ? 1568 : 988;
+  g.gain.setValueAtTime(0.0001, t);
+  g.gain.exponentialRampToValueAtTime(accent ? 0.32 : 0.16, t + 0.008);
+  g.gain.exponentialRampToValueAtTime(0.0001, t + 0.055);
+  o.connect(g); g.connect(ctx.destination);
+  o.start(t); o.stop(t + 0.07);
+}
+
+function startMetro() {
+  ensureAudio();
+  audio.metroOn = true;
+  audio.beat = 0;
+  audio.nextClick = audio.ctx.currentTime + 0.06;
+  $('btnMetro').classList.add('primary');
+  $('btnMetro').textContent = '节拍器 开';
+  clearInterval(audio.timer);
+  audio.timer = setInterval(() => {
+    if (!audio.ctx) return;
+    while (audio.nextClick < audio.ctx.currentTime + 0.2) {
+      clickTick(audio.beat % audio.beatsPerBar === 0);
+      audio.nextClick += 60 / audio.bpm;
+      audio.beat++;
+    }
+  }, 25);
+  setStatus('节拍器 ♩=' + audio.bpm + ' · ' + audio.beatsPerBar + '/4', 'busy');
+}
+
+function stopMetro() {
+  audio.metroOn = false;
+  clearInterval(audio.timer);
+  audio.timer = null;
+  $('btnMetro').classList.remove('primary');
+  $('btnMetro').textContent = '节拍器';
+  if (!audio.playOn) setStatus('节拍器已关闭', '');
+}
+
+function tone(midi, when, durSec, gainV) {
+  const ctx = audio.ctx;
+  if (!ctx) return;
+  const o = ctx.createOscillator(), g = ctx.createGain();
+  o.type = 'triangle';
+  o.frequency.value = 440 * Math.pow(2, (midi - 69) / 12);
+  const end = when + Math.max(0.12, durSec * 0.92);
+  g.gain.setValueAtTime(0.0001, when);
+  g.gain.exponentialRampToValueAtTime(gainV, when + 0.02);
+  g.gain.exponentialRampToValueAtTime(0.0001, end);
+  o.connect(g); g.connect(ctx.destination);
+  o.start(when); o.stop(end + 0.05);
+  audio.playNodes.push(o);
+}
+
+function stopPlay() {
+  audio.playOn = false;
+  audio.playTimers.forEach((t) => clearTimeout(t));
+  audio.playTimers = [];
+  audio.playNodes.forEach((n) => { try { n.stop(); } catch (e) { /* */ } });
+  audio.playNodes = [];
+  $('btnPlay').classList.remove('primary');
+  $('btnPlay').textContent = '示范播放';
+  state.notes.forEach((n) => {
+    if (n.el && n.status === 'cur') { n.el.style.fill = ''; n.el.style.stroke = ''; n.status = null; }
+  });
+}
+
+function playScore() {
+  if (!state.notes.length) { setStatus('乐谱还没加载', 'err'); return; }
+  stopPlay();
+  ensureAudio();
+  const beat = 60 / audio.bpm;
+  const wholeSec = beat * 4;
+  const t0 = state.notes.reduce((m, n) => Math.min(m, n.timestamp || 0), Infinity);
+  const startAt = audio.ctx.currentTime + 0.15;
+  audio.playOn = true;
+  $('btnPlay').classList.add('primary');
+  $('btnPlay').textContent = '播放中…';
+
+  let lastSec = 0;
+  state.notes.forEach((n) => {
+    const sec = ((n.timestamp || 0) - t0) * wholeSec;
+    const durSec = (n.dur || 0.25) * wholeSec;
+    lastSec = Math.max(lastSec, sec + durSec);
+    tone(n.midi, startAt + sec, durSec, 0.22);
+    const t = setTimeout(() => {
+      if (!audio.playOn) return;
+      if (n.el) { n.el.style.fill = '#2563eb'; n.el.style.stroke = '#2563eb'; n.status = 'cur'; }
+    }, sec * 1000 + 150);
+    audio.playTimers.push(t);
+  });
+  const endT = setTimeout(() => { stopPlay(); setStatus('播放结束', ''); }, (lastSec + 0.4) * 1000 + 150);
+  audio.playTimers.push(endT);
+  setStatus('示范播放中 · ♩=' + audio.bpm, 'busy');
+}
+
+/* ---------------------------------------------------------------------------
+ * 8. 事件绑定
+ * ------------------------------------------------------------------------- */
+$('btnMidi').onclick = connectMidi;
+$('btnStart').onclick = start;
+$('btnStop').onclick = stop;
+$('btnReset').onclick = reset;
+$('scoreSel').onchange = e => loadScore(e.target.value);
+$('btnMetro').onclick = () => (audio.metroOn ? stopMetro() : startMetro());
+$('btnPlay').onclick = () => (audio.playOn ? stopPlay() : playScore());
+$('bpm').oninput = e => {
+  audio.bpm = Number(e.target.value);
+  $('bpmVal').textContent = audio.bpm;
+};
+$('beatSel').onchange = e => { audio.beatsPerBar = Number(e.target.value); };
+
+// 调试：没有 MIDI 键盘时用电脑键盘试（A=C4 … K=C5）
+window.addEventListener('keydown', e => {
+  const map = { 'a':60,'s':62,'d':64,'f':65,'g':67,'h':69,'j':71,'k':72 };
+  if (map[e.key] !== undefined) handleNoteInput(map[e.key], 80);
+});
+
+loadScore('scores/czerny-599-no1.musicxml');
+</script>
+</body>
+</html>

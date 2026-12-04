@@ -1,0 +1,10 @@
+const {DatabaseSync}=require('node:sqlite');
+const fs=require('fs');
+const db=new DatabaseSync('D:/hermes/cron/executions.db',{readOnly:true});
+const q=(s,...a)=>db.prepare(s).all(...a);
+const out={};
+out.by_job=q("SELECT job_id, COUNT(*) c, MIN(claimed_at) mn, MAX(claimed_at) mx FROM executions WHERE claimed_at LIKE '2026-10-2%' GROUP BY job_id");
+out.recent24=q("SELECT id, job_id, status, claimed_at, finished_at, error FROM executions WHERE claimed_at >= '2026-10-25T03:00:00' ORDER BY claimed_at");
+out.pmax=q("SELECT MAX(claimed_at) mx FROM executions");
+fs.writeFileSync('scripts/_probe_day78i_out.json',JSON.stringify(out,null,1));
+console.log(JSON.stringify(out,null,1));

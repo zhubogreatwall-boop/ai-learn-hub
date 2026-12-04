@@ -1,0 +1,44 @@
+﻿---- 11417 | user | 2026-10-20 07:53:46 | 20260810_171619_9b2506ba
+你知道rea么，最近比较火，逆向工程
+---- 11418 | assistant | 2026-10-20 07:53:52 | 20260810_171619_9b2506ba
+让我查一下（可能是新出的工具/项目）：
+---- 11419 | tool | 2026-10-20 07:53:56 | 20260810_171619_9b2506ba
+{"output": "=== B站搜 REA 逆向 ===\n\r\n======================================================================\r\n### 关键词：REA 逆向工程\r\n\r\n1. 逆向一切的REA，到底是个啥？是真的厉害还是又一场流量狂欢？\r\n   ▶ 播放 120,268 | 赞 3,531 | UP: 轩辕的编程宇宙 | 12:40\r\n   https://www.bilibili.com/video/BV1yEWw63EMV\r\n2. 一夜爆火的REA到底是什么来头？互联网公司岌岌！\r\n   ▶ 播放 31,180 | 赞 555 | UP: 杜雨说AI | 3:50\r\n   https://www.bilibili.com/video/BV1vop76qEbK\r\n3.
+---- 11420 | assistant | 2026-10-20 07:54:00 | 20260810_171619_9b2506ba
+**找到了！REA 是最近爆火的「AI 逆向一切」开源工具**。查它的 GitHub 仓库：
+---- 11421 | tool | 2026-10-20 07:54:06 | 20260810_171619_9b2506ba
+{"output": "########## REA+reverse+engineering ##########\n⭐   2751 | onethawt/reverseengineering-reading-list | A list of Reverse Engineering articles, books, and papers\r\n⭐    794 | Zfinix/eleven | Agent-first reverse engineering for macOS, Windows and Linux: any ACP \r\n⭐    701 | lkimuk/ReArk | An intelligent reverse engineering and AI-assisted analysis tool for H\r\n⭐    285 | songshikang011
+---- 11422 | assistant | 2026-10-20 07:54:11 | 20260810_171619_9b2506ba
+查到多个相关项目，但那个"4天4.5万星"的爆火仓库还没定位。按时间筛选找：
+---- 11423 | tool | 2026-10-20 07:54:15 | 20260810_171619_9b2506ba
+{"output": "=== 最近创建的逆向工程项目（按星排序）===\n总数: 2417\r\n⭐  8452 | rehan-remade/universal-modder | 创建:2026-09-30 | Point Claude at any game. Skills, tools and the fal MCP that let \r\n⭐  1708 | angusdevgo/Seep-Reverse-Lab | 创建:2026-09-23 | Agent-Native multi-platform reverse engineering and CWE-602 clien\r\n⭐   922 | morluto/awesome-reverse-engineering | 创建:2026-10-09 | Curated reverse-engineering tools 
+---- 11424 | assistant | 2026-10-20 07:54:19 | 20260810_171619_9b2506ba
+**找到了！`morluto/rea` —— 33.6 万星！**（Reverse Engineer Anything）看它是什么：
+---- 11425 | tool | 2026-10-20 07:54:23 | 20260810_171619_9b2506ba
+{"output": "仓库: morluto/rea | ⭐ 336448\r\n创建: 2026-04-14T00:51:32Z | 更新: 2026-10-19T23:21:59Z\r\n语言: TypeScript | 大小: 87434 KB\r\n描述: Reverse engineer anything with agents, from app behavior down to native binaries.\r\n主页: https://rea.tools\r\n话题: ['agent-skills', 'ai-agents', 'binary-analysis', 'claude-code', 'cli', 'codex', 'cordis', 'decompiler', 'developer-tools', 'dsh', 'dsh-plugin', 'ghidra'
+---- 11426 | assistant | 2026-10-20 07:54:31 | 20260810_171619_9b2506ba
+**知道了！REA = Reverse Engineer Anything（逆向任何东西）**，确实现象级：
+
+# 🔍 REA 是什么
+
+| 项 | 值 |
+|---|---|
+| 仓库 | **morluto/rea** |
+| 星标 | **336,448 ⭐**（33.6 万！现象级）|
+| 创建 | 2026-04-14（半年涨到 33 万星）|
+| 语言 | TypeScript |
+| 官网 | rea.tools |
+| 定位 | **一个 MCP 工具，让你的 AI agent 能逆向分析任何软件** |
+
+## 它能分析什么
+
+```
+① 原生二进制（native binaries）— 通过 Hopper / Ghidra / IDA
+② JavaScript / Electron 应用
+③ .NET 程序集
+④ 网站
+```
+
+## 核心价值（它的原话）
+
+> "**看

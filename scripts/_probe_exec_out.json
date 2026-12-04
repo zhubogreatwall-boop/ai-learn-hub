@@ -1,0 +1,82 @@
+{
+ "cols": [
+  "id",
+  "job_id",
+  "source",
+  "process_id",
+  "pid",
+  "process_started_at",
+  "status",
+  "claimed_at",
+  "started_at",
+  "finished_at",
+  "error"
+ ],
+ "recent": [
+  {
+   "id": "5a4ab125571247abb24b67faa7f46f83",
+   "job_id": "1face4bd2e78",
+   "source": "builtin",
+   "process_id": "289bb934b25c4e4e9e33666d4ddeafa8",
+   "pid": 17696,
+   "process_started_at": 179294541729,
+   "status": "completed",
+   "claimed_at": "2026-10-27T03:00:14.317651+08:00",
+   "started_at": "2026-10-27T03:00:14.363660+08:00",
+   "finished_at": "2026-10-27T03:03:48.139731+08:00",
+   "error": null
+  },
+  {
+   "id": "c982816272ca4467a360bbade91949c2",
+   "job_id": "1face4bd2e78",
+   "source": "builtin",
+   "process_id": "289bb934b25c4e4e9e33666d4ddeafa8",
+   "pid": 17696,
+   "process_started_at": 179294541729,
+   "status": "completed",
+   "claimed_at": "2026-10-26T03:00:17.128325+08:00",
+   "started_at": "2026-10-26T03:00:17.177252+08:00",
+   "finished_at": "2026-10-26T03:07:34.538876+08:00",
+   "error": null
+  },
+  {
+   "id": "b6323f97fd144cb5a22ccc2b9d1c9893",
+   "job_id": "1face4bd2e78",
+   "source": "builtin",
+   "process_id": "1e44f62e44ea4791860b5011edb2c84f",
+   "pid": 17420,
+   "process_started_at": 179284326183,
+   "status": "completed",
+   "claimed_at": "2026-10-25T03:00:43.477013+08:00",
+   "started_at": "2026-10-25T03:00:43.516624+08:00",
+   "finished_at": "2026-10-25T03:04:06.550366+08:00",
+   "error": null
+  },
+  {
+   "id": "7015c3c8593e4e21a3108c2d1431294e",
+   "job_id": "1face4bd2e78",
+   "source": "builtin",
+   "process_id": "30587b51be884d90a21612ad55025376",
+   "pid": 8248,
+   "process_started_at": 178967359863,
+   "status": "completed",
+   "claimed_at": "2026-10-24T03:00:15.880198+08:00",
+   "started_at": "2026-10-24T03:00:15.937913+08:00",
+   "finished_at": "2026-10-24T03:03:27.142701+08:00",
+   "error": null
+  },
+  {
+   "id": "b76b663786684316923d464eee4772be",
+   "job_id": "1face4bd2e78",
+   "source": "builtin",
+   "process_id": "30587b51be884d90a21612ad55025376",
+   "pid": 8248,
+   "process_started_at": 178967359863,
+   "status": "completed",
+   "claimed_at": "2026-10-23T03:00:21.289741+08:00",
+   "started_at": "2026-10-23T03:00:21.342705+08:00",
+   "finished_at": "2026-10-23T03:04:10.270870+08:00",
+   "error": null
+  }
+ ]
+}

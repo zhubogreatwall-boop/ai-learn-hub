@@ -1,0 +1,11 @@
+const fs = require('fs');
+const s = fs.readFileSync('D:/ProgramData/boboblog/ai-learn-hub/app/data/diary.ts', 'utf8');
+const count = (needle) => s.split(needle).length - 1;
+console.log('斗篷 T-55 count =', count('day: "斗篷 T-55"'));
+console.log('斗篷 T-54 count =', count('day: "斗篷 T-54"'));
+console.log('Day 77 count =', count('day: "Day 77"'));
+const marker = 'export const diaryEntries: DiaryEntry[] = [';
+const idx = s.indexOf(marker) + marker.length;
+console.log('HEAD:', s.slice(idx, idx + 130).replace(/\r?\n/g, ' | '));
+const order = [...s.matchAll(/day:\s*"([^"]+)"/g)].slice(1, 5).map((m) => m[1]);
+console.log('order:', order.join(' -> '));

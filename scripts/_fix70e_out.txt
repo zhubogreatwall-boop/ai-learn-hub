@@ -1,0 +1,5 @@
+﻿LEN=253
+first char code=20
+last 40 as hex: 646520e78eafe5a283202b20e9858de4b880e4b8aa204d4350efbc8c323020e58886e9929fefbc8ce883bde8af95e68891e5b0b1e8af95efbc8ce4bda0e8afb4e4b880e5a3b0e5b0b1e8a18ce380822a2ae3808d2a2a
+count of \u escapes: 0
+char at 248-253 codes: 2a,2a,300d,2a,2a

@@ -1,0 +1,115 @@
+{
+ "last_human_local": "2026-10-20 07:53:46",
+ "hours_since_last_human_to_1026_0200": "138.1",
+ "hours_since_last_human_to_session_start": "115.1",
+ "last_human_id": 11417,
+ "sessions7": [
+  {
+   "id": "cron_1face4bd2e78_20261019_030042",
+   "started_at": 1792350042.9668562,
+   "ended_at": 1792350166.0006616,
+   "end_reason": "cron_complete",
+   "message_count": 49,
+   "api_call_count": 22,
+   "cache_read_tokens": 690176,
+   "start": "2026-10-19 03:00:42",
+   "dur": 123
+  },
+  {
+   "id": "cron_1face4bd2e78_20261020_030037",
+   "started_at": 1792436437.7643886,
+   "ended_at": 1792436641.0032532,
+   "end_reason": "cron_complete",
+   "message_count": 86,
+   "api_call_count": 41,
+   "cache_read_tokens": 1493632,
+   "start": "2026-10-20 03:00:37",
+   "dur": 203
+  },
+  {
+   "id": "cron_1face4bd2e78_20261021_030034",
+   "started_at": 1792522835.58097,
+   "ended_at": 1792522981.8737292,
+   "end_reason": "cron_complete",
+   "message_count": 60,
+   "api_call_count": 29,
+   "cache_read_tokens": 853888,
+   "start": "2026-10-21 03:00:35",
+   "dur": 146
+  },
+  {
+   "id": "cron_1face4bd2e78_20261022_030028",
+   "started_at": 1792609229.1276517,
+   "ended_at": 1792609351.3229306,
+   "end_reason": "cron_complete",
+   "message_count": 55,
+   "api_call_count": 27,
+   "cache_read_tokens": 784512,
+   "start": "2026-10-22 03:00:29",
+   "dur": 122
+  },
+  {
+   "id": "cron_1face4bd2e78_20261023_030021",
+   "started_at": 1792695622.0477862,
+   "ended_at": 1792695849.3737075,
+   "end_reason": "cron_complete",
+   "message_count": 72,
+   "api_call_count": 33,
+   "cache_read_tokens": 1420928,
+   "start": "2026-10-23 03:00:22",
+   "dur": 227
+  },
+  {
+   "id": "cron_1face4bd2e78_20261024_030016",
+   "started_at": 1792782016.4903984,
+   "ended_at": 1792782206.1947472,
+   "end_reason": "cron_complete",
+   "message_count": 77,
+   "api_call_count": 33,
+   "cache_read_tokens": 1161344,
+   "start": "2026-10-24 03:00:16",
+   "dur": 190
+  },
+  {
+   "id": "cron_1face4bd2e78_20261025_030045",
+   "started_at": 1792868449.5995054,
+   "ended_at": 1792868645.6146362,
+   "end_reason": "cron_complete",
+   "message_count": 54,
+   "api_call_count": 25,
+   "cache_read_tokens": 791168,
+   "start": "2026-10-25 03:00:49",
+   "dur": 196
+  }
+ ],
+ "daily": [
+  {
+   "date": "2026-10-19",
+   "rows": "assistant:71 tool:65 user:11"
+  },
+  {
+   "date": "2026-10-20",
+   "rows": "assistant:57 tool:57 user:4"
+  },
+  {
+   "date": "2026-10-21",
+   "rows": "assistant:29 tool:30 user:1"
+  },
+  {
+   "date": "2026-10-22",
+   "rows": "assistant:27 tool:27 user:1"
+  },
+  {
+   "date": "2026-10-23",
+   "rows": "assistant:33 tool:38 user:1"
+  },
+  {
+   "date": "2026-10-24",
+   "rows": "assistant:33 tool:43 user:1"
+  },
+  {
+   "date": "2026-10-25",
+   "rows": "assistant:25 tool:28 user:1"
+  }
+ ]
+}

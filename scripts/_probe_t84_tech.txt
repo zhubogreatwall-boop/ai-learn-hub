@@ -1,0 +1,142 @@
+===== errors.log 2026-11-19 =====
+count: 17
+2026-11-19 03:00:38,932 WARNING cron.scheduler: Job '1face4bd2e78': SKIPPED — global inference config drifted since creation (model 'deepseek-v4-flash' -> 'deepseek-v4-1-flash-economy-261017') and this job is unpinned. Skipped to prevent unintended spend. Pin explicitly to proceed: `cronjob action=update job_id=1face4bd2e78 provider=<p> model=<m>`.
+2026-11-19 03:00:38,947 ERROR cron.scheduler: Job '斗篷日记' failed: RuntimeError: Skipped to prevent unintended spend: global inference config drifted since this job was created (model 'deepseek-v4-flash' -> 'deepseek-v4-1-flash-economy-261017'), and this job is unpinned. No inference call was made. To run on the new config, pin it explicitly: `cronjob action=update job_id=1face4bd2e78 provider=<prov
+2026-11-19 10:34:08,753 WARNING [20260810_171619_9b2506ba] agent.tool_executor: Tool computer_use returned error (0.58s): {"error": "computer_use backend unavailable: cua-driver session setup failed: unhandled errors in a TaskGroup (1 sub-exception)", "hint": "If the cua-driver binary is missing, run `hermes computer-use
+2026-11-19 10:34:20,561 WARNING [20260810_171619_9b2506ba] agent.tool_executor: Tool terminal returned error (0.31s): {"output": "/c/Users/Mechrevo/AppData/Roaming/VoiceStudio\n=== 数据目录内容 ===\n--- /c/Users/Mechrevo/AppData/Roaming/VoiceStudio\ntotal 271K\n-rw-r--r-- 1 Mechrevo 197121  144 11月 19 10:33 backend.json\nd
+2026-11-19 12:11:06,761 WARNING [20260810_171619_9b2506ba] agent.tool_executor: Tool terminal returned error (0.22s): {"output": "1:export interface CourseBlock {\n7:export interface CourseLesson {\n18:export const courses: CourseLesson[] = [\n107:export interface SeriesLesson {\n115:export interface CourseSeries {\n
+2026-11-19 12:15:02,500 WARNING [20260810_171619_9b2506ba] agent.tool_executor: Tool memory returned error (0.01s): {"success": false, "error": "Operation 1 (replace): no entry matched '好内容靠对话式引导;Studio=棋盘'. No operations were applied (batch is all-or-nothing).", "current_entries": ["家宽IPv6;花生壳443→学习站:3000,外网 https
+2026-11-19 12:15:23,653 WARNING [20260810_171619_9b2506ba] agent.tool_executor: Tool memory returned error (0.00s): {"success": false, "error": "After applying all 7 operations, memory would be at 2,287/2,200 chars -- over the limit. Remove or shorten more entries in the same batch (see current_entries below), then
+2026-11-19 12:15:42,143 WARNING [20260810_171619_9b2506ba] agent.tool_executor: Tool memory returned error (0.00s): {"success": false, "error": "After applying all 10 operations, memory would be at 2,209/2,200 chars -- over the limit. Remove or shorten more entries in the same batch (see current_entries below), the
+2026-11-19 12:15:51,961 WARNING [20260810_171619_9b2506ba] agent.tool_executor: Tool memory returned error (0.01s): {"success": false, "done": true, "error": "Memory consolidation failed 4 times this turn. Stop retrying memory calls — leave memory unchanged for now and continue with your reply to the user. The fact
+2026-11-19 12:16:03,526 WARNING [20260810_171619_9b2506ba] agent.tool_executor: Tool skill_manage returned error (0.41s): {"success": false, "error": "Escape-drift detected: old_string and new_string contain the literal sequence '\\\\\"' but the matched region of the file does not. This is almost always a tool-call seria
+2026-11-19 16:33:13,146 WARNING [20260810_171619_9b2506ba] agent.tool_executor: Tool terminal returned error (1.42s): {"output": "https://qqs7y1hozd1.feishu.cn/wiki/QnPwwpKgKiGpFCkUrs7ciMIbnff → 302 0B\r\nhttps://v11enp9ok1h.feishu.cn/wiki/KiIvwdFOciiqqNkwKzTcmn88ndL → 302 0B", "exit_code": 23, "error": null}
+2026-11-19 16:34:04,913 WARNING agent.chat_completion_helpers: Discarding chunk from superseded stream attempt 1 (discarded_chunks=1 discarded_bytes=420)
+2026-11-19 16:34:06,954 WARNING agent.chat_completion_helpers: Streaming attempt superseded by a newer stream; stopping consumption to preserve the single-writer invariant (model=deepseek-v4-1-flash-economy-261017).
+2026-11-19 16:34:27,661 WARNING [20260810_171619_9b2506ba] agent.tool_executor: Tool terminal returned error (10.84s): {"output": "点击直接跳转（飞书 wiki）\n���� /fde �� 200", "exit_code": 23, "error": null}
+2026-11-19 20:14:19,093 WARNING [20260810_171619_9b2506ba] agent.tool_executor: Tool terminal returned error (11.22s): {"output": "飞书: 0 success\r\nPG: 0 \r\nrecord_id: reczz28bX41tXDbK\r\n写入 D:\\ProgramData\\boboblog\\ai-learn-hub\\app\\data\\ideas.ts，条数 59\r\n\n[Command interrupted]", "exit_code": 130, "error": null
+2026-11-19 20:14:31,745 WARNING [20260810_171619_9b2506ba] agent.tool_executor: Tool terminal returned error (0.85s): {"output": "59\r\n\r\ncourse �� 200\r\nsolo-company/01 �� 200", "exit_code": 23, "error": null}
+2026-11-19 21:16:36,494 WARNING [20260810_171619_9b2506ba] agent.tool_executor: Tool skill_manage returned error (0.11s): {"success": false, "error": "Refusing background curator patch for skill 'remote-task-dispatch': the current SKILL.md content has not been loaded in this review turn. Call skill_view(name) for SKILL.m
+
+===== D:/hermes/项目 =====
+total files: 197
+newest 15:
+2026/11/18 12:08:01  4068B  D:\hermes\项目\NC65逆向分析\01-拆解计划.md
+2026/11/18 12:07:45  5196B  D:\hermes\项目\NC65逆向分析\报告\10-设计取舍汇总.md
+2026/11/18 12:07:22  3827B  D:\hermes\项目\NC65逆向分析\报告\09-业务模块一致性.md
+2026/11/18 12:06:51  5228B  D:\hermes\项目\NC65逆向分析\报告\08-集成与外围.md
+2026/11/18 12:06:04  4909B  D:\hermes\项目\NC65逆向分析\报告\07-报表体系.md
+2026/11/18 12:05:15  4904B  D:\hermes\项目\NC65逆向分析\报告\06-会计平台与总账.md
+2026/11/18 12:04:42  4618B  D:\hermes\项目\NC65逆向分析\报告\05-权限体系.md
+2026/11/18 12:04:02  4399B  D:\hermes\项目\NC65逆向分析\报告\04-基础档案.md
+2026/11/18 11:58:45  4601B  D:\hermes\项目\NC65逆向分析\报告\03-分层与契约.md
+2026/11/18 09:53:16  4382B  D:\hermes\项目\NC65逆向分析\报告\02-启动与配置.md
+2026/11/17 19:10:57  5496B  D:\hermes\项目\NC65逆向分析\报告\01-平台内核.md
+2026/11/17 16:32:26  4422B  D:\hermes\项目\NC65逆向分析\99-归档\标准与计划-v1未采用\04-输出标准与验收.md
+2026/11/17 16:11:18  1859B  D:\hermes\项目\NC65逆向分析\99-归档\看板-v1未采用.md
+2026/11/17 16:11:08  3705B  D:\hermes\项目\NC65逆向分析\99-归档\标准与计划-v1未采用\02-分析计划.md
+2026/11/17 15:59:49  3592B  D:\hermes\项目\NC65逆向分析\00-项目说明.md
+new/modified in window: 0
+
+===== 文案提取 (window) =====
+
+[小红书-AI做游戏]
+  2026/11/19 15:42:42 1074B 从二维到三维，AI做游戏有参考答案了-原转写.txt
+  2026/11/19 15:43:33 4334B 从二维到三维，AI做游戏有参考答案了.md
+
+[小红书-AI学习路径]
+  2026/11/19 22:49:07 1125B AI圈遇上大好人了，吃透这些内容直接起飞-原转写.txt
+  2026/11/19 22:50:04 4007B AI圈遇上大好人了，吃透这些内容直接起飞.md
+
+[小红书-WorkBuddy]
+  2026/11/19 12:02:26 38646B 逼自己一周练完 Work buddy（1）认识安装-原转写.txt
+  2026/11/19 12:03:19 7246B 逼自己一周练完 Work buddy（1）认识安装.md
+
+[小红书-一人公司]
+  2026/11/19 18:42:10 2934B 一人公司让AI做员工，我同时推进了4个项目-原转写.txt
+  2026/11/19 18:42:44 4558B 一人公司让AI做员工，我同时推进了4个项目.md
+
+===== D:/hermes/tools (window) =====
+2026/11/19 10:33:40 0B VoiceStudio
+2026/11/19 10:32:17 232785545B VoiceStudio-0.5.8-win-x64.exe
+
+===== VoiceStudio =====
+files 1088 size 986MB
+backend.json: {"schema":1,"stage":"setup_required","url":"http://127.0.0.1:3900","pid":29844,"version":"0.5.8","headless":false,"window":true,"remote":false}
+
+
+===== dispatch.sh =====
+#!/usr/bin/env bash
+# dispatch.sh —— 把任务派到另一台机器（Mac/Linux）执行，日志落到本机
+#
+# 用法：
+#   ./dispatch.sh <user@host> "<远端命令>" [--name 任务名] [--sync-local 目录] [--sync-remote 目录]
+#
+# 例：
+#   ./dispatch.sh me@192.168.1.20 "sw_vers; sysctl -n hw.ncpu" --name probe
+#   ./dispatch.sh me@192.168.1.20 "cd ~/work/x && ffmpeg -y -f lavfi -i testsrc=d=5 out.mp4" --name render1
+#
+# 产物：
+#   D:\hermes\cache\jobs\<时间戳>-<任务名>\cmd.log   （远端 stdout+stderr）
+#   D:\hermes\cache\jobs\<时间戳>-<任务名>\meta.txt  （host / 命令 / 退出码 / 耗时）
+
+set -u
+
+HOST="${1:-}"
+CMD="${2:-}"
+if [ -z "$HOST" ] || [ -z "$CMD" ]; then
+  echo "用法: $0 <user@host> \"<远端命令>\" [--name 名字] [--sync-local 本地目录] [--sync-remote 远端目录]" >&2
+  exit 2
+fi
+shift 2
+
+NAME="job"
+SYNC_LOCAL=""
+SYNC_REMOTE=""
+while [ $# -gt 0 ]; do
+  case "$1" in
+    --name) NAME="$2"; shift 2 ;;
+    --sync-local) SYNC_LOCAL="$2"; shift 2 ;;
+    --sync-remote) SYNC_REMOTE="$2"; shift 2 ;;
+    *) echo "未知参数: $1" >&2; exit 2 ;;
+  esac
+done
+
+STAMP="$(date +%Y%m%d-%H%M%S)"
+JOB_DIR="D:/hermes/cache/jobs/${STAMP}-${NAME}"
+mkdir -p "$JOB_DIR"
+LOG="${JOB_DIR}/cmd.log"
+
+KEY="${DISPATCH_KEY:-$HOME/.ssh/nc65_dispatch}"
+
+echo "[dispatch] host=${HOST} name=${NAME}" | tee "${JOB_DIR}/meta.txt"
+echo "[dispatch] cmd=${CMD}"             | tee -a "${JOB_DIR}/meta.txt"
+echo "[dispatch] log=${LOG}"
+START=$(date +%s)
+
+# -o BatchMode：不要交互式密码；需事先配好密钥
+# -o ServerAliveInterval：防断线
+ssh -i "$KEY" -o BatchMode=yes -o ServerAliveInterval=15 -o ConnectTimeout=15 "$HOST" "$CMD" 2>&1 | tee "$LOG"
+RC=${PIPESTATUS[0]}
+END=$(date +%s)
+
+{
+  echo "exit_code=${RC}"
+  echo "duration=$((END-START))s"
+  echo "finished_at=$(date '+%Y-%m-%d %H:%M:%S')"
+} | tee -a "${JOB_DIR}/meta.txt"
+
+# 可选：把远端产物拉回本地
+if [ -n "$SYNC_REMOTE" ]; then
+  mkdir -p "${JOB_DIR}/artifacts"
+  echo "[dispatch] 拉回 ${HOST}:${SYNC_REMOTE} → ${JOB_DIR}/artifacts"
+  scp -i "$KEY" -o BatchMode=yes -r "${HOST}:${SYNC_REMOTE}" "${JOB_DIR}/artifacts/" 2>&1 | tee -a "$LOG"
+fi
+
+echo ""
+if [ "$RC" -eq 0 ]; then
+  echo "✅ 完成  ($((END-START))s)  日志: ${LOG}"
+else
+  echo "❌ 失败 exit=${RC}  日志: ${LOG}"
+fi
+exit "$RC"

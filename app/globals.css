@@ -48,8 +48,8 @@
 
 /* 亮色 */
 :root[data-theme="light"] {
-  --bg: #f4f5f6;
-  --sidebar-bg: #eff1f2;
+  --bg: #ffffff;
+  --sidebar-bg: #f7f8f9;
   --card: #ffffff;
   --card-elevated: #ffffff;
   --text-primary: #1c2733;
@@ -424,6 +424,27 @@ body {
   color: var(--accent);
   font-weight: 600;
 }
+/* 平台/类型用色（红=小红书，蓝=抖音/B站，绿=自己/微信，琥珀=YouTube/海外/飞书） */
+.tag-red {
+  background: rgba(214, 69, 69, 0.16);
+  color: #e06b6b;
+  font-weight: 600;
+}
+.tag-blue {
+  background: rgba(56, 132, 255, 0.16);
+  color: #5b9bff;
+  font-weight: 600;
+}
+.tag-green {
+  background: rgba(46, 160, 105, 0.16);
+  color: #4fbf82;
+  font-weight: 600;
+}
+.tag-amber {
+  background: rgba(214, 158, 46, 0.18);
+  color: #d9a441;
+  font-weight: 600;
+}
 .heat {
   margin-left: auto;
   color: var(--success);
@@ -512,6 +533,17 @@ a.card-title:hover { color: var(--accent); }
   color: var(--accent);
 }
 
+/* 桌面侧边栏里的主题切换（复用 nav-item 样式） */
+.theme-switch {
+  background: none;
+  border: none;
+  text-align: left;
+  cursor: pointer;
+  font: inherit;
+  width: 100%;
+  margin-top: 8px;
+}
+
 /* ---------- 路径示意（FDE 页） ---------- */
 .path-steps {
   display: flex;
@@ -589,3 +621,110 @@ a.card-title:hover { color: var(--accent); }
 .cb-quote    { border-left: 3px solid var(--accent); background: var(--card-elevated); }
 .cb-quote    .cb-label { background: var(--accent); color: #fff; }
 .cb-quote    .cb-body p { font-weight: 600; }
+
+/* ============================================================
+   文章（markdown）主题化样式：跟随 dark / light 切换
+   ============================================================ */
+.md-strong { color: var(--text-primary); font-weight: 600; }
+.md-list { color: var(--text-secondary); }
+.md-p { color: var(--text-secondary); }
+
+.md-h1 { color: var(--text-primary); }
+.md-h2 { color: var(--text-primary); border-left: 4px solid var(--accent); }
+.md-h3 { color: var(--accent); }
+.md-h4 { color: var(--text-secondary); }
+
+.md-hr { border-color: var(--border); }
+
+.md-table-wrap { border: 1px solid var(--border); }
+.md-thead { background: var(--rank-4); }
+.md-th { border-bottom: 1px solid var(--border); color: var(--text-primary); }
+.md-td { border-bottom: 1px solid var(--divider); color: var(--text-secondary); }
+.md-tr:nth-child(odd) { background: var(--hover-bg); }
+
+.md-code {
+  margin: 12px 0;
+  overflow-x: auto;
+  border-radius: var(--radius-card);
+  border: 1px solid var(--border);
+  background: var(--card-elevated);
+  color: var(--text-primary);
+  padding: 12px;
+  font-size: 13px;
+  line-height: 1.7;
+  white-space: pre-wrap;
+  word-break: break-word;
+  font-family: var(--font-mono);
+}
+.md-icode {
+  background: var(--rank-4);
+  color: var(--accent);
+  border-radius: 4px;
+  padding: 1px 5px;
+  font-size: 0.9em;
+}
+
+/* 亮色下再压一点灰，保证小字可读 */
+:root[data-theme="light"] .md-p,
+:root[data-theme="light"] .md-list,
+:root[data-theme="light"] .md-td { color: #4b5563; }
+
+/* ---------- 移动端栏目抽屉 ---------- */
+.mobile-drawer-mask {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+}
+.mobile-drawer {
+  width: 78%;
+  max-width: 330px;
+  height: 100%;
+  background: var(--sidebar-bg);
+  border-right: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+}
+.drawer-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--divider);
+  color: var(--text-primary);
+  font-weight: 600;
+  font-size: 15px;
+}
+.drawer-list {
+  overflow-y: auto;
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.drawer-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  color: var(--text-secondary);
+  font-size: 14px;
+  background: none;
+  border: none;
+  text-align: left;
+  width: 100%;
+  cursor: pointer;
+}
+.drawer-item.active {
+  background: var(--nav-active-bg);
+  color: var(--accent);
+  font-weight: 600;
+}
+.menu-btn { font-size: 16px; }
+
+/* 桌面端不显示移动抽屉 */
+@media (min-width: 961px) {
+  .mobile-drawer-mask { display: none; }
+}

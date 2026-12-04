@@ -1,6 +1,11 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import fs from "node:fs";
+import path from "node:path";
+import { renderMarkdown } from "@/lib/wiki";
 import { courses, courseSeries } from "../../../data/course";
+
+export const dynamic = "force-dynamic";
 
 const typeMeta: Record<string, { label: string; cls: string }> = {
   concept: { label: "概念", cls: "cb-concept" },
@@ -66,6 +71,32 @@ export default async function LessonPage({
   }
 
   /* ---------- 图文块类型：渲染 blocks ---------- */
+  /* ---------- Markdown 类型：读 content/notes/<md>.md ---------- */
+  if (s.kind === "md" && l.md) {
+    const p = path.join(process.cwd(), "content", "notes", l.md + ".md");
+    const md = fs.existsSync(p) ? fs.readFileSync(p, "utf8") : "# 内容未找到";
+    return (
+      <div>
+        <div className="flex items-center justify-between gap-2 mb-2 flex-wrap">
+          <Link href={`/course/${s.id}`} className="tag">
+            ← {s.title}
+          </Link>
+          <span className="tag tag-gray">
+            第 {no} 讲 / 共 {s.lessons.length} 讲
+          </span>
+        </div>
+        <div className="rounded-2xl border border-slate-700 bg-slate-900/40 p-6">
+          <div dangerouslySetInnerHTML={{ __html: renderMarkdown(md) }} />
+        </div>
+        <p className="mt-4">
+          <Link href={`/course/${s.id}`} className="tag">
+            ← 返回目录
+          </Link>
+        </p>
+      </div>
+    );
+  }
+
   const course = courses.find((c) => c.id === `${s.id}-${no}`);
   if (!course) notFound();
 

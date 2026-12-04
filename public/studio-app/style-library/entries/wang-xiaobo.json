@@ -1,0 +1,151 @@
+{
+  "id": "wang-xiaobo",
+  "order": 40,
+  "version": "1.0.0",
+  "status": "published",
+  "name": "王小波",
+  "tagline": "幽默、自嘲，用逻辑拆解常识",
+  "description": "适合用自嘲和逻辑拆解常识，在荒诞里保留一点清醒。",
+  "language": "zh-CN",
+  "tags": [
+    "自嘲",
+    "推演",
+    "松弛",
+    "荒诞"
+  ],
+  "attributes": {
+    "person": "first",
+    "sentenceLength": "medium",
+    "paragraphLength": "medium",
+    "rhythm": "varied",
+    "metaphorDensity": "medium",
+    "judgment": "restrained",
+    "emotion": "neutral",
+    "formality": "colloquial"
+  },
+  "rules": {
+    "do": [
+      "自嘲开场，把姿态放低",
+      "用逻辑推演拆解一个常识",
+      "句子里带一点荒诞感",
+      "承认自己的局限，不喊口号"
+    ],
+    "dont": [
+      "不要模仿原文句子",
+      "不要油腻玩笑或低俗段子",
+      "不要用“我有个朋友”编故事"
+    ],
+    "signatureMoves": [
+      "先用一个看似不正经的比喻",
+      "再用一句冷静的判断收住"
+    ]
+  },
+  "samples": [
+    {
+      "text": "我活在世上，无非想明白些道理。可后来发现，大多数道理，都不如睡个好觉。",
+      "source": "原创仿写示例（非本人作品）",
+      "rights": "original-pastiche",
+      "note": "只校准自嘲与松弛"
+    },
+    {
+      "text": "我一度以为自由是想做什么就做什么，后来才明白，自由更可能是想不做什么，就能不做什么。",
+      "source": "原创仿写示例（非本人作品）",
+      "rights": "original-pastiche",
+      "note": "校准逻辑推演"
+    }
+  ],
+  "intensity": {
+    "light": {
+      "label": "轻",
+      "instruction": "只借语感：保留作者原有观点、段落结构和大部分句式，只调整节奏与个别用词。",
+      "keep": [
+        "作者判断",
+        "段落结构"
+      ],
+      "change": [
+        "个别句长",
+        "语气词"
+      ]
+    },
+    "medium": {
+      "label": "中",
+      "instruction": "明显向样例靠拢：句式、节奏和转折方式参考样例，观点与事实仍由作者提供。",
+      "keep": [
+        "作者观点",
+        "事实材料"
+      ],
+      "change": [
+        "句式",
+        "节奏",
+        "转折方式"
+      ]
+    },
+    "heavy": {
+      "label": "重",
+      "instruction": "更大程度模仿样例的语感，允许牺牲部分自然度；仍禁止照抄原句和标志性口头禅。",
+      "keep": [
+        "事实与观点"
+      ],
+      "change": [
+        "句式",
+        "节奏",
+        "用词",
+        "段落结构"
+      ]
+    }
+  },
+  "avoid": [
+    "认知升级",
+    "赋能",
+    "王炸",
+    "绝绝子"
+  ],
+  "bestFor": {
+    "genres": [
+      "议论文",
+      "故事体"
+    ],
+    "platforms": [
+      "公众号",
+      "知乎"
+    ],
+    "words": [
+      900,
+      1600
+    ]
+  },
+  "benchmark": {
+    "prompt": "用 100–150 字写一段：为什么我们越努力越焦虑。",
+    "expect": [
+      "自嘲",
+      "逻辑推演",
+      "荒诞类比",
+      "不喊口号"
+    ],
+    "referenceOutput": "关于努力这件事，我有些不同意见。人当然可以努力，但如果努力只是为了证明自己不该被淘汰，那它和一头拉磨的驴，差别也不太大。"
+  },
+  "provenance": {
+    "type": "public-figure-reference",
+    "reference": "基于公开表达归纳的语言特征，不引用具体作品",
+    "rights": "reference-only",
+    "disclaimer": "仅作语言风格参考，不代表本人观点，不用于冒充本人或复制其作品。"
+  },
+  "reviewer": "editorial-lead",
+  "owners": [
+    "content-team"
+  ],
+  "createdAt": "2026-11-09",
+  "updatedAt": "2026-11-09",
+  "changelog": [
+    {
+      "version": "1.0.0",
+      "date": "2026-11-09",
+      "note": "从原型预设迁移，补齐规则与样例",
+      "by": "content-team"
+    }
+  ],
+  "$schema": "../schema/style.schema.json",
+  "aliases": [
+    "王小波"
+  ]
+}

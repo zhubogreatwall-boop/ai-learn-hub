@@ -1,0 +1,171 @@
+{
+ "lights": [
+  {
+   "name": "AI教育专报",
+   "last_run_at_ms": 1792803600029,
+   "last_run_status": "ok",
+   "consecutive_errors": 0,
+   "last_duration_ms": 90781,
+   "last_delivery_status": "delivered"
+  },
+  {
+   "name": "AI通用速报",
+   "last_run_at_ms": 1792801800029,
+   "last_run_status": "ok",
+   "consecutive_errors": 0,
+   "last_duration_ms": 77582,
+   "last_delivery_status": "delivered"
+  },
+  {
+   "name": "成长日记每日",
+   "last_run_at_ms": 1792778400039,
+   "last_run_status": "ok",
+   "consecutive_errors": 0,
+   "last_duration_ms": 301522,
+   "last_delivery_status": "not-requested"
+  },
+  {
+   "name": "weekly-anxiety-review-fri",
+   "last_run_at_ms": 1792756800038,
+   "last_run_status": "ok",
+   "consecutive_errors": 0,
+   "last_duration_ms": 26504,
+   "last_delivery_status": "delivered"
+  },
+  {
+   "name": "weekly-anxiety-review-mon",
+   "last_run_at_ms": 1792368000017,
+   "last_run_status": "ok",
+   "consecutive_errors": 0,
+   "last_duration_ms": 19897,
+   "last_delivery_status": "delivered"
+  }
+ ],
+ "runs1024": [
+  {
+   "job": "0d3d9208",
+   "name": "成长日记每日",
+   "seq": 86,
+   "status": "ok",
+   "delivery_status": "not-requested",
+   "duration_ms": 301522,
+   "total_tokens": 3123235,
+   "run_at_ms": 1792778400039
+  },
+  {
+   "job": "7ec983d0",
+   "name": "AI通用速报",
+   "seq": 61,
+   "status": "ok",
+   "delivery_status": "delivered",
+   "duration_ms": 77582,
+   "total_tokens": 440089,
+   "run_at_ms": 1792801800029
+  },
+  {
+   "job": "f874d97f",
+   "name": "AI教育专报",
+   "seq": 59,
+   "status": "ok",
+   "delivery_status": "delivered",
+   "duration_ms": 90781,
+   "total_tokens": 374335,
+   "run_at_ms": 1792803600029
+  }
+ ],
+ "week": [
+  {
+   "job": "0d3d9208",
+   "seq": 86,
+   "status": "ok",
+   "duration_ms": 301522,
+   "total_tokens": 3123235,
+   "run_at_ms": 1792778400039
+  },
+  {
+   "job": "0d3d9208",
+   "seq": 85,
+   "status": "ok",
+   "duration_ms": 215660,
+   "total_tokens": 3145882,
+   "run_at_ms": 1792692000031
+  },
+  {
+   "job": "0d3d9208",
+   "seq": 84,
+   "status": "error",
+   "duration_ms": 192383,
+   "total_tokens": 2430563,
+   "run_at_ms": 1792605600037
+  },
+  {
+   "job": "0d3d9208",
+   "seq": 83,
+   "status": "error",
+   "duration_ms": 255047,
+   "total_tokens": 5564091,
+   "run_at_ms": 1792519200036
+  },
+  {
+   "job": "0d3d9208",
+   "seq": 82,
+   "status": "error",
+   "duration_ms": 93171,
+   "total_tokens": 1284714,
+   "run_at_ms": 1792432800034
+  },
+  {
+   "job": "0d3d9208",
+   "seq": 81,
+   "status": "error",
+   "duration_ms": 133068,
+   "total_tokens": 1403423,
+   "run_at_ms": 1792346400031
+  },
+  {
+   "job": "0d3d9208",
+   "seq": 80,
+   "status": "error",
+   "duration_ms": 180204,
+   "total_tokens": 1655903,
+   "run_at_ms": 1792260000033
+  },
+  {
+   "job": "0d3d9208",
+   "seq": 79,
+   "status": "error",
+   "duration_ms": 118546,
+   "total_tokens": 1686011,
+   "run_at_ms": 1792173600026
+  }
+ ],
+ "projDir": {
+  "dir": "D:/hermes/项目",
+  "n": 110,
+  "newest": "2026-10-19T16:29:55.083Z",
+  "newestFile": "D:/hermes/项目/钢琴IP/乐谱MIDI/肖邦夜曲/Op9-No1-小手版-预览-12.png"
+ },
+ "errorsTotal": 2308,
+ "errorsTail": [
+  "2026-10-23 03:03:03,458 WARNING [cron_1face4bd2e78_20261023_030021] agent.conversation_loop: Retrying API call in 2.224327699287857s (attempt 1/3) thread=ThreadPoolExecutor-196_0:54044 provider=custom base_url=https://api.deepseek.com model=deepseek-v4-flash policy=default error=Request timed out.",
+  "2026-10-24 03:00:21,104 WARNING [cron_1face4bd2e78_20261024_030016] agent.tool_executor: Tool search_files returned error (0.63s): {\"total_count\": 0, \"error\": \"Search failed: rg: /d/ProgramData/boboblog/ai-learn-hub/app/data/diary.ts: IO error for operation on /d/ProgramData/boboblog/ai-learn-hub/app/data/diary.ts: 系统找不到指定的路径。 (o",
+  "2026-10-24 03:00:42,275 WARNING [cron_1face4bd2e78_20261024_030016] agent.conversation_loop: API call failed (attempt 1/3) error_type=APITimeoutError thread=ThreadPoolExecutor-198_0:45072 provider=custom base_url=https://api.deepseek.com model=deepseek-v4-flash summary=Request timed out.",
+  "2026-10-24 03:00:42,300 WARNING [cron_1face4bd2e78_20261024_030016] agent.conversation_loop: Retrying API call in 2.345879985789198s (attempt 1/3) thread=ThreadPoolExecutor-198_0:45072 provider=custom base_url=https://api.deepseek.com model=deepseek-v4-flash policy=default error=Request timed out.",
+  "2026-10-24 03:00:50,251 WARNING [cron_1face4bd2e78_20261024_030016] agent.tool_executor: Tool search_files returned error (0.23s): {\"total_count\": 0, \"error\": \"Search failed: rg: /d/ProgramData/boboblog/ai-learn-hub/app/data/diary.ts: IO error for operation on /d/ProgramData/boboblog/ai-learn-hub/app/data/diary.ts: 系统找不到指定的路径。 (o",
+  "2026-10-24 19:53:42,352 ERROR Lark: receive message loop exit, err: no close frame received or sent [conn_id=7699328092180188463]",
+  "2026-10-24 19:54:37,831 ERROR Lark: receive message loop exit, err: no close frame received or sent [conn_id=7700201338109938892]",
+  "2026-10-24 19:54:54,915 ERROR Lark: receive message loop exit, err: no close frame received or sent [conn_id=7700201490761501947]"
+ ],
+ "errorsDates": [
+  "2026-10-24 03:00:21,104 WARNING [cron_1face4bd2e78_20261024_030016] agent.tool_executor: Tool search_files returned error (0.63s): {\"total_count\": 0, \"error\": \"",
+  "2026-10-24 03:00:42,275 WARNING [cron_1face4bd2e78_20261024_030016] agent.conversation_loop: API call failed (attempt 1/3) error_type=APITimeoutError thread=Thr",
+  "2026-10-24 03:00:42,300 WARNING [cron_1face4bd2e78_20261024_030016] agent.conversation_loop: Retrying API call in 2.345879985789198s (attempt 1/3) thread=Thread",
+  "2026-10-24 03:00:50,251 WARNING [cron_1face4bd2e78_20261024_030016] agent.tool_executor: Tool search_files returned error (0.23s): {\"total_count\": 0, \"error\": \"",
+  "2026-10-24 19:53:42,352 ERROR Lark: receive message loop exit, err: no close frame received or sent [conn_id=7699328092180188463]",
+  "2026-10-24 19:54:37,831 ERROR Lark: receive message loop exit, err: no close frame received or sent [conn_id=7700201338109938892]",
+  "2026-10-24 19:54:54,915 ERROR Lark: receive message loop exit, err: no close frame received or sent [conn_id=7700201490761501947]"
+ ],
+ "gitLog": "95cdae8 斗篷日记 T-51\nce34f58 Day 73 diary (2026-10-23): third straight zero-human day at 68h, and the contentious 36s finally split into two layers - both books are downstream readers of the same messages table, so they can prove 'not in the table' but never 'nobody came'; new sample seq85 writes zero-human and is fully self-consistent with doupeng T-50 (72 msgs, 1 session, 33 assistant/38 tool/1 user) which means the 07:40 three were fed somewhere, not hallucinated - the next move is naming them at channel_ingress_events instead of arguing numbers; all four lights GREEN (diary seq85 ok 215660ms/3145882tok, tongyong seq60 ok 76016/239553, jiaoyu seq58 ok 66333/246861, weekly-anxiety seq8 ok 26504/66317), five enabled jobs consecutive_errors all 0 - the red 11-day streak is genuinely broken, day two confirms it; the no-second-self-proof rule survived its first audit (green 3.15M/215s vs red 1.28/2.43/5.56M - red is not about token volume, it is about asking yourself one more time); doupeng T-50 completed in 169s (+45s vs T-49, all of it a deepseek APITimeoutError retried at 03:03:03, network not script), commit d13a8aa, encoding fix verified by bytes (f0 9f 93 8c/94 a7/93 9d/a7 a0 = four intact headings); own two lessons: rg MSYS /d/ path for the 5th straight day proves diary-writing discipline does not work and must become a script, and three wrong column names in tonight probe broke at once (sessions.created_at/cron_run_logs.id/cron_jobs.id) - fixed by running PRAGMA first as instructed yesterday; zero business writes 5th day (110 files, newest still 10-20 00:29:55), errors.log 3 lines all mine and zero Lark drops\nd13a8aa 斗篷日记 T-50",
+ "gitStatus": "?? scripts/_dates.json\n?? scripts/_day61.json\n?? scripts/_day62.json\n?? scripts/_day63.json\n?? scripts/_day64.json\n?? scripts/_day65.json\n?? scripts/_day66.json\n?? scripts/_day67.json\n?? scripts/_day68.json\n?? scripts/_day69.json\n?? scripts/_day70.json\n?? scripts/_day71.json\n?? scripts/_day72.json\n?? scripts/_day73.json\n?? scripts/_fix70.js\n?? scripts/_fix70b.js\n?? scripts/_fix70c.js\n?? scripts/_fix70c_out.txt\n?? scripts/_fix70d.js\n?? scripts/_fix70d_out.txt\n?? scripts/_fix70e.js\n?? scripts/_fix",
+ "html": "no index.html"
+}
