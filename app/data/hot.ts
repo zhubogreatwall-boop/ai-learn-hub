@@ -815,6 +815,78 @@ export const hotItems: HotItem[] = [
     reason: "今日 AI 速报精选，站内热榜收录。",
     original: "https://www.ithome.com/1/036/638.htm",
   },
+  {
+    id: "h68",
+    title: "Amazon Ergo 重磅开源：1.1 万亿参数开放权重模型",
+    category: "模型",
+    source: "Amazon 官方",
+    time: "12-05 08:31",
+    heat: 90,
+    summary:
+      "12 月 1 日由 Amazon Frontier Model Research 发布，1.1T 总参 / 55B 激活 MoE、1M 上下文，美国开源权重编程模型排第一，Hugging Face 可下载、Bedrock 与 OpenRouter 可调，定价 1/3 美元每百万 token。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://www.aboutamazon.com/amazon-ergo",
+  },
+  {
+    id: "h69",
+    title: "AI 设计 AI 芯片成真：Trainium 智能体把电路优化周期从数月缩到几天",
+    category: "行业",
+    source: "DOIT / re:Invent",
+    time: "12-05 08:31",
+    heat: 84,
+    summary:
+      "AWS re:Invent 上披露，运行在 Trainium 上的 AI 智能体并行尝试数百种功耗优化方案，把关键电路优化时间压缩到几天、能效提升约 30%；Trainium4 目标 FP4 性能提升 10 倍、集群扩至 1152 颗。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://www.doit.com.cn/computing/877496922595397.html",
+  },
+  {
+    id: "h70",
+    title: "马斯克 Terafab 晶圆厂拟向阿斯麦订购约 400 亿美元 EUV 设备",
+    category: "行业",
+    source: "钛媒体",
+    time: "12-05 08:31",
+    heat: 80,
+    summary:
+      "12 月 3 日消息，特斯拉与 SpaceX 合资的 Terafab 计划到 2030 年需要多达 100 台 EUV 光刻机（单价约 4 亿美元），目标 AI 算力年产能 1000GW，并试图把芯片设计周期从 6-9 个月压缩到数周。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://www.tmtpost.com/fm/8228036.html",
+  },
+  {
+    id: "h71",
+    title: "腾讯、阿里、字节把部分 2027 年英伟达预算转向国产芯片",
+    category: "行业",
+    source: "路透社 / 德国之声",
+    time: "12-05 08:31",
+    heat: 83,
+    summary:
+      "据路透社报道，因美国收紧中国企业对海外数据中心英伟达算力的远程使用，腾讯考虑把最多一半的英伟达芯片预算转给国内供应商，阿里加码平头哥、字节加码自研并继续采购华为与寒武纪；国内产能仍跟不上需求。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://amp.dw.com/zh/%E7%BE%8E%E5%9B%BD%E5%B0%81%E5%A0%B5%E6%B5%B7%E5%A4%96%E7%AE%97%E5%8A%9B-%E8%85%BE%E8%AE%AF%E6%80%BB%E8%A3%81%E7%A7%B0%E8%AE%A9%E4%B8%AD%E5%9B%BD%E6%89%80%E6%9C%89%E4%BA%BA%E9%83%BD%E5%80%92%E9%80%80%E4%BA%86/a-80117054",
+  },
+  {
+    id: "h72",
+    title: "中国电信发布全栈国产化大模型 Xing4.1-Preview",
+    category: "模型",
+    source: "中国电信官网",
+    time: "12-05 08:31",
+    heat: 72,
+    summary:
+      "12 月 4 日发布，285B 总参 / 17B 激活稀疏 MoE，基于国产芯片与国产深度学习框架完成训练，实现芯片、框架、训练全流程国产化，重点面向代码编程与长程复杂 Agent 任务。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://www.chinatelecom.com.cn/ct/news/jtxw/169783.html",
+  },
+  {
+    id: "h73",
+    title: "OpenAI、Anthropic 披露信息触发美国加密安全预警",
+    category: "安全",
+    source: "财联社",
+    time: "12-05 08:31",
+    heat: 70,
+    summary:
+      "财联社 12 月 4 日报道，两家公司披露的信息触发加密安全预警，但并未攻破 RSA-2048；NSA 要求国家安全系统立即迁移后量子密码，IBM CEO 呼吁立即行动，称相关技术与专业能力已具备。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://www.cls.cn/detail/2552596",
+  },
 ];
 
 export const hotRanking: HotItem[] = [...hotItems].sort((a, b) => b.heat - a.heat);
