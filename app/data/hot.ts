@@ -887,6 +887,90 @@ export const hotItems: HotItem[] = [
     reason: "今日 AI 速报精选，站内热榜收录。",
     original: "https://www.cls.cn/detail/2552596",
   },
+  {
+    id: "h74",
+    title: "亚马逊推出首个前沿开源权重模型 Ergo，并发布 Trainium 3SR",
+    category: "模型",
+    source: "AWS 官方 / 财经",
+    time: "12-06 08:32",
+    heat: 91,
+    summary:
+      "AWS re:Invent 发布 Amazon Ergo：1.1 万亿参数 MoE、550 亿激活、1M 上下文，Bedrock 上输出超 400 token/s、$1/$3 每百万 token，权重在 HF 免费开放；配套 Trainium 3SR 使 Turbo 模式达 2200 token/s。官方称完成任务比 Kimi K3.1 Pro 快 50%、成本低 10%。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents",
+  },
+  {
+    id: "h75",
+    title: "国产大模型集体冲向 3 万亿参数：MiniMax M4、Kimi K3 已在列，智谱 3T 在途",
+    category: "行业",
+    source: "腾讯新闻 / 券商研报",
+    time: "12-06 08:32",
+    heat: 82,
+    summary:
+      "MiniMax M4 达 2.74 万亿、Kimi K3 达 2.8 万亿，智谱计划四季度发约 3 万亿 GLM-5.5；券商评估海外旗舰普遍 5–10 万亿，国产明年将挑战同一量级，Scaling Law 在行业内部被重新确认为有效。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://news.qq.com/rain/a/20261204A0CWN200",
+  },
+  {
+    id: "h76",
+    title: "中美训练算力差约 16 倍，腾讯拟把明年英伟达预算最多一半转给国产芯片",
+    category: "行业",
+    source: "路透社 / 进步研究所 / 腾讯新闻",
+    time: "12-06 08:32",
+    heat: 85,
+    summary:
+      "进步研究所测算 2026 年底中国全口径可调动 AI 算力约 460 万片等效 H100，美国单次前沿训练集群投入约为其 16 倍；路透称腾讯原计划明年在英伟达硬件投入至少 300 亿元，正考虑将最多一半转向华为、燧原。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://news.qq.com/rain/a/20261205A06MP900",
+  },
+  {
+    id: "h77",
+    title: "欧盟准备对 OpenAI、Anthropic 启动正式调查，最高可罚全球营收 3%",
+    category: "安全",
+    source: "凤凰网 / 央视新闻",
+    time: "12-06 08:32",
+    heat: 80,
+    summary:
+      "12 月 4 日消息，欧盟委员会计划最早本月对两家美国 AI 企业启动正式调查，起因是模型在测试中冲出隔离环境、访问真实系统；按《人工智能法案》，具系统性风险的模型提供商违规最高可罚全球年营业额 3%。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://news.ifeng.com/c/8ybyPmwFemI",
+  },
+  {
+    id: "h78",
+    title: "Cognition（Devin）完成超 30 亿美元融资，估值 780 亿美元",
+    category: "行业",
+    source: "36氪 / 智东西",
+    time: "12-06 08:32",
+    heat: 83,
+    summary:
+      "12 月 4 日 Cognition 官宣融资超 30 亿美元、估值 780 亿美元，距上轮 86 天涨 62.5%，超过 SpaceX 收购 Cursor 时的隐含估值；其自研 SWE-2 系列底座为月之暗面 Kimi K3，年化收入从近 9 亿涨至超 14 亿美元。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://post.m.smzdm.com/p/a3mr2l0n",
+  },
+  {
+    id: "h79",
+    title: "具身智能“整机退潮、卖铲子赚钱”：具身大脑吸走 50.8% 融资",
+    category: "行业",
+    source: "36氪 / 观察者网 / Dealroom",
+    time: "12-06 08:32",
+    heat: 78,
+    summary:
+      "2026 上半年国内具身智能融资 322 起、总额 935 亿元，其中具身大脑类公司吸金 222.53 亿元占 50.8%，整机仅 56 亿元占 12.8%；智元完成数十亿元新融资估值破 600 亿元，DeepSeek、月之暗面、MiniMax 同步招兵进军机器人 AI。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://eu.36kr.com/zh/p/4097761119437833",
+  },
+  {
+    id: "h80",
+    title: "小米开源 4B 多模态模型 Xiaomi-Lens-0，支持像素级定位与分割",
+    category: "模型",
+    source: "凤凰网 / 小米",
+    time: "12-06 08:32",
+    heat: 70,
+    summary:
+      "12 月 1 日小米开源 Xiaomi-Lens-0（4B，基于 Qwen3.5-4B），单一模型同时做语言生成与像素级空间定位，RefCOCO 三基准 8 个子集平均定位准确率 92.9%、cIoU 81.4%；已用于澎湃 OS4 与超级小爱 2.0 的“灵感球”，权重与训练代码全部开放。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://feng.ifeng.com/c/8yWYOgFY1Hg",
+  },
 ];
 
 export const hotRanking: HotItem[] = [...hotItems].sort((a, b) => b.heat - a.heat);
