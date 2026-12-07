@@ -971,6 +971,66 @@ export const hotItems: HotItem[] = [
     reason: "今日 AI 速报精选，站内热榜收录。",
     original: "https://feng.ifeng.com/c/8yWYOgFY1Hg",
   },
+  {
+    id: "h81",
+    title: "AI 攻破密码学底层，八巨头呼吁升级后量子密码",
+    category: "安全",
+    source: "财联社/联合早报",
+    time: "12-07 08:31",
+    heat: 96,
+    summary:
+      "OpenAI与Anthropic联合证实前沿模型发现现有加密体系数学漏洞，苹果、谷歌、微软等八家公司齐呼加快升级，比特币一度大跌、量子概念股先行上涨。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "",
+  },
+  {
+    id: "h82",
+    title: "OpenAI 与 Anthropic 首席科学家呼吁放慢 AI 开发",
+    category: "观点",
+    source: "财联社/新浪",
+    time: "12-07 08:31",
+    heat: 88,
+    summary:
+      "两家首席科学家同步发声：必须避免AI在无人监督下递归式自我改进。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "",
+  },
+  {
+    id: "h83",
+    title: "GPT-6.2 Cyber 网络安全模型发布",
+    category: "模型",
+    source: "凤凰网科技",
+    time: "12-07 08:31",
+    heat: 85,
+    summary:
+      "OpenAI推出面向网络安全的GPT-6.2 Cyber，联合AWS提供最高2500万美元云服务抵扣。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "",
+  },
+  {
+    id: "h84",
+    title: "英伟达 CUDA 在 GitHub 被开源",
+    category: "行业",
+    source: "36氪",
+    time: "12-07 08:31",
+    heat: 82,
+    summary:
+      "CUDA相关代码在GitHub被公开，被视为对英伟达软件护城河的挑战，细节待核实。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "",
+  },
+  {
+    id: "h85",
+    title: "行业冷静声：AI 投资回报仍待验证",
+    category: "观点",
+    source: "DoNews/新浪",
+    time: "12-07 08:31",
+    heat: 70,
+    summary:
+      "张朝阳称AI算法伟大但投资回报仍是问题；比尔·盖茨警告部分岗位将因AI永久消失。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "",
+  },
 ];
 
 export const hotRanking: HotItem[] = [...hotItems].sort((a, b) => b.heat - a.heat);
