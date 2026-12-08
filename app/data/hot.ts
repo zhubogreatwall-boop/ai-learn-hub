@@ -1031,6 +1031,78 @@ export const hotItems: HotItem[] = [
     reason: "今日 AI 速报精选，站内热榜收录。",
     original: "",
   },
+  {
+    id: "h86",
+    title: "亚马逊推出首款开源模型 Ergo：1.1 万亿参数 MoE，主打性价比与速度",
+    category: "模型",
+    source: "AWS re:Invent / 《财经》",
+    time: "12-08 08:33",
+    heat: 93,
+    summary:
+      "AWS 用 11 个月从零搭建训练设施，预训练 goodput 达 96%；DeepSWE 74.2%、Terminal-Bench 4.0 46.2% 均居开放权重第一，单任务平均 14.3 分钟 / 1.41 美元，速度超 400 token/s、Turbo 模式 2200 token/s；《财经》实测比 Kimi 快 50% 省钱 10%，但仍比 DeepSeek 贵。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://finance.sina.com.cn/tech/roll/2026-12-03/doc-inkavunf2286275.shtml",
+  },
+  {
+    id: "h87",
+    title: "阶跃星辰发布 Step 5 旗舰模型：600B MoE、1M 上下文，单任务成本降 36%",
+    category: "模型",
+    source: "证券之星 / 阶跃星辰官方",
+    time: "12-08 08:33",
+    heat: 85,
+    summary:
+      "12 月 1 日发布，总参约 6000 亿、每 Token 激活 270 亿，重点优化冗余推理，单任务加权平均输出 Token 用量降 53%、成本从 3.94 美元降至 2.53 美元，AA 综合智能指数 40 分位居已知参数低于万亿的参评模型首位。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://www.163.com/dy/article/LDIIGTEA051984TV.html",
+  },
+  {
+    id: "h88",
+    title: "面壁智能开源 MiniCPM5-15B-A2.5B：首个达 IMO 金牌水准的端侧模型",
+    category: "模型",
+    source: "OpenBMB 官方 / 腾讯新闻",
+    time: "12-08 08:33",
+    heat: 88,
+    summary:
+      "15B 总参、2.5B 激活、Apache 2.0，在 AA 指数位列 20B 以下模型第一；CMO 2026 决赛以 123/126 获官方金牌认定，IMO 2026 自测 32 分超金牌线，在 iPhone 18 Pro Max 上约 3GB 内存即可跑 52 token/s。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://news.qq.com/rain/a/20261204A0BTH000",
+  },
+  {
+    id: "h89",
+    title: "九大科技巨头联手推后量子密码，NSA/CISA 同步发迁移警告",
+    category: "安全",
+    source: "Fox Business / 美国政府公告",
+    time: "12-08 08:33",
+    heat: 87,
+    summary:
+      "12 月 2 日 Amazon、Anthropic、Apple、Cloudflare、Google、Meta、Microsoft、OpenAI、Oracle 联合声明支持加快迁移到 NIST 后量子密码标准；同日 ONCD、NSA、CISA 称 AI 进展尚未构成即时广泛威胁，但基础设施必须加速升级。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://www.foxbusiness.com/fox-news-tech/openai-anthropic-accelerate-encryption-overhaul-2027-ai-models-uncover-security-flaws",
+  },
+  {
+    id: "h90",
+    title: "OpenRouter 周榜：DeepSeek V4.1 Flash 周调用 85.9 万亿 Token 全球第一，中国模型调用量达美国 11.9 倍",
+    category: "行业",
+    source: "OpenRouter 数据测算 / 研报",
+    time: "12-08 08:33",
+    heat: 84,
+    summary:
+      "11 月 30 日至 12 月 6 日全球调用量排行中中国大模型占据四席，DeepSeek V4.1 Flash 1017 居首，腾讯 Hy4 flash 第四但环比下滑 60%；11 月 23–29 日中国 AI 大模型周调用量 165.94 万亿 Token、环比增 49.28%，同期美国 13.94 万亿、环比降 27.43%。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://zx.uptougu.com/report/details/7001440631",
+  },
+  {
+    id: "h91",
+    title: "OpenAI 称找到四维光滑庞加莱猜想的反例",
+    category: "论文",
+    source: "综合报道",
+    time: "12-08 08:33",
+    heat: 72,
+    summary:
+      "继多个数学猜想被前沿模型推进后，OpenAI 披露在四维光滑庞加莱猜想上发现反例，被视为 AI 参与纯数学研究的又一标志性事件，结论仍需同行评议确认。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://molihua.org/zonghe-3318",
+  },
 ];
 
 export const hotRanking: HotItem[] = [...hotItems].sort((a, b) => b.heat - a.heat);
