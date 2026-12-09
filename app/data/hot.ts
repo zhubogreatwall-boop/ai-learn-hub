@@ -1103,6 +1103,90 @@ export const hotItems: HotItem[] = [
     reason: "今日 AI 速报精选，站内热榜收录。",
     original: "https://molihua.org/zonghe-3318",
   },
+  {
+    id: "h92",
+    title: "英伟达、微软、OpenAI、Notion 成立 Interoperable Context 工作组",
+    category: "标准",
+    source: "FastNews / 公开信",
+    time: "12-09 08:34",
+    heat: 85,
+    summary:
+      "四家联合发公开信，目标让不同 AI 智能体复用用户习惯、插件、技能与文档，将采用并扩展现有 MCP 等标准；Anthropic 与 Google 均不在创始成员名单。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://www.instagram.com/p/DgrZAWyj2P6",
+  },
+  {
+    id: "h93",
+    title: "AMD 收购机器人仿真公司 Robotec.ai",
+    category: "行业",
+    source: "AMD 官方 / 每日经济新闻",
+    time: "12-09 08:34",
+    heat: 72,
+    summary:
+      "收购总部位于华沙的端到端机器人仿真企业，用于补强物理 AI 软件工具链，加速机器人与自主系统在 AMD 硬件上的开发与部署。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://m.sohu.com/a/1112189737_115362",
+  },
+  {
+    id: "h94",
+    title: "海光信息本月将发布国产高端 GPU 深算四号",
+    category: "行业",
+    source: "每日经济新闻",
+    time: "12-09 08:34",
+    heat: 74,
+    summary:
+      "DCU-4G 配套的新一代超节点宣称综合性能有望对标国际主流旗舰超节点，具体规格待光合组织 2026 人工智能创新大会发布。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://m.sohu.com/a/1112189737_115362",
+  },
+  {
+    id: "h95",
+    title: "哈佛研究：美国仅 2.9% 消费者为 AI 付费",
+    category: "行业",
+    source: "NBER 工作论文 / 快科技",
+    time: "12-09 08:34",
+    heat: 78,
+    summary:
+      "基于 1.74 亿消费者、约 1140 亿笔交易流水分析，付费渗透率仅 2.9%；OpenAI 一年付费留存约 45%，Google 仅 25%。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://news.mydrivers.com/blog/20261208.htm",
+  },
+  {
+    id: "h96",
+    title: "李开复'iPhone vs Android'论：中国 AI 投入不到美国一成",
+    category: "观点",
+    source: "日本经济新闻 / 分析文章",
+    time: "12-09 08:34",
+    heat: 70,
+    summary:
+      "在日经创刊 150 周年活动上以手机市场类比中美路线：美国像 iPhone 追求高性能高利润，中国像 Android 靠低价与规模；称技术落后约 6-12 个月，斯坦福 AI Index 显示最佳模型差距约 2.7%。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://www.facebook.com/groups/aigctw/posts/3499853036865250",
+  },
+  {
+    id: "h97",
+    title: "OpenAI 与微软协作化解 .NET 漏洞，AI 加速漏洞发现进入工程化",
+    category: "安全",
+    source: "OpenAI 官方博文 / IT之家",
+    time: "12-09 08:34",
+    heat: 75,
+    summary:
+      "Codex 分析 Exchange 与 SharePoint 二进制并在受控环境独立验证，OpenAI 同时用 Codex 设计临时防护措施；微软发布安全更新，CISA 已获通知。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://www.ithome.com/1/038/954.htm",
+  },
+  {
+    id: "h98",
+    title: "中国大模型周调用量爆发：DeepSeek 单款 85.9 万亿 Token 居首",
+    category: "行业",
+    source: "OpenRouter 数据 / AI 蓝媒汇",
+    time: "12-09 08:34",
+    heat: 79,
+    summary:
+      "OpenRouter 11 月 30 日至 12 月 6 日数据显示中国模型占据前四席，DeepSeek V4.1-Flash 以 85.9 万亿 Token 居第一，混元 Hy4 flash 以 10.7 万亿居第四但环比下滑 60%。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://news.qq.com/rain/a/20261207A0D2SM00",
+  },
 ];
 
 export const hotRanking: HotItem[] = [...hotItems].sort((a, b) => b.heat - a.heat);
