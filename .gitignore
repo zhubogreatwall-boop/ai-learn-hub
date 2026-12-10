@@ -48,3 +48,7 @@ shots/
 
 # 大体积教程素材（176MB，不进 git）
 /public/workbuddy-guide/
+
+# diary 备份与临时探针（含可能泄露的 key / 原始日志）
+app/data/diary.ts.bak_*
+scripts/_*
