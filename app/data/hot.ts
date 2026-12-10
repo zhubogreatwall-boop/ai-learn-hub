@@ -1187,6 +1187,90 @@ export const hotItems: HotItem[] = [
     reason: "今日 AI 速报精选，站内热榜收录。",
     original: "https://news.qq.com/rain/a/20261207A0D2SM00",
   },
+  {
+    id: "h99",
+    title: "博通 Q4 财报：AI 半导体收入 223 亿美元，占总营收 62.9%",
+    category: "行业",
+    source: "Benzinga / Broadcom",
+    time: "12-10 08:34",
+    heat: 88,
+    summary:
+      "12月9日盘后博通发布 2027 财年 Q4 业绩：营收 354.4 亿美元同比 +97%，AI 半导体收入 223 亿同比 +245%，EPS 3.91 超预期；下季度指引 AI 收入 260 亿。定制 ASIC 成为 GPU 之外的第二条增长曲线。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://www.benzinga.com/markets/earnings/26/12/64018871/broadcom-posts-q4-double-beat-strong-outlook-as-ai-revenue-soars",
+  },
+  {
+    id: "h100",
+    title: "Counterpoint：中国 AI 芯片瓶颈在制造而非设计",
+    category: "行业",
+    source: "Counterpoint Research",
+    time: "12-10 08:34",
+    heat: 81,
+    summary:
+      "12月9日 Counterpoint 指出，7nm 级 DUV 多重曝光可用但良率成本吃紧，HBM3 仍试产而全球已转 HBM4，供应短缺或持续至 2028 年底；靠超节点与软硬协同，中国实际推理 token 成本有望在 2028 年前追平 NVIDIA。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://www.counterpointresearch.com/cn/insights/chinas-ai-chip-bottleneck-is-manufacturing-not-design",
+  },
+  {
+    id: "h101",
+    title: "大晓机器人开源 Kairos 3.2 世界动作基础模型",
+    category: "模型",
+    source: "大晓机器人 / 沐曦股份",
+    time: "12-10 08:34",
+    heat: 79,
+    summary:
+      "12月9日开源开悟世界模型 3.2，具身行业首个为物理智能体原生设计的世界动作模型：20 万小时 Ego 数据 + 22.9 亿条分层指令树，真机少样本成功率 46.4%→75%，One-Shot 0%→70%，八项真机任务零样本成功。Day-0 适配沐曦、华为云、海光、壁仞、阿里云。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://www.metax-tech.com/ndetail/12710.html",
+  },
+  {
+    id: "h102",
+    title: "白宫「超级智能特别工作组」召集关键基础设施网络安全圆桌",
+    category: "标准",
+    source: "Politico / 每日经济新闻",
+    time: "12-10 08:34",
+    heat: 70,
+    summary:
+      "12月9日白宫超级智能特别工作组举行网络安全与关键基础设施圆桌，由国家情报总监与 OPM 局长共同主持，副总统万斯出席，摩根大通、高盛、IBM、FedEx 等到场。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://m.sohu.com/a/1112688409_115362",
+  },
+  {
+    id: "h103",
+    title: "字节 Seed 技术负责人周畅确认留任，不离职不创业",
+    category: "行业",
+    source: "腾讯新闻 / 星河商业观察",
+    time: "12-10 08:34",
+    heat: 66,
+    summary:
+      "此前传字节 Seed 核心负责人周畅将离职转向 Physical AI 创业，多方信源称其目前仍正常在职，原因包括公司大力挽留与大模型创业行情转冷。同期同类创业者融资规模明显缩水。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://news.qq.com/rain/a/20261209A0CLOV00",
+  },
+  {
+    id: "h104",
+    title: "具身智能融资逻辑切换：国资与产业资本成出资主力",
+    category: "行业",
+    source: "IT之家 / 中国经营报",
+    time: "12-10 08:34",
+    heat: 64,
+    summary:
+      "11月底至12月初 RhOS、光象科技、章鱼动力、傲意科技、零次方等密集完成数亿元融资，央企平台、地方产业母基金、制造业龙头成为主力，投资逻辑从看技术演示转向验证订单交付与场景闭环。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://www.ithome.com/1/039/465.htm",
+  },
+  {
+    id: "h105",
+    title: "阶跃星辰 Step 5 位列 Finance & Accounting Index 万亿以下模型全球第一",
+    category: "论文",
+    source: "国际金融报 / Artificial Analysis",
+    time: "12-10 08:34",
+    heat: 65,
+    summary:
+      "12月9日 Artificial Analysis 最新 Finance & Accounting Index 显示 Step 5 得 52 分，在已知万亿参数以下参评模型中全球第一；IRAB 投研实战评测中综合得分 0.674 位列中国大模型前二，研究覆盖度全球第一。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://www.ifnews.com/article/2026/12/09/892935.html",
+  },
 ];
 
 export const hotRanking: HotItem[] = [...hotItems].sort((a, b) => b.heat - a.heat);
