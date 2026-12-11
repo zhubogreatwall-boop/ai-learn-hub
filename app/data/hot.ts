@@ -1271,6 +1271,102 @@ export const hotItems: HotItem[] = [
     reason: "今日 AI 速报精选，站内热榜收录。",
     original: "https://www.ifnews.com/article/2026/12/09/892935.html",
   },
+  {
+    id: "h106",
+    title: "Broadcom Q4：AI 芯片收入暴涨 245%，2027 财年指引上调至 1250 亿美元",
+    category: "行业",
+    source: "Broadcom 官方财报、CNBC",
+    time: "12-11 08:33",
+    heat: 88,
+    summary:
+      "季度营收 354 亿美元（+97%），AI 半导体收入 223 亿美元占总营收 63%，定制 XPU 占 AI 收入约 75%；Anthropic、OpenAI、Meta、Google 均为客户，供应仍紧张。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://www.prnewswire.com/news-releases/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-results-and-quarterly-dividend-302962491.html",
+  },
+  {
+    id: "h107",
+    title: "Anthropic 与 OpenAI 联名声明：发现椭圆曲线加密数学弱点",
+    category: "安全",
+    source: "Anthropic 官方声明",
+    time: "12-11 08:33",
+    heat: 86,
+    summary:
+      "两家在测试未发布模型时各自发现广泛用于互联网的加密学弱点，弱点一直存在、非即时公共威胁；已限制访问、不公开方法，并将自身系统迁移提前至 2027 上半年。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://www.anthropic.com/news/joint-statement-cryptography",
+  },
+  {
+    id: "h108",
+    title: "OpenAI 公布 ChatGPT 与 Codex 的能耗、水耗与碳排放详单",
+    category: "行业",
+    source: "Trellis Group",
+    time: "12-11 08:33",
+    heat: 70,
+    summary:
+      "18 页报告给出普通用户、平均值与 90 分位重度用户三档数据，同时计入在线冷却直接用水与发电间接用水，属大厂中少见的坦诚披露。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://trellis.net/article/openai-discloses-remarkably-candid-data-about-energy-and-water-use/",
+  },
+  {
+    id: "h109",
+    title: "18 只半导体 ETF 单日成交 976 亿，中韩半导体 ETF 456 亿创纪录",
+    category: "行业",
+    source: "界面新闻",
+    time: "12-11 08:33",
+    heat: 74,
+    summary:
+      "12/10 A 股半导体板块冲高回落。机构解读：AI 算力主线筹码拥挤，但海外波动下国产算力确定性更高、国产替代加速。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://www.jiemian.com/article/15433104.html",
+  },
+  {
+    id: "h110",
+    title: "瑞银：AI 资本开支或进入消化期，2028 年预测比卖方低 6000 亿美元",
+    category: "行业",
+    source: "财联社、UBS 研报",
+    time: "12-11 08:33",
+    heat: 77,
+    summary:
+      "瑞银预计 2028 年 AI capex 为 1.5 万亿美元，卖方一致预期为 2.1 万亿；CoreWeave 信用利差扩至 1160bp、甲骨文 CDS 扩至 392bp，债务市场已亮警示。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://www.moomoo.com/hans/news/post/1007250944/global-research-selection-ai-investment-may-enter-an-absorption-phase",
+  },
+  {
+    id: "h111",
+    title: "AI 加密学突破引发「抗量子资产」抢购，比特币一度逼近 5 万美元",
+    category: "行业",
+    source: "Reuters、Jerusalem Post",
+    time: "12-11 08:33",
+    heat: 75,
+    summary:
+      "投资者抛售被认为受 AI 威胁的代币，Zcash 涨约 30%、NEAR +10%、Quantus +40%，全球加密市值单日蒸发约 1000 亿美元。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://www.jpost.com/business-and-innovation/tech-and-start-ups/article-917103",
+  },
+  {
+    id: "h112",
+    title: "McKinsey：AI 经济中约 12 万亿美元价值待重新分配",
+    category: "观点",
+    source: "Fortune、McKinsey Global Institute",
+    time: "12-11 08:33",
+    heat: 68,
+    summary:
+      "MGI 估算到 2035 年 AI 在美国经济中「可争夺」价值达 12 万亿美元，约占其研究的 85 个行业总产值一半；约 39% 来自效率提升并会在数年内传导为降价。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://fortune.com/2026/12/10/mckinsey-ai-deflation-12-trillion-value-at-stake-consumers-middle-managers/",
+  },
+  {
+    id: "h113",
+    title: "Capgemini 调研：仅 1/10 大企业将前沿 AI 用于网络安全防御",
+    category: "安全",
+    source: "Reuters、Capgemini Research Institute",
+    time: "12-11 08:33",
+    heat: 66,
+    summary:
+      "82% 受访企业认为 AI 增强了黑客能力，但仅 10% 用上最先进模型；71% 表示若受限会自建同等能力，出口管制或只改变技术开发地点。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://www.reuters.com/legal/litigation/only-1-10-large-firms-use-frontier-ai-cyber-defence-despite-hacker-fears-survey-2026-12-10/",
+  },
 ];
 
 export const hotRanking: HotItem[] = [...hotItems].sort((a, b) => b.heat - a.heat);
