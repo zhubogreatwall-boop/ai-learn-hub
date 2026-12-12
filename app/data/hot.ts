@@ -1367,6 +1367,102 @@ export const hotItems: HotItem[] = [
     reason: "今日 AI 速报精选，站内热榜收录。",
     original: "https://www.reuters.com/legal/litigation/only-1-10-large-firms-use-frontier-ai-cyber-defence-despite-hacker-fears-survey-2026-12-10/",
   },
+  {
+    id: "h114",
+    title: "AWS 发布 Ergo 1.1T 开源 Agent 模型与 Trainium3SR 芯片",
+    category: "模型",
+    source: "AWS / InfoQ / Gate",
+    time: "12-12 08:32",
+    heat: 89,
+    summary:
+      "AWS 在 re:Invent 公布 Ergo——1.1T 参数开放权重智能体模型，面向软件工程与复杂 Agent 工作流；同时推出针对 Agent 推理优化的 Trainium3SR 芯片、Greenlight 自动化推理服务，以及 Aurora 四项 Agent 适配功能，并与 Anthropic 合作把前沿模型部署到客户本地。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://www.gate.com/zh/news/detail/aws-unveils-ergo-model-and-trainium3sr-chip-for-ai-agents-26086310",
+  },
+  {
+    id: "h115",
+    title: "OpenRouter 年报：智能体吃掉 79% Token，价格一年降 84%",
+    category: "行业",
+    source: "OpenRouter 年度报告",
+    time: "12-12 08:32",
+    heat: 86,
+    summary:
+      "OpenRouter 年度报告显示，Agent 类负载已占平台 Token 消耗约 79%，同期模型单价同比下降约 84%。这成为 2027 年所有开发者预算的关键参照——衡量标准从单价转向每任务成本。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "",
+  },
+  {
+    id: "h116",
+    title: "开源模型的「全放」时代结束：三家厂商一周内同时给能力加闸门",
+    category: "安全",
+    source: "多源交叉（cnBeta / Wccftech / Anthropic）",
+    time: "12-12 08:32",
+    heat: 87,
+    summary:
+      "MiniMax 暂缓 M4 权重发布、Anthropic 禁止 Claude 用于密码学弱点研究、DeepSeek 撤下风险政策——一周内三家前沿厂商做了同一件事：给最强能力加闸门。安全评估正从合规流程变成开源发布的前置门槛。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://agentcaseshare.cn/news/2026-12-09-ai-news-digest",
+  },
+  {
+    id: "h117",
+    title: "台积电份额升至 75%，3nm 缺口 60 万片，CoWoS 交期 52 周",
+    category: "行业",
+    source: "Counterpoint / 集邦 / 36氪",
+    time: "12-12 08:32",
+    heat: 83,
+    summary:
+      "Counterpoint 数据显示 2026 Q3 台积电纯代工份额升至 75%，营收 467.2 亿美元；3nm 占晶圆收入 33%、2nm 占 8%，年内仍有约 60 万片需求缺口。CoWoS 新订单等待约 52 周并计划涨价 10-20%。AI 服务器 CPU:GPU 配比正从 1:8 走向 1:2 甚至 1:1。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "",
+  },
+  {
+    id: "h118",
+    title: "Lumine 2：单个 RTX 5090 通关《赛博朋克 2077》全新 DLC",
+    category: "论文",
+    source: "arXiv 论文 / Blockchain.News",
+    time: "12-12 08:32",
+    heat: 80,
+    summary:
+      "arXiv 论文（2612.02332）开源通用游戏智能体 Lumine 2，训练超 10,000 小时，以 23.7 小时通关《赛博朋克 2077》主线、14.3 小时通关从未见过的《幻影自由》DLC，另在 30+ 游戏（含《原神》《黑神话》《魔兽世界》）长程推进。SASH 双时间尺度记忆是关键，单张消费级 GPU 720p/30Hz 实时运行。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://blockchain.news/news/lumine-2-ai-agent-completes-aaa-games-zh",
+  },
+  {
+    id: "h119",
+    title: "DeepMind 发布 AlphaFold Kinome，并开源 CellGemma、MedGemma 2",
+    category: "论文",
+    source: "Google DeepMind 官方",
+    time: "12-12 08:32",
+    heat: 78,
+    summary:
+      "12 月 10 日 DeepMind 发布 AlphaFold Kinome，用于预测激酶如何开关蛋白、协调细胞决策，帮助理解疾病机制；同期开源 CellGemma（生物）与 MedGemma 2（医疗）模型，把通用大模型能力向生命科学纵深推进。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
+  },
+  {
+    id: "h120",
+    title: "美国众议院否决 NDAA 程序性动议，对华 AI 芯片管制条款卡住",
+    category: "行业",
+    source: "CFM 闪存市场 / 国会表决",
+    time: "12-12 08:32",
+    heat: 75,
+    summary:
+      "12 月 10 日美国众议院以 224:197 否决了就 FISA 702 延期与《国防授权法案》展开辩论的程序性提案，NDAA 中包含三项阻止先进 AI 芯片流向中国的出口管制核心条款。该法案已连续 60 多年每年通过，本次因分歧陷入僵局，议员称休会前将再试。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://www.chinaflashmarket.com/newsflash/39524",
+  },
+  {
+    id: "h121",
+    title: "Cohere 开源 Transcribe 2.0，Cognition 上线 Devin 红队代理",
+    category: "产品",
+    source: "Cohere / Cognition / AI Tool CN",
+    time: "12-12 08:32",
+    heat: 70,
+    summary:
+      "12 月 7-8 日：Cohere 以 Apache 2.0 开源 Transcribe 2.0 语音识别模型（含普通话）；Cognition 在 Devin Security 推出自治红队代理集群，可对授权应用做安全测试、附可复现漏洞证明并直接开修复 PR，并拿出超 1 亿美元推广额度。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://aitoolcn.com/news/2026-12-08-happywan-cohere-transcribe-2-interoperable-context",
+  },
 ];
 
 export const hotRanking: HotItem[] = [...hotItems].sort((a, b) => b.heat - a.heat);
