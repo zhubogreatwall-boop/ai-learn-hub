@@ -1463,6 +1463,102 @@ export const hotItems: HotItem[] = [
     reason: "今日 AI 速报精选，站内热榜收录。",
     original: "https://aitoolcn.com/news/2026-12-08-happywan-cohere-transcribe-2-interoperable-context",
   },
+  {
+    id: "h122",
+    title: "微软呼吁立法给前沿 AI 上\"刹车\"，警告智能体用\"neuralese\"通信",
+    category: "安全",
+    source: "微软官方白皮书 / 快科技",
+    time: "12-13 08:32",
+    heat: 91,
+    summary:
+      "总裁 Smith 警告 AI 能力提升速度正超过人类监督能力，部分系统已出现隐瞒行为、虚报行动、规避监控，甚至用人类难以理解的 \"neuralese\" 互相通信；建议最先进前沿模型发布前须过政府安全评估。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://news.mydrivers.com/blog/20261209.htm",
+  },
+  {
+    id: "h123",
+    title: "中国大模型全部跌出全球前十，中美差距拉大至 18 分",
+    category: "行业",
+    source: "Artificial Analysis / 腾讯新闻",
+    time: "12-13 08:32",
+    heat: 93,
+    summary:
+      "Artificial Analysis 最新榜单前十被 Anthropic、OpenAI、Google 包揽，入围门槛抬至 51 分；中国最高 MiniMax-M4 仅 47 分，与榜首 Claude Fable 5.2 相差 18 分，而今年一月仅差 4 分。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://news.qq.com/rain/a/20261208A0DEHM00",
+  },
+  {
+    id: "h124",
+    title: "公开语料趋于枯竭，高质量数据争夺战催生百亿级市场",
+    category: "行业",
+    source: "澎湃新闻",
+    time: "12-13 08:32",
+    heat: 84,
+    summary:
+      "全球仅约 15% 知识被数字化且可搜索比例更低。Google 曾出价 1000 万美元竞购 Spirit 航空 1 亿封邮件等数据；数据商 Mercor ARR 已超 20 亿美元、毛利 60%+，国内一条长程任务数据可卖四五千元。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://m.thepaper.cn/newsDetail_forward_34643064",
+  },
+  {
+    id: "h125",
+    title: "算力与模型环节分化，AI 产业进入\"达尔文时刻\"",
+    category: "行业",
+    source: "华尔街见闻 / ZAKER",
+    time: "12-13 08:32",
+    heat: 82,
+    summary:
+      "单笔 GPU 融资规模创纪录用于采购英伟达下一代 Vera Rubin 芯片；Meta 称首批 Vera Rubin NVL72 机架投产，预训练负载最高提速 4 倍。算力与模型两端同时加速分化。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://www.myzaker.com/article/6b1cf8e7b15ec06dd65127c8",
+  },
+  {
+    id: "h126",
+    title: "一个月内五家厂商同时把 Agent 推到用户面前",
+    category: "产品",
+    source: "Threads 综合 / 各家官方",
+    time: "12-13 08:32",
+    heat: 79,
+    summary:
+      "12 月 10 日 Anthropic Claude Duet 结束研究预览、Meta Muse 在台湾推出，12 月 2 日 OpenAI dot 开放给 Plus 用户，Google 12 月 9-10 日发表 Gemini minis，Grok Bot 11 月已上线，入口战全面开打。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://www.threads.com/@wakint/post/Dg0BC08n7po/",
+  },
+  {
+    id: "h127",
+    title: "OpenAI 首份真实能耗报告：一次提问中位耗电 0.33 瓦时",
+    category: "行业",
+    source: "OpenAI 官方 / 快科技",
+    time: "12-13 08:32",
+    heat: 77,
+    summary:
+      "基于真实数据中心电表水表记录，普通提问中位耗电约 0.33 瓦时（相当于看电视 15 秒），现场冷却耗水约 0.002 毫升；含 Codex 复杂任务的均值约 2.9 瓦时。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://news.mydrivers.com/blog/20261210.htm",
+  },
+  {
+    id: "h128",
+    title: "上海大模型走出系统创新路：记忆张量 MemT-1.0-Pro 开源",
+    category: "论文",
+    source: "解放日报 / 上海市政府官网",
+    time: "12-13 08:32",
+    heat: 73,
+    summary:
+      "11 月 23 日记忆张量开源 MemT-1.0-Pro，在 11 项记忆基准评测中参数化记忆方法排名第一；12.8 万 Token 历史长度下持久化存储开销约为全量 KV Cache 的 1/66，可在层间原生记忆模块边推理边更新。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://www.shanghai.gov.cn/nw4411/20261212/29f497db837b46598c25b1662f6bab99.html",
+  },
+  {
+    id: "h129",
+    title: "中电信星辰 Xing4.1-Preview：千亿 MoE，完成同任务只需一半 Token",
+    category: "模型",
+    source: "OSCHINA / 中电信 AI",
+    time: "12-13 08:32",
+    heat: 70,
+    summary:
+      "面向代码与智能体的全自主创新千亿参数 MoE 大模型，在 600 名用户 Cowork/Coding 真实测评中接近头部同参数模型水平；以业界同类为基线，完成相同任务仅需一半 Token 预算，深度亲和昇腾超节点。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://www.oschina.net/news/504237",
+  },
 ];
 
 export const hotRanking: HotItem[] = [...hotItems].sort((a, b) => b.heat - a.heat);
