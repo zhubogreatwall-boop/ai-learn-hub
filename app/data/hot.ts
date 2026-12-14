@@ -1559,6 +1559,90 @@ export const hotItems: HotItem[] = [
     reason: "今日 AI 速报精选，站内热榜收录。",
     original: "https://www.oschina.net/news/504237",
   },
+  {
+    id: "h130",
+    title: "OpenRouter《State of AI 2026》：一年 3130 万亿 Token，Agent 吞下 79%",
+    category: "行业",
+    source: "OpenRouter 官方报告 / 36氪 / WSJ",
+    time: "12-14 08:32",
+    heat: 90,
+    summary:
+      "OpenRouter 年度报告基于 3130 万亿 Token、2090 亿次请求披露：Token 总量同比涨约 25 倍，智能体 API Key 贡献 79% Token 与 54% 支出（一年前仅 19%）；开源权重模型 Token 份额从 31% 升至 78%，其中七家中国厂商合计占 87%，DeepSeek 一家占 65%；但闭源仍拿走约 3/4 支出。每百万 Token 均价一年下降 84%。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://m.36kr.com/p/4104465125771016",
+  },
+  {
+    id: "h131",
+    title: "李飞飞 Atlas 世界模型定档 2027 年初开源，14B 参数拿下 Orbia 第一",
+    category: "论文",
+    source: "World Labs 技术报告 / 智东西 / AMD",
+    time: "12-14 08:32",
+    heat: 87,
+    summary:
+      "World Labs 12 月 8 日发布 Atlas 完整技术报告并宣布 2027 年初开放代码与权重。Atlas 是 14B 参数自回归扩散世界模型，把 3D 重建与世界生成统一为视图合成，原生上下文约 46 万 token、可容纳 128 个 720p 视角；Orbia 世界生成基准以 85.8 分登顶，感知误差从 0.839 降至 0.219，蒸馏后采样步数减少 84%。同日 AMD 宣布李飞飞任执行副总裁兼首席科学家。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://zhuanlan.zhihu.com/p/2114085119942316595",
+  },
+  {
+    id: "h132",
+    title: "Meta Llama 在开源生态彻底掉队：Token 份额从三分之一跌到不足 0.1%",
+    category: "行业",
+    source: "OpenRouter 报告统计 / 机器之心",
+    time: "12-14 08:32",
+    heat: 75,
+    summary:
+      "OpenRouter 年度报告显示，Meta 的 Llama 在开源模型 Token 中的占比从 2025 年初约三分之一，跌至 2026 年 11 月不足 0.1%，被 DeepSeek（65%）、Z.ai GLM（17.6%）、MiniMax、Qwen、Kimi、腾讯等中国厂商全面替代。开源格局已完成一轮换代，模型「保质期」也急剧缩短——11 月有 84% 的 Token 流向发布不满三个月的模型。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://zhuanlan.zhihu.com/p/2114475527046165377",
+  },
+  {
+    id: "h133",
+    title: "公安部通报 AI 大模型安全检查：超六成企业训练数据存在问题",
+    category: "安全",
+    source: "公安部网安局 / 证券日报",
+    time: "12-14 08:32",
+    heat: 79,
+    summary:
+      "公安部网安局通报 2026 年 AI 大模型监督检查结果：超六成企业在训练数据来源、标注、使用环节存在问题，包括外包标注人员资质无人管理、隐私协议与实际不符、未单独取得用户授权；另有 200 余款人工智能服务未落实网络安全等级保护制度，无等保测评、定级与备案证明。监管重点正从「模型有没有备案」转向数据来源可追溯、用途可解释。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://m.sohu.com/a/1114320242_121857546",
+  },
+  {
+    id: "h134",
+    title: "AI 视频进入「一次成片」竞赛：45 秒成新门槛，价格打到 0.3 元/秒",
+    category: "行业",
+    source: "每日经济新闻 / 凤凰科技",
+    time: "12-14 08:32",
+    heat: 73,
+    summary:
+      "阿里 HappyWan（45 秒单次直出，480P 0.3 元/秒）、字节 Seedance 2.5（30 秒，480P 0.67 元/秒）、快手可灵 4.0（30 秒）三线贴身肉搏。业内判断竞争焦点已从「画面质量」转向「镜头调度能力 + 单条成片成本」，视频模型开始接管剪辑决策而非单纯生成素材；单位成本在 2026 下半年明显下探。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://feng.ifeng.com/c/8yi5NrG5ySu",
+  },
+  {
+    id: "h135",
+    title: "Google 与三星合作智能眼镜正式开售，内置 Gemini 支持 70+ 语言实时翻译",
+    category: "产品",
+    source: "Google 官方 / 智东西",
+    time: "12-14 08:32",
+    heat: 71,
+    summary:
+      "Google 12 月 10 日宣布，与三星合作、由 Gentle Monster 和 Warby Parker 出品的智能眼镜当日起线上商城与线下门店开售。眼镜内置 Gemini，提供 70 多种语言实时翻译、逐向导航与语音通知，可调用 Google 应用查邮件、理日程；硬件为开放式扬声器加 1200 万像素摄像头，支持触摸手势、语音指令和配对 Wear OS 手表控制。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://lininn.cn/page/ai-daily-2026-12-11-daily",
+  },
+  {
+    id: "h136",
+    title: "WSJ：企业与开发者大举把工作负载迁向中国低价开源模型",
+    category: "观点",
+    source: "华尔街日报 / 机器之心",
+    time: "12-14 08:32",
+    heat: 77,
+    summary:
+      "《华尔街日报》12 月 9 日刊文指出，OpenAI 与 Anthropic 正面临来自中国 AI 模型的竞争压力：越来越多企业把日常编程、信息整理、数据处理等任务转到更便宜的开放权重模型，只在复杂高价值任务上调用前沿闭源模型。OpenRouter 数据显示，57% 的企业 6–11 月 Token 用量增长，但其中 31% 的支出持平甚至下降，企业开始把「模型能力」与「价格」拆开评估。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://zhuanlan.zhihu.com/p/2114475527046165377",
+  },
 ];
 
 export const hotRanking: HotItem[] = [...hotItems].sort((a, b) => b.heat - a.heat);
