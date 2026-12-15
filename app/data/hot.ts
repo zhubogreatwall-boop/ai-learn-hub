@@ -1643,6 +1643,78 @@ export const hotItems: HotItem[] = [
     reason: "今日 AI 速报精选，站内热榜收录。",
     original: "https://zhuanlan.zhihu.com/p/2114475527046165377",
   },
+  {
+    id: "h137",
+    title: "AI 挤压内存供应，全球电脑手机大涨价",
+    category: "行业",
+    source: "凤凰网科技（引 FT）",
+    time: "12-15 08:32",
+    heat: 82,
+    summary:
+      "《金融时报》报道，过去 12 个月美国电脑价格同比涨 10.5%，欧元区涨超 13%，创十年新高；低价手机几乎无利可图。若 2027 年 DRAM 均价涨 25%，欧洲每辆燃油车成本将增加约 200 美元。摩根大通预计推高美国核心通胀 0.2 至 0.4 个百分点。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://tech.ifeng.com/c/8yq8erolbRG",
+  },
+  {
+    id: "h138",
+    title: "OpenAI 与 Anthropic 警告未发布模型发现密码学弱点，呼吁迁移后量子加密",
+    category: "安全",
+    source: "X 综合 / WSJ",
+    time: "12-15 08:32",
+    heat: 84,
+    summary:
+      "OpenAI、Anthropic 表示其未发布模型发现了密码学中的弱点，并与苹果、谷歌、微软等联合敦促互联网加密迁移到抗量子标准。此前一天，美国 NSA 称 AI 实验室的发现影响了目前使用中的部分加密。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "",
+  },
+  {
+    id: "h139",
+    title: "Broadcom 第五家 AI 芯片大客户可能为 xAI",
+    category: "行业",
+    source: "Yahoo Finance",
+    time: "12-15 08:32",
+    heat: 75,
+    summary:
+      "Susquehanna 与 JPMorgan 分析师认为，Broadcom 未披露的第五家定制 AI 芯片客户是 xAI（SpaceX 旗下），前四家为 Google、Meta、OpenAI、Anthropic。Broadcom CEO 称五大 AI 实验室贡献超过 80% 的 AI 工作负载。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://finance.yahoo.com/technology/article/broadcoms-mystery-ai-chip-customer-could-be-spacex-analysts-say-134736880.html",
+  },
+  {
+    id: "h140",
+    title: "AI 芯片担保融资规模达 2320 亿美元，苹果 2027 年升级私有云服务器",
+    category: "行业",
+    source: "新浪财经",
+    time: "12-15 08:32",
+    heat: 74,
+    summary:
+      "新浪芯片热点显示，AI 芯片担保融资规模已达 2320 亿美元，新兴云厂商的风险结构受到关注。同期消息称苹果将在 2027 年升级私有云计算服务器，基于 M5 Ultra 强化云端 AI 算力。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://cj.sina.cn/articles/view/7857201856/1d45362c001908x60l",
+  },
+  {
+    id: "h141",
+    title: "Kimi 开源模型网络安全能力追平半年前 Claude 旗舰",
+    category: "安全",
+    source: "开源社区 / YouTube 科技日报",
+    time: "12-15 08:32",
+    heat: 72,
+    summary:
+      "Kimi 新开源模型在网络攻防测试中的成绩已追平半年前的 Claude 旗舰。同期 Anthropic 宣布禁止客户用其模型开发新的破译技术，前沿模型在网络安全上的军备竞赛正同步升级。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "",
+  },
+  {
+    id: "h142",
+    title: "30 亿参数模型 Theta 直接读 5 万个模型权重训练",
+    category: "论文",
+    source: "开源社区 / YouTube 科技日报",
+    time: "12-15 08:32",
+    heat: 70,
+    summary:
+      "WeightSpace Labs 开源 30 亿参数的 Theta，不读文字也不看图片，而是直接把 5 万个开源模型的参数压进隐空间训练，94% 的模型可自动按领域归队，视觉网络训练步数减少约三分之二，被称为「AI 学会直接摸同伴脑回路」。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "",
+  },
 ];
 
 export const hotRanking: HotItem[] = [...hotItems].sort((a, b) => b.heat - a.heat);
