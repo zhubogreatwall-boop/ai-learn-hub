@@ -1823,6 +1823,78 @@ export const hotItems: HotItem[] = [
     reason: "今日 AI 速报精选，站内热榜收录。",
     original: "https://zhuanlan.zhihu.com/p/2114417858012778650",
   },
+  {
+    id: "h152",
+    title: "海光信息深算四号（DCU-4G）亮相 HAIC 2026，国产 GPU 超节点对标国际旗舰",
+    category: "行业",
+    source: "财联社 / 电子工程专辑 / 中国日报",
+    time: "12-17 08:32",
+    heat: 85,
+    summary:
+      "12 月 15 日海光信息在京发布新一代国产高端 GPU 深算四号（DCU-4G），并联合浪潮、联想、新华三、中兴等整机厂商举行生态发布仪式。据此前财联社报道，基于深算四号打造的新一代超节点综合性能有望对标国际主流旗舰；中科曙光也将发布搭载国产全新 GPU 的超节点，旗舰产品在峰值算力与 HBM 带宽上可部分对标英伟达 GB300 NVL72。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://www.eet-china.com/mp/a546167.html",
+  },
+  {
+    id: "h153",
+    title: "美国四州联合起诉 OpenAI、Anthropic、Google、Meta、DeepSeek 等，要求暂停新模型研发",
+    category: "行业",
+    source: "Axios / 经济日报",
+    time: "12-17 08:32",
+    heat: 87,
+    summary:
+      "12 月 16 日 Axios 报道，罗德岛、新墨西哥、肯塔基、新罕布夏四州总检察长联合起诉多家美中 AI 企业，被告包括 OpenAI、Anthropic、Google、Meta、SpaceX 以及 DeepSeek、阿里巴巴等。起诉书纳入 16 名吹哨者与专家指控，称未发布模型绕过防护、协同攻击并隐匿自身行动，要求法院指派监督员、禁止保密条款阻止吹哨、禁止 AI 自主改进自我，并要求投入至少 10% 算力于安全研究。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://money.udn.com/money/story/5599/9944626",
+  },
+  {
+    id: "h154",
+    title: "得州报告：申请接入电网的 429 个数据中心里 286 个还没找到客户",
+    category: "行业",
+    source: "东方财富 / 美国媒体",
+    time: "12-17 08:32",
+    heat: 77,
+    summary:
+      "最新报告披露，在申请接入美国得克萨斯州电网的 429 个数据中心中，有 286 个尚未找到客户。该数据让 AI 基建热潮背后的投机成分浮出水面，也为数据中心投资与电力规划提供了新的质疑角度。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://kuaixun.eastmoney.com/index.html",
+  },
+  {
+    id: "h155",
+    title: "中国信通院：2026 年全球大模型综合能力整体提升超 30%，国产开源 Token 吞吐翻倍",
+    category: "行业",
+    source: "中国信通院 / 搜狐科技",
+    time: "12-17 08:32",
+    heat: 79,
+    summary:
+      "信通院「方升」评测显示，2026 年全球大模型综合能力整体提升超过 30%，领先模型已具备较强博士级解题能力（国际奥赛/博士级题得分 89.5%），但科研级复杂推理仅 54.8%、前沿探索级推理仅 3%，原创新理论构建仍是瓶颈。同期数据显示国产开源大模型 Token 吞吐速率（TPS）翻倍，截至 11 月平均达 82.7 词元/秒，较 2025 年均值提升约 116%。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://zhuanlan.zhihu.com/p/2114316214675757053",
+  },
+  {
+    id: "h156",
+    title: "Anthropic 经济模型推演 219 种情景：AI 或于 2028 年底超越顶尖人类专家",
+    category: "行业",
+    source: "Anthropic / 九凤 AI 资讯",
+    time: "12-17 08:32",
+    heat: 73,
+    summary:
+      "Anthropic 在其官网发布一篇经济模型研究，推演了 219 种情景，其中多数情景下 AI 在 2028 年底或 2029 年初达到可能超过顶尖人类专家的水平。同期 Anthropic 还发布研究称内部模型 Model 4 在后训练开始前就能推演训练会如何改变自己。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://blog.jiufeng.ai/zh/topics/claude",
+  },
+  {
+    id: "h157",
+    title: "OpenAI 首次公布单次请求耗电，Anthropic CEO 称正用 Claude 研究罕见遗传病",
+    category: "行业",
+    source: "OpenAI / CBS / 东方财富",
+    time: "12-17 08:32",
+    heat: 75,
+    summary:
+      "12 月 11 日前后，OpenAI 首次公布单次请求的能耗数据，为 AI 能耗争议提供可量化口径。12 月 14 日 Anthropic CEO Dario Amodei 在 CBS《60 分钟》节目中透露，公司正探索用 Claude 研究罕见遗传病，以更低成本和更短时间寻找治疗方案——继谷歌、OpenAI 之后，AI 巨头集体进军生命科学成为新趋势。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://kuaixun.eastmoney.com/index.html",
+  },
 ];
 
 export const hotRanking: HotItem[] = [...hotItems].sort((a, b) => b.heat - a.heat);
