@@ -1895,6 +1895,90 @@ export const hotItems: HotItem[] = [
     reason: "今日 AI 速报精选，站内热榜收录。",
     original: "https://kuaixun.eastmoney.com/index.html",
   },
+  {
+    id: "h158",
+    title: "Google 同意支付 10 亿美元和解 FTC 指控，并在学校关停 AI 搜索功能",
+    category: "行业",
+    source: "FT / PBS NewsHour / JD Supra",
+    time: "12-18 08:32",
+    heat: 88,
+    summary:
+      "12月16-17日达成和解：FTC 指控 Gemini 在未获家长同意的情况下触达儿童。这是本周最大的 AI 合规罚单，也解释了谷歌在学校场景的快速让步。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://www.ft.com",
+  },
+  {
+    id: "h159",
+    title: "Replit 收购开源编程 Agent Cline，为其第四、也是最大一笔收购",
+    category: "行业",
+    source: "Replit 官方 / The Information / Cline 公告",
+    time: "12-18 08:32",
+    heat: 80,
+    summary:
+      "12月16日公告，全股票交易，估值传约 1.1 亿美元。Cline 15M+ 下载、10 万+ 日活，三星、SAP、甲骨文团队在用；代码保持 Apache 2.0，托管服务 2027 年 1 月 15 日结束。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://www.aitoolsrecap.com/Blog/replit-acquires-cline-january-15-deadline",
+  },
+  {
+    id: "h160",
+    title: "三星把得州半导体投资最高加到 1330 亿美元，建三座 2nm 晶圆厂",
+    category: "行业",
+    source: "多家外媒汇总",
+    time: "12-18 08:32",
+    heat: 78,
+    summary:
+      "12月17日多家外媒报道，三星上调美国得克萨斯州投资规模，新增三座 2 纳米晶圆厂，AI 算力基建的重资本叙事继续加码（待三星官方全文核验）。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-17-2026-deepmind-ships-gemini-titanium-replit-buys-cline-and-samsung-4498",
+  },
+  {
+    id: "h161",
+    title: "美国 48 州总检察长联手介入 Character.AI 破产出售，附加隐私与聊天机器人保护条款",
+    category: "行业",
+    source: "宾夕法尼亚州总检察长办公室",
+    time: "12-18 08:32",
+    heat: 74,
+    summary:
+      "12月17日公布，州级监管开始用并购审查卡 AI 产品条款，要求对消费者隐私与未成年人保护作出实质承诺。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://www.attorneygeneral.gov/taking-action/ag-sunday-secures-major-privacy-and-ai-chatbot-protections-in-pending-character-ai-sale",
+  },
+  {
+    id: "h162",
+    title: "美商务部长卢特尼克就 AI 芯片出口管制在参议院银行委员会作证",
+    category: "行业",
+    source: "CNBC 直播",
+    time: "12-18 08:32",
+    heat: 72,
+    summary:
+      "12月17日听证，卢特尼克为对华芯片出口管制辩护；同一委员会两周前刚质询英伟达 CEO 黄仁勋。出口管制已成为 AI 产业最大的政策变量。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://www.cnbc.com",
+  },
+  {
+    id: "h163",
+    title: "越南 Viettel AI 发布主权版越南语大模型，基于英伟达 Nemotron 3 Super 构建",
+    category: "模型",
+    source: "DEV 每日摘要（引官方）",
+    time: "12-18 08:32",
+    heat: 62,
+    summary:
+      "主权 AI 成为新品类：各国开始拿开源基座做本地化模型，在语言适配与数据合规上争夺自主权。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-17-2026-deepmind-ships-gemini-titanium-replit-buys-cline-and-samsung-4498",
+  },
+  {
+    id: "h164",
+    title: "Meta 与华盛顿大学论文：让 Agent 像改文件一样编辑自己的上下文",
+    category: "论文",
+    source: "Meta / 华盛顿大学论文",
+    time: "12-18 08:32",
+    heat: 58,
+    summary:
+      "提出可编辑上下文（context-as-file）作为 Agent 记忆管理新范式，论文而非产品，但代表 Agent 记忆研究正在从检索转向自我编辑。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-17-2026-deepmind-ships-gemini-titanium-replit-buys-cline-and-samsung-4498",
+  },
 ];
 
 export const hotRanking: HotItem[] = [...hotItems].sort((a, b) => b.heat - a.heat);
