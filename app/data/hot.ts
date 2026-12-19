@@ -1979,6 +1979,90 @@ export const hotItems: HotItem[] = [
     reason: "今日 AI 速报精选，站内热榜收录。",
     original: "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-17-2026-deepmind-ships-gemini-titanium-replit-buys-cline-and-samsung-4498",
   },
+  {
+    id: "h165",
+    title: "SpaceX 联手博通自研 AI 芯片，最早 2028 年中试产",
+    category: "行业",
+    source: "路透社 / 网易科技",
+    time: "12-19 08:32",
+    heat: 70,
+    summary:
+      "路透社援引知情人士：SpaceX 正与博通合作开发定制 AI 芯片，设计或到 2029 年才可达晶圆厂代工状态，将由台积电制造而非特斯拉得州 Terafab 工厂，用于地面数据中心以降低对英伟达的依赖。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "",
+  },
+  {
+    id: "h166",
+    title: "英伟达向甲骨文提供 157 亿美元设备融资，算力买方开始加杠杆",
+    category: "行业",
+    source: "甲骨文财报 / Semafor / 21 经济网",
+    time: "12-19 08:32",
+    heat: 72,
+    summary:
+      "甲骨文财报会披露 157 亿美元有担保融资安排（固定利率 5.5%、五年期、以所购设备抵押，季末尚未动用），Semafor 称对手方为英伟达；叠加 Anthropic 约 170 亿买卡融资，显示算力仍被抢购，买方开始用资产负债表加杠杆。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "",
+  },
+  {
+    id: "h167",
+    title: "Anthropic Institute：69% 模拟情景下 AI 能力指数 2028 年底前超 300",
+    category: "论文",
+    source: "Anthropic Institute",
+    time: "12-19 08:32",
+    heat: 68,
+    summary:
+      "Anthropic Institute 12 月 10 日工作论文考察 216 个模拟情景，AECI 能力指数有 69% 情景在 2028 年底前超过 300（当前 186），作者强调百分比反映参数网格设定而非概率。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "",
+  },
+  {
+    id: "h168",
+    title: "Epoch AI：Kimi K3 与 GLM-5.3 的输出最像 Claude Fable 5",
+    category: "论文",
+    source: "Epoch AI / MLQ.ai",
+    time: "12-19 08:32",
+    heat: 71,
+    summary:
+      "Epoch AI 比对 131 个模型输出，发现 Kimi K3 与智谱 GLM-5.3 与 Claude Fable 5 相似度高于与其他任何模型，且时间线与 Fable 5 发布后一个月的跃升吻合，视为潜在蒸馏信号但称方法无法证实；字节模型无跨厂相似。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "",
+  },
+  {
+    id: "h169",
+    title: "Mistral 发布 Nano 与 Flash 5 两款开放权重模型",
+    category: "模型",
+    source: "Mistral 官方 / AITOP100",
+    time: "12-19 08:32",
+    heat: 69,
+    summary:
+      "Mistral 联合英伟达从零预训练发布 Mistral Nano（单张 H100 可跑，对标 Claude Haiku 5.5）与 Flash 5（面向金融、智能体与网安，需 8×H100 或 2×B200），主打欧洲本地训练、数据可追溯与私有化部署。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "",
+  },
+  {
+    id: "h170",
+    title: "GPT-6.3 Astra 与 Claude Opus 5.5：同打长跑任务，单价差一倍",
+    category: "观点",
+    source: "官方模型页 / 第三方对照",
+    time: "12-19 08:32",
+    heat: 67,
+    summary:
+      "两家旗舰同攻长跑编码与专业工作：Astra 105 万上下文、/ 每百万 token（超 272K 整单进长上下文价）；Opus 5.5 为 100 万上下文、/。第三方提醒两家的自报分数口径不同，不能直接叠加比较。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "",
+  },
+  {
+    id: "h171",
+    title: "TypeSafe AI 推出不生成文本的模型 Jev",
+    category: "模型",
+    source: "CIO",
+    time: "12-19 08:32",
+    heat: 64,
+    summary:
+      "初创公司 TypeSafe AI 发布 Jev：不产出文字，而是接收状态与结构化问题并返回带校准概率的答案，面向「快思考」类决策场景；创始人称曾参与 OpenAI 的指令遵循研究。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "",
+  },
 ];
 
 export const hotRanking: HotItem[] = [...hotItems].sort((a, b) => b.heat - a.heat);
