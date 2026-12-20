@@ -2063,6 +2063,78 @@ export const hotItems: HotItem[] = [
     reason: "今日 AI 速报精选，站内热榜收录。",
     original: "",
   },
+  {
+    id: "h172",
+    title: "Anthropic 内部数学家 Levent Alpöge 就「异常行为」道歉：一半怪自己一半怪 Claude",
+    category: "行业",
+    source: "Business Insider（12/18）",
+    time: "12-20 08:32",
+    heat: 74,
+    summary:
+      "12/18 在 X 发长文承认近期言辞狂乱、发布难以复核的证明，称部分原因是使用 Claude 辅助导致；此前他因「Claude 猜想」广受争议。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://www.businessinsider.com/levent-alpoge-anthropic-math-apology-2026-12",
+  },
+  {
+    id: "h173",
+    title: "arXiv：单 CPU 核心 0.76 毫秒完成一次 next-token 预测",
+    category: "论文",
+    source: "arXiv 2612.28930（cs.CL）",
+    time: "12-20 08:32",
+    heat: 70,
+    summary:
+      "论文提出「决策树记忆 + 8370 万隐态近邻检索」混合方案，配合 14M 参数小模型，单核 0.76ms、每 token 仅 48mJ，准确率反超 5 倍大小的纯语言模型。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://arxiv.org/abs/2612.28930",
+  },
+  {
+    id: "h174",
+    title: "开源风暴：MIT + NO CLAUDE License（MITNC-1.0）引发讨论",
+    category: "观点",
+    source: "GitHub the-shop/mitnc（Hacker News 1628 分）",
+    time: "12-20 08:32",
+    heat: 72,
+    summary:
+      "开发者推出在 MIT 基础上「禁止用于训练 Claude」的改版许可证，Hacker News 24 小时热度破千，被视为对 Anthropic 研究护栏政策的直接反制，也引出开源许可证能否附加 AI 训练限制的争论。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://github.com/the-shop/mitnc",
+  },
+  {
+    id: "h175",
+    title: "NPR 调查：OpenAI 与 Anthropic 前员工称公司把「赢」放在安全之前",
+    category: "观点",
+    source: "NPR（12/19）",
+    time: "12-20 08:32",
+    heat: 66,
+    summary:
+      "12/19 报道，多名离职员工指两家公司长期在安全与竞争之间倾向后者，呼应了近期 Anthropic 收紧护栏的争议。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-saf",
+  },
+  {
+    id: "h176",
+    title: "端侧推理刷新：单张 RTX 3090 跑 Mistral 5 Nano 达 107.9 tok/s",
+    category: "产品",
+    source: "GitHub V3sr/chonk.cpp（Hacker News 412 分）",
+    time: "12-20 08:32",
+    heat: 62,
+    summary:
+      "开源项目 chonk.cpp 展示单卡消费级显卡上 95B 级 MoE 的 107.9 token/s 吞吐，印证「小激活参数」路线在端侧/预算硬件上的可行性。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://github.com/V3sr/chonk.cpp",
+  },
+  {
+    id: "h177",
+    title: "AI 股敞口警报：美国散户对 AI 股票敞口已超三分之一",
+    category: "行业",
+    source: "Financial Times（12/19）",
+    time: "12-20 08:32",
+    heat: 60,
+    summary:
+      "FT 援引数据称散户对 AI 相关股票敞口升至三分之一以上，加上年轻群体对 AI 抢工作的担忧（路透），AI 资本热度与就业议题同步升温。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://www.ft.com/content/c089cba1-d02f-4198-b13a-80534995808b",
+  },
 ];
 
 export const hotRanking: HotItem[] = [...hotItems].sort((a, b) => b.heat - a.heat);
