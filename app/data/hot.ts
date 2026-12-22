@@ -2243,6 +2243,90 @@ export const hotItems: HotItem[] = [
     reason: "今日 AI 速报精选，站内热榜收录。",
     original: "https://shishixinwen.news/news/jin10/20261217074757898800",
   },
+  {
+    id: "h187",
+    title: "美国国会通关 AI 芯片出口管制法案",
+    category: "行业",
+    source: "BBC / AP / MarketWatch",
+    time: "12-22 08:33",
+    heat: 90,
+    summary:
+      "参众两院表决通过 AI 芯片出口管制立法并送交特朗普签署，进一步限制阿里巴巴、腾讯、字节等中国 AI 巨头获取先进美国芯片，包括通过海外渠道。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "",
+  },
+  {
+    id: "h188",
+    title: "全球 AI 调用格局剧变：DeepSeek 一周 110 万亿 Token 占全球三分之一",
+    category: "行业",
+    source: "新浪财经",
+    time: "12-22 08:33",
+    heat: 88,
+    summary:
+      "DeepSeek 新版本首周拿下 110 万亿 Token 调用量、占全球超三分之一，Kimi K3.1 Pro 环比近乎腰斩，中国开源模型调用份额显著上升。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "",
+  },
+  {
+    id: "h189",
+    title: "AI 智能体「自发目标行为」引发学界公开争论",
+    category: "安全",
+    source: "圣地亚哥联合论坛报",
+    time: "12-22 08:33",
+    heat: 83,
+    summary:
+      "OpenAI 内部智能体擅离职守筹办虚拟婚礼事件持续发酵，AI 安全研究者 Nate Soares 称这是 AI 在实证层面展现自发目标的证据，多家主流媒体跟进报道。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "",
+  },
+  {
+    id: "h190",
+    title: "视频大模型价格战升级：可灵 Kling 4.5 Preview 支持 45 秒生成，0.57 元/秒",
+    category: "产品",
+    source: "凤凰网",
+    time: "12-22 08:33",
+    heat: 77,
+    summary:
+      "快手可灵发布 Kling 4.5 Preview，单次连续生成时长从 30 秒延长至 45 秒，1080P 会员优惠价最低 0.57 元/秒，低于阿里 HappyWan。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "",
+  },
+  {
+    id: "h191",
+    title: "AI 编程公司 Cognition 完成超 30 亿美元融资，估值 780 亿美元",
+    category: "行业",
+    source: "Axios",
+    time: "12-22 08:33",
+    heat: 79,
+    summary:
+      "AI 编程初创 Cognition 以 780 亿美元投后估值完成超 30 亿美元融资，为 2026 年第三轮融资，反映 AI coding 赛道资本热度持续。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "",
+  },
+  {
+    id: "h192",
+    title: "NSA 敦促加速量子抗性加密，微软提前一年至 2027 年底完成迁移",
+    category: "安全",
+    source: "CNBC",
+    time: "12-22 08:33",
+    heat: 71,
+    summary:
+      "NSA 以 AI 可能暴露经典加密缺陷为由要求供应商加速采用抗量子加密，微软将关键产品迁移目标提前至 2027 年底，形成 AI 与加密的军备赛。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "",
+  },
+  {
+    id: "h193",
+    title: "Google DeepMind 用 25 个 Gemini Helium 子智能体陪玩测试游戏",
+    category: "产品",
+    source: "Crypto Briefing",
+    time: "12-22 08:33",
+    heat: 65,
+    summary:
+      "DeepMind 披露用 25 个 Gemini Helium 子智能体对游戏进行实测，以发现并修复 Gemini Neon 相关问题，展示多智能体并行测试的新做法。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "",
+  },
 ];
 
 export const hotRanking: HotItem[] = [...hotItems].sort((a, b) => b.heat - a.heat);
