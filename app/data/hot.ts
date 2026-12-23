@@ -2327,6 +2327,102 @@ export const hotItems: HotItem[] = [
     reason: "今日 AI 速报精选，站内热榜收录。",
     original: "",
   },
+  {
+    id: "h194",
+    title: "美国《出口管制现代化法案》两院全票通过",
+    category: "标准",
+    source: "路透社 / VOA 中文 / 美南新闻",
+    time: "12-23 08:33",
+    heat: 95,
+    summary:
+      "众议院 331:0 通过，参议院此前无异议通过，已送特朗普签署。整合 AI Overwatch、芯片安全、远程访问安全、MATCH、BLADE 反蒸馏等法案，收紧对华先进芯片及制造设备出口、强制芯片流向追踪，并要求盟友 150 天内同步管制。欧盟与荷兰明确反对。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://www.voachinese.com/a/congress-passed-legislation-to-tighten-restrictions-on-the-sale-of-advanced-chips-to-china-20261221/8238575.html",
+  },
+  {
+    id: "h195",
+    title: "英特尔趁势抢占中国 AI 芯片市场，潜在交易 220 亿美元",
+    category: "行业",
+    source: "路透社 / 美南新闻",
+    time: "12-23 08:33",
+    heat: 90,
+    summary:
+      "路透社独家：英特尔向字节、阿里、腾讯推销代号 Crescent Island（GPU D 系列）GPU，获超 200 万颗采购承诺，报价 8000-11000 美元/颗，低于英伟达约 11400 美元。预计 2027 Q2 量产。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://scdaily.com/zh-CN/post/104132",
+  },
+  {
+    id: "h196",
+    title: "Anthropic 拟举债 170 亿美元购买英伟达芯片",
+    category: "行业",
+    source: "金融时报 / 格隆汇",
+    time: "12-23 08:33",
+    heat: 88,
+    summary:
+      "高盛、阿波罗、黑石正磋商安排，为英伟达 5000 亿美元合作计划下首笔此类交易。同期曝 OpenAI 贷款期限从 5 年缩至 3 年、部分私募要求租赁期结束前全额偿债。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://m.jrj.com.cn/madapter/stock/2026/12/17081559539554.shtml",
+  },
+  {
+    id: "h197",
+    title: "SpaceX 与博通合作自研 AI 芯片",
+    category: "行业",
+    source: "路透社",
+    time: "12-23 08:33",
+    heat: 74,
+    summary:
+      "两名知情人士称目标最早 2028 年中投产，以降低对英伟达依赖；设计达到可量产阶段可能要到 2029 年。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "",
+  },
+  {
+    id: "h198",
+    title: "亚马逊签 20 年期 1872 MW 核电长协，加码 SMR 小堆",
+    category: "行业",
+    source: "路透社 / 华尔街见闻",
+    time: "12-23 08:33",
+    heat: 77,
+    summary:
+      "为 AI 数据中心锁定基荷电力。同期数据：云巨头 2027 年预期发债规模达 4400 亿美元。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "",
+  },
+  {
+    id: "h199",
+    title: "OpenAI IPO 时间表浮现：最早 2027 年 2 月提交申请",
+    category: "行业",
+    source: "金融时报 / 格隆汇",
+    time: "12-23 08:33",
+    heat: 83,
+    summary:
+      "部分高管已讨论最早 2027 年 2 月底公开提交 IPO 申请为本轮融资扫尾；11 月初仅完成 110 亿美元，剩余资金难筹，估值从 1.4 万亿下调至 1.25 万亿美元。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "",
+  },
+  {
+    id: "h200",
+    title: "世界人工智能合作组织在上海进入实体化运行",
+    category: "标准",
+    source: "央视新闻 / 香港文汇报",
+    time: "12-23 08:33",
+    heat: 70,
+    summary:
+      "12 月 19 日理事会全体会议在上海举行，为首个 AI 领域政府间国际组织；联合国秘书长发言人表示国际合作至关重要，AI 决策不应由少数私营企业作出。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "",
+  },
+  {
+    id: "h201",
+    title: "九家 AI 公司遭美国四州总检察长联合起诉",
+    category: "安全",
+    source: "多方转述（待官方文书确认）",
+    time: "12-23 08:33",
+    heat: 79,
+    summary:
+      "罗得岛、肯塔基、新罕布什尔、新墨西哥四州起诉 OpenAI、Anthropic、Google、Meta、SpaceX(xAI) 及阿里、DeepSeek、月之暗面、智谱，请求引入独立第三方审计员对高风险前沿模型训练与发布实施签字审批。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "",
+  },
 ];
 
 export const hotRanking: HotItem[] = [...hotItems].sort((a, b) => b.heat - a.heat);
