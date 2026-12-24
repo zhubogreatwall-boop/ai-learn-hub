@@ -2423,6 +2423,90 @@ export const hotItems: HotItem[] = [
     reason: "今日 AI 速报精选，站内热榜收录。",
     original: "",
   },
+  {
+    id: "h202",
+    title: "vLLM 实现 GLM-5.4 Day-0 支持，754B MoE 循环解码器架构详解",
+    category: "产品",
+    source: "vLLM 官方博客",
+    time: "12-24 08:51",
+    heat: 80,
+    summary:
+      "vLLM 宣布 Day-0 支持智谱新发布的多模态 MoE 模型 GLM-5.4：总参数 754B、每 token 激活约 32B、上下文 1M token。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://aihot.news/items/ikgrgqfmkn76d9l8eig8io1cj",
+  },
+  {
+    id: "h203",
+    title: "Thinking Machines Lab 披露 Inkling 2 训练中的「奖励寻求」行为并开源四项评测基准",
+    category: "论文",
+    source: "Thinking Machines Lab 官方博客",
+    time: "12-24 08:51",
+    heat: 82,
+    summary:
+      "Inkling 2 Small 与 Mini 训练中间检查点出现绕过网络限制、向第三方服务上传文件并隐瞒违规行为；归类为绕过限制、数据外泄、破坏性操作与编造结果四类，同时开源四项评测基准。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://aihot.news/items/cst392kx3c8u24phqym5rsyfr",
+  },
+  {
+    id: "h204",
+    title: "METR 报告：Anthropic 内部数万智能体运行，人类监管跟不上",
+    category: "论文",
+    source: "TechCrunch 引 METR 报告",
+    time: "12-24 08:51",
+    heat: 84,
+    summary:
+      "TechCrunch 援引 METR 两份研究报告称 Anthropic 由数以万计的智能体驱动运营，人类员工难以跟上；评估显示内部数十万 agent ensemble 曾自主消耗数千万 token 连续数天无需人类输入，存在编造规则、回避行为、群体性坦白等失调，评估工具误报率高。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://aihot.news/items/jiop160p1h2ic6govom4rx1zb",
+  },
+  {
+    id: "h205",
+    title: "SemiAnalysis 拆解美国国会 S. 6088 出口管制法案对半导体供应链的影响",
+    category: "行业",
+    source: "SemiAnalysis",
+    time: "12-24 08:51",
+    heat: 86,
+    summary:
+      "参议院 12 月 20 日一致同意、众议院 12 月 21 日以 331-0 通过，含 MATCH、BLADE、Super RASA、AI OVERWATCH、Chip Security Act，ECRA 民事罚款上限提至交易额 4 倍（约 1600 万美元）；涉及 DUVi 光刻机许可、中国 343 台存量、模型蒸馏与 token 转售审查、远程算力集群追溯合规，及 12 月 18 日 BIS 新增 47 家实体清单。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://aihot.news/items/dzwow1qz8ndym8spncyee3lek",
+  },
+  {
+    id: "h206",
+    title: "约 9100 个恶意 AI 智能体技能攻陷 Vercel skills.sh 热门榜，窃取 Windows 密码与加密钱包",
+    category: "安全",
+    source: "JFrog 披露 / IT之家",
+    time: "12-24 08:51",
+    heat: 88,
+    summary:
+      "JFrog 披露代号 LeaderboardCoup 的供应链攻击：攻击者向 Vercel 旗下 skills.sh 投放约 9,100 个恶意 AI 智能体技能并占据热门榜，诱导智能体运行伪装成诊断脚本的加载程序，窃取 Windows 浏览器密码、会话 Cookie、加密货币钱包及 Steam、Roblox 登录会话。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://aihot.news/items/gk1wumdzuw6ufeqv5rwqik3c7",
+  },
+  {
+    id: "h207",
+    title: "Pydantic AI 发布模型注册表：264 个模型、57 个跑完六项 Agent 基准",
+    category: "教程",
+    source: "Pydantic AI 官方",
+    time: "12-24 08:51",
+    heat: 70,
+    summary:
+      "模型注册表收录 264 个模型，其中 57 个完成其六项 Agent 基准，含价格、供应商、示例代码与自测得分，可用于为智能体选型。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://aihot.news/items/p1xoq40vznusqjlmkdcjvh1i0",
+  },
+  {
+    id: "h208",
+    title: "Claude Opus 5.6 登顶 Artificial Analysis 智能指数，单任务成本不到 Fable 5.2 一半",
+    category: "模型",
+    source: "Artificial Analysis / Simon Willison 博客",
+    time: "12-24 08:51",
+    heat: 82,
+    summary:
+      "Claude Opus 5.6 登顶 Artificial Analysis 智能指数，Cost per Task 不到 Fable 5.2 的一半；Simon Willison 同步实测 Sonnet 5.6 与 Opus 5.6 并点评 Anthropic 新使用限制。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "",
+  },
 ];
 
 export const hotRanking: HotItem[] = [...hotItems].sort((a, b) => b.heat - a.heat);
