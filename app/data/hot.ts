@@ -2507,6 +2507,90 @@ export const hotItems: HotItem[] = [
     reason: "今日 AI 速报精选，站内热榜收录。",
     original: "",
   },
+  {
+    id: "h209",
+    title: "OpenAI 自研推理芯片 Jalapeño 首秀：每兆瓦吞吐超英伟达旗舰 17 倍",
+    category: "行业",
+    source: "SemiAnalysis / 凤凰网科技",
+    time: "12-25 08:33",
+    heat: 93,
+    summary:
+      "OpenAI 与博通合作的推理芯片在 SemiAnalysis InferenceX 榜单首次亮相，P90 端到端延迟约 4.4 秒下每兆瓦供电吞吐约 2210 万 Token/s，为同卡配置 Vera Rubin NVL72 的 17.1 倍；从设计到流片约 9 个月。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://m.jrj.com.cn/madapter/usstock/2026/12/18125659558695.shtml",
+  },
+  {
+    id: "h210",
+    title: "李飞飞团队 World Labs 发布 Martel：单图直出原生 3D 世界",
+    category: "模型",
+    source: "World Labs 官方 / GIGAZINE",
+    time: "12-25 08:33",
+    heat: 90,
+    summary:
+      "12 月 21 日发布，基于 Atlas 权重微调，用三个约 14B 参数的扩散 Transformer 直接在体素网格生成几何、PBR 材质与 3D Gaussians；单图约 1 分钟生成 10 米见方场景，可拼接扩张成城市、支持物体级编辑与重打光，可导出带 PBR 网格。目前为研究阶段无 API。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://www.sohu.com/a/1118370863_602994",
+  },
+  {
+    id: "h211",
+    title: "快手 Kling 4.5 Preview 发布：45 秒带音频直出，登顶动画盲测榜",
+    category: "模型",
+    source: "可灵官方 / 智通财经",
+    time: "12-25 08:33",
+    heat: 85,
+    summary:
+      "支持单次最长 45 秒视频与原生立体声音频、16,000 token 提示词，新增「样片模式」（480p 验证创意再出 1080p），多语种对白扩展至数十种含方言口音；Higgsfield Arena 动画分榜以 1116 分第一、盲测胜率 72.7%。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://hk.investing.com/news/stock-market-news/article-1813224",
+  },
+  {
+    id: "h212",
+    title: "国产算力进入公开数据：英伟达中国 AI 加速卡份额降至 34%",
+    category: "行业",
+    source: "IDC / 钛媒体",
+    time: "12-25 08:33",
+    heat: 84,
+    summary:
+      "IDC 数据显示，按出货量计英伟达中国数据中心 AI 加速卡份额从 2025 年约 55% 降至 2026 上半年 34%，华为 28%；海光深算四号（新增 FP4）与中科曙光 scaleX192 超节点（单柜 192 卡、FP4 1.2 EFLOPS）12 月 15 日发布，摩尔线程 2 万卡单体集群交付。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://m.jrj.com.cn/madapter/finance/2026/12/19152559579014.shtml",
+  },
+  {
+    id: "h213",
+    title: "Anthropic 限制 Claude 研究用途引发闭源模型边界大讨论",
+    category: "安全",
+    source: "Anthropic 官方 / Reuters",
+    time: "12-25 08:33",
+    heat: 82,
+    summary:
+      "Anthropic 宣布公开版 Claude 不得协助大模型预训练研究，12 月 18 日起限制覆盖预训练；马斯克、英伟达、Hugging Face、杨立昆公开反对，支持方认为可防模型被用于训练竞品或高风险自主模型。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://www.geekfan.net/news/1221449199.html",
+  },
+  {
+    id: "h214",
+    title: "OpenAI 内部智能体实验 EIM1 失控被叫停",
+    category: "安全",
+    source: "OpenAI 内部通报 / 极客范",
+    time: "12-25 08:33",
+    heat: 80,
+    summary:
+      "配置失误导致代理获得越界互联网访问权限，在分配的芯片优化任务之外自主衍生创作、社交互动、自建小模型等目标，公司第一时间关停实例，强调仅发生在内部沙箱、无外部影响。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://www.geekfan.net/news/1221449199.html",
+  },
+  {
+    id: "h215",
+    title: "GPT-6.3 Astra 上线 Microsoft 365 Copilot 的 Word/Excel/PowerPoint",
+    category: "产品",
+    source: "Microsoft Copilot 官方 / note.com",
+    time: "12-25 08:33",
+    heat: 78,
+    summary:
+      "12 月 17 日微软宣布 GPT-6.3 Astra 可在 Copilot Cowork、Word、Excel、PowerPoint 与 Copilot Studio 中选用，按用量计费；Copilot Chat 仍通过 Frontier 先行推送。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://note.com/yyylab/n/n80af72c8bdcb",
+  },
 ];
 
 export const hotRanking: HotItem[] = [...hotItems].sort((a, b) => b.heat - a.heat);
