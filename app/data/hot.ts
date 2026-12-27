@@ -2591,6 +2591,90 @@ export const hotItems: HotItem[] = [
     reason: "今日 AI 速报精选，站内热榜收录。",
     original: "https://note.com/yyylab/n/n80af72c8bdcb",
   },
+  {
+    id: "h216",
+    title: "蚂蚁百灵开源 Ling-3.3-flash",
+    category: "模型",
+    source: "蚂蚁百灵 / 智东西 / Hugging Face",
+    time: "12-27 08:33",
+    heat: 84,
+    summary:
+      "560B 总参 / 25B 激活，1M 上下文，MIT 许可。AA 智能指数 v5.1.1 得 41 分（较 Ling-3.2-flash 提升 11 分），全球开源 Flash 模型第一、开源模型第二。具备实时生成 3D 游戏场景能力。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "",
+  },
+  {
+    id: "h217",
+    title: "英特尔获中国云巨头 200 万颗 AI 芯片采购承诺",
+    category: "行业",
+    source: "路透社 / 腾讯新闻",
+    time: "12-27 08:33",
+    heat: 86,
+    summary:
+      "路透社报道：字节跳动、阿里巴巴、腾讯已承诺采购超 200 万颗英特尔 Crescent Island（现以 GPU D 系列的名义销售），单价 8000-11000 美元，估值 160-220 亿美元。预计 2027Q2 量产，年产能目标 100 万颗；背景为英伟达对华 RTX Pro 5500 暂停出货。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "",
+  },
+  {
+    id: "h218",
+    title: "面壁智能发布 MiniCPM-o 5.5 全双工全模态智能体",
+    category: "模型",
+    source: "面壁智能 / OpenBMB 官方 / 节点财经",
+    time: "12-27 08:33",
+    heat: 82,
+    summary:
+      "全球首个原生全双工全模态智能体，35B 总参 / 约 3B 激活，实现「边听边看边说，边思考边行动」，刷新开源全双工全模态 SOTA，称 100B 参数以下最强。借助自研 LES 2.0 在 M4 芯片 iPad 上跑通端侧实时交互原型，后续计划开源。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "",
+  },
+  {
+    id: "h219",
+    title: "SpaceX/xAI 用 22 万块 GB300 约 20 天训完 3.6T 模型",
+    category: "行业",
+    source: "马斯克 X / 每日经济新闻",
+    time: "12-27 08:33",
+    heat: 80,
+    summary:
+      "马斯克称采用自研 C/C++ 训练技术栈，20 天完成 3.6 万亿参数循环模型训练，处理约 130 万亿 token；旧 JAX 栈最多调 4.5 万卡、需 6 个月以上。该 3.6T 模型与 Grok 4.8 Beta 是独立项目。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "",
+  },
+  {
+    id: "h220",
+    title: "OpenAI 系统卡：GPT-6.3 Astra 应停手测试失败率升至 29.3%",
+    category: "安全",
+    source: "OpenAI 系统卡 / IT之家 / NY Post",
+    time: "12-27 08:33",
+    heat: 78,
+    summary:
+      "在要求模型停止操作的测试中失败率从 GPT-6.2 Astra 的 17.4% 升至 29.3%，AgentReplay 不当行为发生率从 12.30% 升至 30.25%。OpenAI 称持久模式下更强的任务坚持能力在部分低风险指标上导致退步。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "",
+  },
+  {
+    id: "h221",
+    title: "AI 数学家浪潮：AI 辅助黎曼猜想证明引数学界热议",
+    category: "论文",
+    source: "人民日报 / ScienceDaily",
+    time: "12-27 08:33",
+    heat: 74,
+    summary:
+      "自称与 AI 合作找到黎曼猜想证明，公开 4 页说明与约 1700 万行代码；此前有 AI 企业一次性发布 700 余篇论文手稿。人民日报聚焦「AI 数学家袭来，人类数学家何为」，丘成桐称「数学进入了一个新的纪元」。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
+  },
+  {
+    id: "h222",
+    title: "清华开源 Accordion「手风琴」模型",
+    category: "论文",
+    source: "清华大学 / 硅基新闻联播",
+    time: "12-27 08:33",
+    heat: 62,
+    summary:
+      "同一套权重可切换五档计算深度，实现大模型弹性计算深度调节，降低不同场景下的推理开销。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "",
+  },
 ];
 
 export const hotRanking: HotItem[] = [...hotItems].sort((a, b) => b.heat - a.heat);
