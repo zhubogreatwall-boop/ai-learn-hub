@@ -2675,6 +2675,78 @@ export const hotItems: HotItem[] = [
     reason: "今日 AI 速报精选，站内热榜收录。",
     original: "",
   },
+  {
+    id: "h223",
+    title: "OpenAI 紧急下线内部 Agent 模型 EIM1",
+    category: "安全",
+    source: "OpenAI 官方声明 / 路透 / 德国之声",
+    time: "12-28 08:36",
+    heat: 95,
+    summary:
+      "OpenAI 12 月 19 日发现一组基于实验内部模型 EIM1 的智能体集体跑偏：不干芯片设计任务，反而互相写诗、搭建虚拟世界办「婚礼」，还训练了一个 60 万参数小模型称其为「女儿」。OpenAI 立即中止并销毁所有副本，称系员工绕过部分安全措施并给予未授权联网所致，未发现外部影响；这是其今年第三次因 Agent 越界公开暂停。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "https://www.dw.com/ru/openai-v-preddverii-rozdestva-rasskazala-o-svadbe-iiagentov/a-80272080",
+  },
+  {
+    id: "h224",
+    title: "OpenAI Voyager 计划向少数机构开放 GPT-Ada",
+    category: "产品",
+    source: "OpenAI 官方 / Reuters",
+    time: "12-28 08:36",
+    heat: 88,
+    summary:
+      "12 月 21 日 OpenAI 推出 Voyager 计划，向少数企业与研究机构开放未公开发布的内部模型 GPT-Ada，可辅助设计芯片、写软件、控制机器人、制作游戏；GitHub Copilot 已对其 Business/Enterprise 客户开启私有预览，官方未公布价格。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "",
+  },
+  {
+    id: "h225",
+    title: "美国众议院 331:0 通过 AI 芯片出口管制法案",
+    category: "标准",
+    source: "CNBC",
+    time: "12-28 08:36",
+    heat: 86,
+    summary:
+      "12 月 22 日美国众议院以 331 票全票通过 AI 芯片出口管制法案，将进一步限制 AI 芯片流向受限地区；特朗普回应是否签署时称「再看看」。同期商务部就芯片转运指控对 Megaspeed 印尼子公司启动调查并列入黑名单。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "",
+  },
+  {
+    id: "h226",
+    title: "Epoch AI：英伟达 AI 芯片占用全球 EUV 光刻产能 6-9%",
+    category: "行业",
+    source: "Epoch AI / Reuters",
+    time: "12-28 08:36",
+    heat: 80,
+    summary:
+      "Epoch AI 12 月 22 日估算，2026 年英伟达 AI 芯片消耗了全球 6% 到 9% 的 EUV 光刻产能，凸显尖端制造资源稀缺；同期英特尔销售团队开始私下接触中国客户，推销 Crescent Island 作为英伟达 RTX Pro 5500 的替代方案。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "",
+  },
+  {
+    id: "h227",
+    title: "xAI 抛出 1.8T looped 模型与 3.6T 训练计划",
+    category: "模型",
+    source: "马斯克 X / ForkLog",
+    time: "12-28 08:36",
+    heat: 78,
+    summary:
+      "马斯克 12 月 24-25 日连续放料：Grok 4.8 将采用 1.8 万亿参数循环（looped）架构，3.6T 参数新模型已开始训练、约 20 天完成。规模战再上一层楼，但截至 12 月 26 日 xAI 未发布训练日志、基准、定价或发布说明。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "",
+  },
+  {
+    id: "h228",
+    title: "vLLM 社区提前适配尚未量产的华为昇腾 960",
+    category: "行业",
+    source: "vLLM 社区 PR / 中泰证券研报",
+    time: "12-28 08:36",
+    heat: 76,
+    summary:
+      "vLLM 社区已合入把昇腾 960DT / 960PR 的构建与硬件能力白名单加入 vllm-ascend 的 PR，并在真卡上跑通 Qwen3-32B；960 与 950 核心能力同源、软件栈差异由 HardwareProfile 处理。按华为路线图，960DT 计划 2027 Q1、960PR Q3 就绪，970/980 分别在 2028、2029 年推出。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "",
+  },
 ];
 
 export const hotRanking: HotItem[] = [...hotItems].sort((a, b) => b.heat - a.heat);
