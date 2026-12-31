@@ -3035,6 +3035,90 @@ export const hotItems: HotItem[] = [
     reason: "今日 AI 速报精选，站内热榜收录。",
     original: "https://www.tomshardware.com/tech-industry/artificial-intelligence/intel-reportedly-lands-up-to-usd22-billion-in-crescent-island-ai-gpu-commitments-from-chinese-cloud-giants-alibaba-bytedance-and-tencent-said-to-want-over-two-million-accelerators",
   },
+  {
+    id: "h253",
+    title: "1816 万行 Lean 证明空降 GitHub，声称证明朗兰兹纲领核心猜想",
+    category: "论文",
+    source: "机器之心 / 网易",
+    time: "12-31 08:32",
+    heat: 95,
+    summary:
+      "12/29 一份近 13 万文件、1816 万行 Lean 代码的匿名仓库出现，README 写「朗兰兹纲领已可计算」，并附黎曼猜想、拉马努金猜想等形式化证明。MIT 数学家独立验证 8 项已过 5 项，导出证明 99.7GB，验证过程本身用了 Claude Code。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "",
+  },
+  {
+    id: "h254",
+    title: "Sand.ai 开源视频生成模型 MAGI-2，总参 4800 亿",
+    category: "模型",
+    source: "网易智能 / 新浪",
+    time: "12-31 08:32",
+    heat: 77,
+    summary:
+      "原生音画生成模型，自研 MagiMoE 架构，单次激活约 280 亿参数，预训练数据 4 万亿 token。vLLM、SGLang、华为昇腾、沐曦、摩尔线程、海光等即将完成适配。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "",
+  },
+  {
+    id: "h255",
+    title: "消费级人形机器人首次量产 5000 台：元点 M1 累计交付",
+    category: "行业",
+    source: "快科技 / 新浪",
+    time: "12-31 08:32",
+    heat: 73,
+    summary:
+      "乐享科技旗下元点机器人宣布 M1 累计交付 5000 台，在苏州举行下线交付仪式；自建约 2000 平方米产线、日产能超 100 台。同日智元发布超拟人机器人 NORA（103 个自由度），商用版计划 2027 年。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "",
+  },
+  {
+    id: "h256",
+    title: "上海「模塑申城」：2028 年推动 2 万台具身智能机器人实景应用",
+    category: "标准",
+    source: "新华社",
+    time: "12-31 08:32",
+    heat: 71,
+    summary:
+      "方案提出到 2028 年重点领域智能体应用普及率 85%，培育智能原生产品与服务 100 个以上，孵化 AI 创新企业 3000 家以上，带动人工智能产业规模超 8500 亿元。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "",
+  },
+  {
+    id: "h257",
+    title: "Token 均价一年降 84%：提示缓存与开放权重贡献八成降幅",
+    category: "行业",
+    source: "凤凰网 / OpenRouter",
+    time: "12-31 08:32",
+    heat: 85,
+    summary:
+      "OpenRouter 年度报告显示，每百万付费 token 均价从 1 月首周 0.88 美元降至 11 月 0.14 美元。其中提示缓存贡献 33 个点、流量转向开放权重模型贡献 28 个点，厂商主动降价仅占 3 个点。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "",
+  },
+  {
+    id: "h258",
+    title: "五位科技巨头 CEO 将于 2 月 9 日出席美国众议院 AI 听证会",
+    category: "观点",
+    source: "彭博社 / 新浪",
+    time: "12-31 08:32",
+    heat: 75,
+    summary:
+      "Anthropic 的 Amodei、Alphabet 的 Pichai、Meta 的扎克伯格、OpenAI 的奥尔特曼与 SpaceX 的马斯克将同场出席众议院能源和商业委员会 AI 听证会。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "",
+  },
+  {
+    id: "h259",
+    title: "12 月全球发布超 40 个新模型版本，旗舰迭代从季度压缩到周更",
+    category: "行业",
+    source: "凤凰网",
+    time: "12-31 08:32",
+    heat: 74,
+    summary:
+      "12 月 1 日亚马逊开源编码模型 Ergo，3 日 MiniMax M4，11 日 GPT-6.3 Astra，18 日 Gemini Helium，21 日 Claude Opus 5.6……三周多超 40 个版本；榜首频繁易主，竞争焦点转向「同样的活能不能少花钱干完」。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "",
+  },
 ];
 
 export const hotRanking: HotItem[] = [...hotItems].sort((a, b) => b.heat - a.heat);
