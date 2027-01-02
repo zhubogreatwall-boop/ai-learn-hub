@@ -3215,6 +3215,78 @@ export const hotItems: HotItem[] = [
     reason: "今日 AI 速报精选，站内热榜收录。",
     original: "",
   },
+  {
+    id: "h268",
+    title: "中国AI企业集体抱团昇腾，中芯国际开工率飙至97%",
+    category: "行业",
+    source: "日经中文网 / IT之家",
+    time: "01-02 08:32",
+    heat: 90,
+    summary:
+      "日经中文网12月29日报道，DeepSeek、月之暗面、稀宇科技围绕昇腾深化合作、共享底层优化软件。昇腾2026出货破100万颗，2027目标超200万颗；IDC数据显示华为在中国数据中心AI芯片份额28%，逼近英伟达34%。订单集中把中芯国际Q3开工率推至97%。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "",
+  },
+  {
+    id: "h269",
+    title: "京东启动「涅槃计划」：五年采购300万台机器人、100万台无人车、10万架无人机",
+    category: "行业",
+    source: "澎湃新闻 / 每日经济新闻",
+    time: "01-02 08:32",
+    heat: 83,
+    summary:
+      "刘强东内部启动、CEO许冉在江苏宿迁发布。建80余个机器人产业基地、10个培训认证中心，签约120余所学校分批培训一线员工转岗学机器人维修，目标在AI浪潮中保住百万一线岗位；六大全球中心已带动超10万人就业。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "",
+  },
+  {
+    id: "h270",
+    title: "Anthropic 增速放缓引发估值拷问：2.1万亿美元 vs 14%增长墙",
+    category: "行业",
+    source: "Barclays / SEC招股书",
+    time: "01-02 08:32",
+    heat: 77,
+    summary:
+      "巴克莱警告Anthropic Q4收入增速从47%回落至约14%，而市值已达约2.1万亿美元。前三季GAAP净亏1040亿美元，其中943亿为可转债会计计提而非经营亏损；2027年还有27亿股解禁墙。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "",
+  },
+  {
+    id: "h271",
+    title: "GPT-6.3 Astra 持续领跑双榜，国产模型8款入榜创近年新高",
+    category: "模型",
+    source: "新浪财经 / Artificial Analysis",
+    time: "01-02 08:32",
+    heat: 79,
+    summary:
+      "12月11日发布的GPT-6.3 Astra在前端开发榜以1938分首次入榜即登顶，领先Claude Opus 5.6（1853分）85分。特点为原生音视频理解、Persistent模式可连续跑24小时、API价格不变（每百万 token 输入8美元、输出40美元）。本周前端开发榜国产模型共8款入榜。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "",
+  },
+  {
+    id: "h272",
+    title: "谷歌TPU由自用转向外卖，外部客户已近100家",
+    category: "行业",
+    source: "路透社",
+    time: "01-02 08:32",
+    heat: 76,
+    summary:
+      "Google已开始把TPU系统直接卖给客户装进自建数据中心，客户约100家。Meta承租Crux AI预留的2027年大部分TPU算力。2027年真正考题是台积电产能能否同时满足两边订单。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "",
+  },
+  {
+    id: "h273",
+    title: "云渠道成AI销售主战场，OpenAI 参照 Anthropic 模式铺渠道",
+    category: "行业",
+    source: "金融时报 / 新浪科技",
+    time: "01-02 08:32",
+    heat: 74,
+    summary:
+      "OpenAI计划借微软、AWS、甲骨文、Google云扩大销售，参照Anthropic约半数收入来自合作渠道的模式。同期微软Copilot Cowork模型清单中Claude占5席、自家MAI缺席，巨头市场进入「为对手卖模型」的错位期。",
+    reason: "今日 AI 速报精选，站内热榜收录。",
+    original: "",
+  },
 ];
 
 export const hotRanking: HotItem[] = [...hotItems].sort((a, b) => b.heat - a.heat);
